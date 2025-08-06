@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://origocoffee.ro/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://origocoffee.ro/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://origocoffee.ro/collections/card-cadou.atom"/>
+  <title>Origo Coffee</title>
+  <updated>2022-01-12T13:16:10+02:00</updated>
+  <author>
+    <name>Origo Coffee</name>
+  </author>
+  <entry>
+    <id>https://origocoffee.ro/products/7497483845885</id>
+    <published>2022-01-12T13:16:10+02:00</published>
+    <updated>2022-01-12T13:16:10+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/card-cadou-hobby-classes"/>
+    <title>Cursuri</title>
+    <s:type>VOUCHER</s:type>
+    <s:vendor>un cadou pentru întâlniri cu și despre cafea</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/Cursuri.png?v=1668504757"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>un cadou pentru întâlniri cu și despre cafea<br>
+        <strong>Type: </strong>VOUCHER<br>
+        <strong>Price: </strong>
+            700.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Poți comanda acest <strong>gift card</strong> pentru a face o surpriză unui iubitor de cafea.</p>
+<p><strong>Destinatarul cadoului t</strong><strong>ău va putea alege dintr-o listă de </strong><strong>5 cursuri dedicate amatorilor de cafea:</strong></p>
+<p>Introduction to coffee | curs practic, 6 ore | 4 - 6 locuri</p>
+<p>Espresso Orientation | Curs practic, 4 ore | 4 - 8 locuri</p>
+<p>Brewing Orientation | Curs practic, 4 ore | 4 - 8 locuri</p>
+<p>Sensory Orientation | Cultura și știința cafelei, curs practic | 5 ore | 4 - 8 locuri</p>
+<p>Latte Art Orientation | Curs practic | 4 ore | 4 - 8 locuri</p>
+<p>Participarea la aceste cursuri nu necesită cunoștințe anterioare în domeniul cafelei de specialitate. Afla mai multe informații despre acest program de cursuri <a href="https://origocoffee.ro/collections/cursuri-pasionati"><strong>aici</strong></a><strong>.</strong></p>
+<p>La aceste întâlniri aducem la aceeași masă curiozitățile pasionaților de cafea și cunoștințele echipei noastre. Vor degusta cafele bune, vor testa echipamente, vor accesa simplu și creativ înformațiile senzoriale, vom calibra rețete. Tot ce sunt curioși să înțeleagă sau să practice din domeniul cafelei de specialitate se va întâmpla. Este o întâlnire lejeră, cu oameni și cafea.</p>
+<p><strong>Cum pregătim acest cadou:</strong></p>
+<p><span style="font-size: 11.0pt; font-family: 'Calibri',sans-serif;">După plasarea comenzii, vei primi un e-mail automat de confirmare. </span><span style="font-size: 11.0pt; font-family: 'Calibri',sans-serif;">Odată ce am procesat-o și am înregistrat plata, îți vom trimite un al doilea e-mail cu voucher-ul în format digital. Procesul poate dura pânǎ la 48 de ore. Acesta va fi personalizat cu informațiile necesare destinatarului final pentru a selecta și pentru a primi produsele dorite. Va fi nevoie doar sa îl trimiți și se va putea bucura de surpriza ta. </span><span style="font-size: 11.0pt; font-family: 'Calibri',sans-serif;"> </span></p>
+<p><strong>Valabilitate card cadou:</strong> 12 luni de la data achiziționării </p>
+<p><strong>Locatie: </strong>Origo Academy,<strong> </strong>Strada Arcului nr. 14B, sector 2, Bucuresti.</p>
+<p><strong>Certificare SCA:</strong> se poate acorda, optional și contra cost, doar pentru alegerea cursului Introduction to Coffee. Pentru celelalte cursuri de pasionati, nu putem oferi diploma SCA. </p>
+<p><strong>Minim participanti:</strong> Cursul se desfășoară în cadrul unei grupe formate din minim 4 participanți. În cazul în care grupa nu este completă, locul la curs se va reporta pentru oricare dintre datele disponibile.</p>
+<p><strong>Ne bucurăm că ai ales să oferi acest cadou!</strong></p>
+<p>În cazul cardurilor cadou, după anularea participării, valabilitatea cardului nu se prelungește.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>curs pasionati</s:tag>
+    <s:tag>VOUCHER</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7497483845885</id>
+      <title>700</title>
+      <s:price currency="RON">700.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/7497483059453</id>
+    <published>2021-12-09T01:58:33+02:00</published>
+    <updated>2021-12-09T01:58:33+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/card-cadou-coffee-enthusiast"/>
+    <title>Cumpărături</title>
+    <s:type>VOUCHER</s:type>
+    <s:vendor>cadou livrat gratuit în toată țara</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/ORIGO_-_foto_colectie_Winter_Website_1.png?v=1733403685"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>cadou livrat gratuit în toată țara<br>
+        <strong>Type: </strong>VOUCHER<br>
+        <strong>Price: </strong>
+            140.00 - 700.00
+            <a href="https://origocoffee.ro/products/card-cadou-coffee-enthusiast">(5 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Poți comanda acest <strong>gift card</strong> pentru a le face o surpriză prietenilor, familiei sau colegilor.</p>
+<p><strong>Destinatarul cadoului t</strong><strong>ău va putea cumpăra orice produse de pe site-ul Origo, folosind suma disponibilă pe gift card.   </strong></p>
+<p><strong>Cum pregătim acest cadou:</strong></p>
+<p><span style="font-size: 11.0pt; font-family: 'Calibri',sans-serif;">După plasarea comenzii, vei primi un e-mail automat de confirmare. </span><span style="font-size: 11.0pt; font-family: 'Calibri',sans-serif;">Odată ce am procesat-o și am înregistrat plata, îți vom trimite un al doilea e-mail cu voucher-ul în format digital. Acesta va fi personalizat cu informațiile necesare destinatarului final pentru a selecta și pentru a primi produsele dorite. Va fi nevoie doar sa îl trimiți și se va putea bucura de surpriza ta. </span></p>
+<p><strong>Programul de livrări pentru cumpărăturile făcute cu acest card cadou:</strong> toate comenzile plasate până VINERI sunt livrate în 1-3 zile lucrătoare. Transportul este gratuit.<br><br>Ne bucurăm că ai ales să oferi acest cadou!</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>EDITIE_SARBATORI</s:tag>
+    <s:tag>VOUCHER</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7497483059453</id>
+      <title>140</title>
+      <s:price currency="RON">140.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7497483059453</id>
+      <title>170</title>
+      <s:price currency="RON">170.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7497483059453</id>
+      <title>250</title>
+      <s:price currency="RON">250.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7497483059453</id>
+      <title>700</title>
+      <s:price currency="RON">700.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7497483059453</id>
+      <title>450</title>
+      <s:price currency="RON">450.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

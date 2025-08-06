@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://origocoffee.ro/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://origocoffee.ro/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://origocoffee.ro/collections/mellow-tablete.atom"/>
+  <title>Origo Coffee</title>
+  <updated>2025-07-01T17:49:29+03:00</updated>
+  <author>
+    <name>Origo Coffee</name>
+  </author>
+  <entry>
+    <id>https://origocoffee.ro/products/10266642547018</id>
+    <published>2025-07-01T17:49:29+03:00</published>
+    <updated>2025-07-01T17:49:29+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/mellow-peanut-butter-jelly"/>
+    <title>MELLOW PEANUT BUTTER &amp; JELLY</title>
+    <s:type></s:type>
+    <s:vendor>ciocolată artizanală cu unt de arahide și zmeură, Nicaragua</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/48_1fea5c33-a60b-45d2-b1a0-908bbe7ea76d.png?v=1751380509"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>ciocolată artizanală cu unt de arahide și zmeură, Nicaragua<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            34.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-start="267" data-end="511">Acest baton conține boabe de cacao cultivate de fermieri cu grijă pentru drepturile omului, sustenabilitate și biodiversitate. Provin din regiunea O’Tuma, Nicaragua.</p>
+<p data-start="513" data-end="774">Inspirată de combinația clasică dintre untul de arahide și dulceața de fructe, ciocolata are o textură cremoasă și este presărată cu zmeură uscată, intens aromată. Gust bogat, contrastat, reconfortant.</p>
+<p data-start="776" data-end="1006">Îți curatoriem tot ce-i mai bun în materie de produse complementare cafelei de specialitate. Ciocolata artizanală Mellow este produsă în Copenhaga, în șarje mici, utilizând doar câteva ingrediente atent selecționate, fără secrete.</p>
+<p class="MsoNormal"><span style="mso-ansi-language: RO;" lang="RO"> </span><span style="mso-ansi-language: RO;" lang="RO"></span><span style="mso-ansi-language: RO;" lang="RO">Ingrediente: </span></p>
+<ul>
+<li class="MsoNormal">boabe de cacao</li>
+<li class="MsoNormal">unt de arahide (20%)</li>
+<li class="MsoNormal">zahăr din trestie</li>
+<li class="MsoNormal">unt de cacao</li>
+<li class="MsoNormal">zmeură</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Tablete</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/10266642547018</id>
+      <title>Default Title</title>
+      <s:price currency="RON">34.00</s:price>
+      <s:sku/>
+      <s:grams>53</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/10266641858890</id>
+    <published>2025-07-01T17:48:02+03:00</published>
+    <updated>2025-07-01T17:48:02+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/mellow-cookie-double-oat"/>
+    <title>MELLOW COOKIE DOUBLE OAT</title>
+    <s:type></s:type>
+    <s:vendor>ciocolată artizanală cu ovăz negru, Republica Dominicană &amp; Danemarca</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/49_00df3901-8415-4fbf-a4e3-0103d1df57be.png?v=1751380509"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>ciocolată artizanală cu ovăz negru, Republica Dominicană &amp; Danemarca<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            34.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-end="511" data-start="267">Acest baton conține boabe de cacao cultivate de fermieri cu grijă pentru drepturile omului, sustenabilitate și biodiversitate. Provin din Republica Dominicană, de la fermierii care colaborează cu Öko Caribe.</p>
+<p data-end="774" data-start="513">Ciocolata este combinată cu ovăz negru integral, cultivat în Danemarca, pentru un profil cremos și echilibrat. O reinterpretare vegană a ciocolatei cu lapte, cu note blânde și textură densă.</p>
+<p data-end="1006" data-start="776">Îți curatoriem tot ce-i mai bun în materie de produse complementare cafelei de specialitate. Ciocolata artizanală Mellow este produsă în Copenhaga, în șarje mici, utilizând doar câteva ingrediente atent selecționate, fără secrete.</p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;"> </span><span lang="RO" style="mso-ansi-language: RO;"></span><span lang="RO" style="mso-ansi-language: RO;">Ingrediente: </span></p>
+<ul>
+<li class="MsoNormal">boabe de cacao</li>
+<li class="MsoNormal">zahăr din trestie</li>
+<li class="MsoNormal">ovăz negru integral</li>
+<li class="MsoNormal">unt de cacao</li>
+<li class="MsoNormal">sare de mare</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Tablete</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/10266641858890</id>
+      <title>Default Title</title>
+      <s:price currency="RON">34.00</s:price>
+      <s:sku/>
+      <s:grams>53</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/10266640810314</id>
+    <published>2025-07-01T17:46:09+03:00</published>
+    <updated>2025-07-01T17:46:09+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/mellow-marcona-almonds"/>
+    <title>MELLOW MARCONA ALMONDS</title>
+    <s:type></s:type>
+    <s:vendor>ciocolată artizanală cu migdale Marcona, Tanzania &amp; Spania</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/47_fc2b1c26-c5b0-460b-81b5-ef4d4d356243.png?v=1751380509"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>ciocolată artizanală cu migdale Marcona, Tanzania &amp; Spania<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            34.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-start="267" data-end="511">Acest baton conține boabe de cacao cultivate de fermieri cu grijă pentru drepturile omului, sustenabilitate și biodiversitate. Provin de la cooperativa Kokoa Kamili, din Mbingu, Tanzania.</p>
+<p data-start="513" data-end="774">Notele fructate și tonurile lemnoase specifice acestei origini se completează perfect cu dulceața migdalelor Marcona – soi cultivat sub soarele Spaniei și cunoscut drept „regina migdalelor”. O combinație elegantă, crocantă și aromată.</p>
+<p data-start="776" data-end="1006">Îți curatoriem tot ce-i mai bun în materie de produse complementare cafelei de specialitate. Ciocolata artizanală Mellow este produsă în Copenhaga, în șarje mici, utilizând doar câteva ingrediente atent selecționate, fără secrete.</p>
+<p class="MsoNormal"><span style="mso-ansi-language: RO;" lang="RO"> </span><span style="mso-ansi-language: RO;" lang="RO"></span><span style="mso-ansi-language: RO;" lang="RO">Ingrediente: </span></p>
+<ul>
+<li class="MsoNormal">boabe de cacao</li>
+<li class="MsoNormal">zahăr din trestie</li>
+<li class="MsoNormal">migdale</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Tablete</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/10266640810314</id>
+      <title>Default Title</title>
+      <s:price currency="RON">34.00</s:price>
+      <s:sku/>
+      <s:grams>53</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/10266637500746</id>
+    <published>2025-07-01T17:44:20+03:00</published>
+    <updated>2025-07-01T17:44:20+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/mellow-olive-oil"/>
+    <title>MELLOW OLIVE OIL</title>
+    <s:type></s:type>
+    <s:vendor>ciocolată artizanală cu ulei de măsline, Tanzania &amp; Spania</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/50_637ca7d0-0c7e-4155-8530-d96ecf4883ec.png?v=1751380509"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>ciocolată artizanală cu ulei de măsline, Tanzania &amp; Spania<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            34.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-end="511" data-start="267">Acest baton conține boabe de cacao cultivate de fermieri cu grijă pentru drepturile omului, sustenabilitate și biodiversitate. Provin de la cooperativa Kokoa Kamili, situată în satul Mbingu din Tanzania.</p>
+<p data-end="774" data-start="513"><span>Ciocolata este infuzată cu ulei de măsline extravirgin presat la rece, obținut din măsline Picual cultivate în sudul Spaniei. Rezultatul constă într-un profil aromatic complex, cu note condimentate și fructate, completate de accente verzi, amintind de frunze de măslin.</span></p>
+<p data-end="1006" data-start="776">Îți curatoriem tot ce-i mai bun în materie de produse complementare cafelei de specialitate. Ciocolata artizanală Mellow este produsă în Copenhaga, în șarje mici, utilizând doar câteva ingrediente atent selecționate, fără secrete.</p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;"> </span><span lang="RO" style="mso-ansi-language: RO;"></span><span lang="RO" style="mso-ansi-language: RO;">Ingrediente: </span></p>
+<ul>
+<li class="MsoNormal">boabe de cacao</li>
+<li class="MsoNormal">zahăr din trestie</li>
+<li class="MsoNormal">ulei de măsline</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Tablete</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/10266637500746</id>
+      <title>Default Title</title>
+      <s:price currency="RON">34.00</s:price>
+      <s:sku/>
+      <s:grams>53</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/10266627572042</id>
+    <published>2025-07-01T17:39:44+03:00</published>
+    <updated>2025-07-01T17:39:44+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/mellow-100-o-tuma"/>
+    <title>MELLOW 100% O’TUMA</title>
+    <s:type></s:type>
+    <s:vendor>ciocolată artizanală fără zahăr, Nicaragua</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/46.png?v=1751380509"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>ciocolată artizanală fără zahăr, Nicaragua<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            34.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p data-start="267" data-end="511">Acest baton conține boabe de cacao cultivate de fermieri cu grijă pentru drepturile omului, sustenabilitate și biodiversitate. Provin din O’Tuma, o regiune din nordul Nicaraguei cunoscută pentru cacaoa de calitate excepțională.</p>
+<p data-start="513" data-end="774"><span>Ciocolata este preparată de la zero, folosind doar doar un ingredient: boabe de cacao. Acestea sunt coapte ușor și omogenizate lent, pentru a pune în evidență notele care amintesc de nuci și scorțișoară.</span></p>
+<p data-start="776" data-end="1006">Îți curatoriem tot ce-i mai bun în materie de produse complementare cafelei de specialitate. Ciocolata artizanală Mellow este produsă în Copenhaga, în șarje mici, utilizând doar câteva ingrediente atent selecționate, fără secrete.</p>
+<p class="MsoNormal"><span style="mso-ansi-language: RO;" lang="RO"> </span><span style="mso-ansi-language: RO;" lang="RO"></span><span style="mso-ansi-language: RO;" lang="RO">Ingrediente: </span></p>
+<ul>
+<li class="MsoNormal">
+<span style="mso-ansi-language: RO;" lang="RO">boabe de cacao</span><span style="mso-ansi-language: RO;" lang="RO"></span>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Tablete</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/10266627572042</id>
+      <title>Default Title</title>
+      <s:price currency="RON">34.00</s:price>
+      <s:sku/>
+      <s:grams>53</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/9559604265290</id>
+    <published>2024-11-01T18:15:34+02:00</published>
+    <updated>2024-11-01T18:15:34+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/mellow-camino-verde-copy"/>
+    <title>MELLOW SEA SALT</title>
+    <s:type></s:type>
+    <s:vendor>ciocolată artizanală cu sare de mare, Kattegat</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/44.png?v=1733329181"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>ciocolată artizanală cu sare de mare, Kattegat<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            34.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Acest baton conține boabe de cacao cultivate de fermieri cu grijă pentru drepturile omului, sustenabilitate și biodiversitate. Provin de la cooperativa Kokoa Kamili din Tanzania. </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Ciocolata este preparată de la zero: boabele sunt coapte ușor și omogenizate lent, pentru a le evidenția calitățile naturale. Odată ce ciocolata este temperată și așezată în forme, se adaugă sarea de mare cu minerale, nerafinată, din Marea Kattegat. </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;"> </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Îți curatoriem tot ce-i mai bun în materie de produse complementare cafelei de specialitate. Ciocolata artizanală Mellow este produsă în Copenhaga, în șarje mici, utilizând doar câteva ingrediente atent selecționate, fără secrete. </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Ingrediente: </span></p>
+<ul>
+<li class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">boabe de cacao</span></li>
+<li class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">zahăr din trestie</span></li>
+<li class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">sare de mare</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Tablete</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9559604265290</id>
+      <title>Default Title</title>
+      <s:price currency="RON">34.00</s:price>
+      <s:sku/>
+      <s:grams>53</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/9559594434890</id>
+    <published>2024-11-01T18:15:09+02:00</published>
+    <updated>2024-11-01T18:15:09+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/mellow-kokoa-kamili"/>
+    <title>MELLOW KOKOA KAMILI</title>
+    <s:type></s:type>
+    <s:vendor>ciocolată artizanală cu 70% cacao, Tanzania</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/40.png?v=1733329260"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>ciocolată artizanală cu 70% cacao, Tanzania<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            34.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Acest baton conține boabe de cacao cultivate de fermieri cu grijă pentru drepturile omului, sustenabilitate și biodiversitate. Provin de la cooperativa Kokoa Kamili, situată în satul tanzanian Mbingu. </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Boabele sunt fermentate timp de 6 zile, în cutii de lemn pe 3 niveluri. Ulterior sunt coapte ușor și omogenizate lent, pentru a le conserva proprietățile native, favorizând notele care amintesc de caise, cafea și mandarine. </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;"> </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Îți curatoriem tot ce-i mai bun în materie de produse complementare cafelei de specialitate. Ciocolata artizanală Mellow este produsă în Copenhaga, în șarje mici, utilizând doar câteva ingrediente atent selecționate, fără secrete. </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Ingrediente: </span></p>
+<ul>
+<li class="MsoNormal">
+<span lang="RO" style="font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol; mso-ansi-language: RO;"><span style="mso-list: Ignore;"><span style="font: 7.0pt 'Times New Roman';"> </span></span></span><!--[endif]--><span lang="RO" style="mso-ansi-language: RO;">boabe de cacao</span>
+</li>
+<li class="MsoNormal">
+<span lang="RO" style="font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol; mso-ansi-language: RO;"><span style="mso-list: Ignore;"><span style="font: 7.0pt 'Times New Roman';"> </span></span></span><span lang="RO" style="mso-ansi-language: RO;">zahăr din trestie</span>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Tablete</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9559594434890</id>
+      <title>Default Title</title>
+      <s:price currency="RON">34.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>53</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/9559605117258</id>
+    <published>2024-11-01T18:14:59+02:00</published>
+    <updated>2024-11-01T18:14:59+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/mellow-sea-salt-copy"/>
+    <title>MELLOW HAZELNUTS</title>
+    <s:type></s:type>
+    <s:vendor>ciocolată artizanală cu alune, Piedmont, Italy</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/43.png?v=1733329156"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>ciocolată artizanală cu alune, Piedmont, Italy<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            34.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Acest baton conține boabe de cacao cultivate de fermieri cu grijă pentru drepturile omului, sustenabilitate și biodiversitate. Provin din O'Tuma, Nicaragua. </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Ciocolata Mellow Coconut Milk stă la baza acestui baton artizanal. Coacerea la foc mic și omogenizarea lentă mențin calitățile naturale ale boabelor de cacao. Odată ce ciocolata este temperată și așezată în forme, se adaugă alune de pădure coapte, aduse din regiunea italiană Piedmont, cunoscută pentru producția de nuci crocante, savuroase. </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;"> </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Îți curatoriem tot ce-i mai bun în materie de produse complementare cafelei de specialitate. Ciocolata artizanală Mellow este produsă în Copenhaga, în șarje mici, utilizând doar câteva ingrediente atent selecționate, fără secrete. </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Ingrediente: </span></p>
+<ul>
+<li class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">boabe de cacao</span></li>
+<li class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">alune de pădure</span></li>
+<li class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">zahăr din trestie</span></li>
+<li class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">lapte de cocos</span></li>
+<li class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">unt de cocos</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Tablete</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9559605117258</id>
+      <title>Default Title</title>
+      <s:price currency="RON">34.00</s:price>
+      <s:sku/>
+      <s:grams>53</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/9559605903690</id>
+    <published>2024-11-01T18:14:35+02:00</published>
+    <updated>2024-11-01T18:14:35+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/mellow-hazelnuts-copy"/>
+    <title>MELLOW COCONUT MILK</title>
+    <s:type></s:type>
+    <s:vendor>ciocolată artizanală cu lapte de cocos, Caribbean</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/41.png?v=1733329129"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>ciocolată artizanală cu lapte de cocos, Caribbean<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            34.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Acest baton conține boabe de cacao cultivate de fermieri cu grijă pentru drepturile omului, sustenabilitate și biodiversitate. Provin din O'Tuma, Nicaragua. </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Boabele de cacao, laptele organic de cocos și trestia de zahăr se contopesc armonios într-un baton dens, cu gust bogat. Ciocolata este pregătită de la zero: boabele sunt coapte ușor și omogenizate lent, pentru a le evidenția calitățile naturale. </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;"> </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Îți curatoriem tot ce-i mai bun în materie de produse complementare cafelei de specialitate. Ciocolata artizanală Mellow este produsă în Copenhaga, în șarje mici, utilizând doar câteva ingrediente atent selecționate, fără secrete. </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Ingrediente: </span></p>
+<ul>
+<li class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">boabe de cacao</span></li>
+<li class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">zahăr din trestie</span></li>
+<li class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">lapte de cocos</span></li>
+<li class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">unt de cocos</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Tablete</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9559605903690</id>
+      <title>Default Title</title>
+      <s:price currency="RON">34.00</s:price>
+      <s:sku/>
+      <s:grams>53</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/9559602889034</id>
+    <published>2024-11-01T18:14:11+02:00</published>
+    <updated>2024-11-01T18:14:11+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/mellow-bejofo-estate-copy"/>
+    <title>MELLOW CAMINO VERDE</title>
+    <s:type></s:type>
+    <s:vendor>ciocolată artizanală cu 85% cacao, Ecuador</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/45.png?v=1733329214"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>ciocolată artizanală cu 85% cacao, Ecuador<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            34.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Acest baton conține boabe de cacao cultivate de fermieri cu grijă pentru drepturile omului, sustenabilitate și biodiversitate. Sunt o varitate rară, Nacional, cultivate în Ecuador și procesate prin fermentare controlată. </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Ciocolata este preparată de la zero, folosind doar două ingrediente: boabe de cacao și zahăr din trestie. Boabele sunt coapte ușor și omogenizate lent, pentru a pune în evidență notele care amintesc de caramel, migdale și flori. </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;"> </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Îți curatoriem tot ce-i mai bun în materie de produse complementare cafelei de specialitate. Ciocolata artizanală Mellow este produsă în Copenhaga, în șarje mici, utilizând doar câteva ingrediente atent selecționate, fără secrete. </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Ingrediente: </span></p>
+<ul>
+<li class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">boabe de cacao</span></li>
+<li class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">zahăr din trestie</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Tablete</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9559602889034</id>
+      <title>Default Title</title>
+      <s:price currency="RON">34.00</s:price>
+      <s:sku/>
+      <s:grams>53</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/9559596237130</id>
+    <published>2024-11-01T18:14:03+02:00</published>
+    <updated>2024-11-01T18:14:03+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/mellow-kokoa-kamili-copy"/>
+    <title>MELLOW BEJOFO ESTATE</title>
+    <s:type></s:type>
+    <s:vendor>ciocolată artizanală cu 74% cacao, Madagascar</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/42.png?v=1733329235"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>ciocolată artizanală cu 74% cacao, Madagascar<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            34.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Acest baton conține boabe de cacao cultivate de fermieri cu grijă pentru drepturile omului, sustenabilitate și biodiversitate. Provin de la ferma Åkesson’s Bejofo.</span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Boabele sunt uscate pe paturi de ciment, sub soarele puternic din Madagascar. Acest proces ajută ca boabele să-și păstreze aciditatea naturală, favorizând un profil de gust cu note fructate de ananas, citrice și note subtile de vanilie. </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;"> </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Îți curatoriem tot ce-i mai bun în materie de produse complementare cafelei de specialitate. Ciocolata artizanală Mellow este produsă în Copenhaga, în șarje mici, utilizând doar câteva ingrediente atent selecționate, fără secrete. </span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">Ingrediente: </span></p>
+<ul>
+<li class="MsoNormal">
+<span lang="RO" style="font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol; mso-ansi-language: RO;"><span style="mso-list: Ignore;"><span style="font: 7.0pt 'Times New Roman';"> </span></span></span><!--[endif]--><span lang="RO" style="mso-ansi-language: RO;">boabe de cacao</span>
+</li>
+<li>
+<span lang="RO" style="font-family: Symbol; mso-fareast-font-family: Symbol; mso-bidi-font-family: Symbol; mso-ansi-language: RO;"><span style="mso-list: Ignore;"><span style="font: 7.0pt 'Times New Roman';"> </span></span></span><!--[endif]--><span lang="RO" style="mso-ansi-language: RO;">zahăr din trestie</span>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Tablete</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9559596237130</id>
+      <title>Default Title</title>
+      <s:price currency="RON">34.00</s:price>
+      <s:sku/>
+      <s:grams>53</s:grams>
+    </s:variant>
+  </entry>
+</feed>

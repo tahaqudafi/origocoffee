@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://origocoffee.ro/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://origocoffee.ro/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://origocoffee.ro/collections/cursuri-acreditate.atom"/>
+  <title>Origo Coffee</title>
+  <updated>2025-04-30T16:33:36+03:00</updated>
+  <author>
+    <name>Origo Coffee</name>
+  </author>
+  <entry>
+    <id>https://origocoffee.ro/products/10165880422730</id>
+    <published>2025-04-30T16:33:36+03:00</published>
+    <updated>2025-04-30T16:33:36+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/test-barista-skills-intermediate-test"/>
+    <title>TEST - BARISTA SKILLS INTERMEDIATE - TEST</title>
+    <s:type></s:type>
+    <s:vendor>laborator practic și teoretic pentru evaluarea cafelei, 2 zile | 6 locuri</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/Vizualsite_BaristaIntermediate.png?v=1664355271"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>laborator practic și teoretic pentru evaluarea cafelei, 2 zile | 6 locuri<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            2300.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span style="font-weight: 400;"></span><strong>Barista Skills Intermediate</strong> face parte din SCA Coffee Skills Program și completează modulul dedicat preparării cafelei la espressor. <strong>Origo Academy</strong> este acredidată de SCA prin traineri AST pentru a organiza cursurile și oferă posibilitatea de certificare în urma examinării, la finalul cursurilor.</p>
+<p>Cursul practic și interactiv Barista Skills Intermediate îți oferă o experiență creativă și captivantă în rolul de barista. Te ajută să întreprinzi toate cunoștințele și tehnicile necesare preparării unui espresso, parcurgând atent traseul cafelei în ceașcă, de la bobul de cafea, râșnire, calibrare și până la desene elaborate folosind tehnica Latte Art.</p>
+<p>Începem să explorăm atent profiluri de gust de pe diferite continente, metode de prelucrare a cafelei, washed și natural, procesul de prăjire și degazificare. Te vei familiariza cu principalele atribute de analiză senzorială, balans în gust, corpolență, aciditate și vei invăța să jurizezi un espresso pe baza fișei de punctaj World Barista Championship.</p>
+<p>Vei avea la dispoziție 2 zile pline care te vor ajuta să te dezvolți în domeniul cafelei de specialitate, în timp ce învățăm și degustăm cafea împreună.</p>
+<p>Cu ajutorul trainerilor, la finalul cursului, vei fi capabil să operezi eficient și curat un espressor, păstrând întotdeauna același nivel de calitate.</p>
+<p><strong>Durată:</strong> 2 zile. Ziua 1, 9:00 -18:00. Ziua 2, 9:00 - 16:00</p>
+<p><strong>Locație:</strong> Origo Academy, Strada Arcului 14B</p>
+<p><strong>Grupă:</strong> 6 cursanți</p>
+<p><strong>Certificare SCA</strong>: O<span>pțională, în urma unei examinări teoretice și practice la finalul cursului. </span>Pentru finalizarea procesului de ob<span>ți</span>nere a diplomei, este necesar<span>ă</span> <span>î</span>nscrierea pe website-ul SCA.</p>
+<p>Obținerea diplomei presupune un cost adițional de 500 RON.<br></p>
+<p><strong><span>Notă informativă: E-mailul cu detalii despre ziua cursului (orar, agendă) va fi trimis cu o săptămână înainte, pe adresa înregistrată la achiziție.</span></strong></p>
+<p><strong>Condiții de anulare: </strong>Te rugăm ca toate anulările sau modificările de participare la cursuri să fie anunțate cu minim 72 h înaintea începerii cursului.</p>
+<p>În cazul în care, date fiind situații independente de participant, anularea trebuie efectuată cu mai puțin de 72 h înainte, acesta va beneficia de un voucher în valoarea cursului anulat, cu valabilitate de 3 luni.  Voucherul va putea fi utilizat fie pentru reprogramarea participării la o altă dată de curs, în limita locurilor disponibile, fie pentru achiziționarea de produse furnizate pe <a href="http://www.origocoffee.ro/">www.origocoffee.ro</a>.</p>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>curs acreditat</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/10165880422730</id>
+      <title>Default Title</title>
+      <s:price currency="RON">2300.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/7899783299325</id>
+    <published>2022-09-28T11:55:56+03:00</published>
+    <updated>2022-09-28T11:55:56+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/barista-skills-intermediate"/>
+    <title>BARISTA SKILLS INTERMEDIATE</title>
+    <s:type></s:type>
+    <s:vendor>laborator practic și teoretic pentru evaluarea cafelei, 2 zile | 6 locuri</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/Vizualsite_BaristaIntermediate.png?v=1664355271"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>laborator practic și teoretic pentru evaluarea cafelei, 2 zile | 6 locuri<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            2800.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span style="font-weight: 400;"></span><strong>Barista Skills Intermediate</strong> face parte din SCA Coffee Skills Program și completează modulul dedicat preparării cafelei la espressor. <strong>Origo Academy</strong> este acredidată de SCA prin traineri AST pentru a organiza cursurile și oferă posibilitatea de certificare în urma examinării, la finalul cursurilor.</p>
+<p>Cursul practic și interactiv Barista Skills Intermediate îți oferă o experiență creativă și captivantă în rolul de barista. Te ajută să întreprinzi toate cunoștințele și tehnicile necesare preparării unui espresso, parcurgând atent traseul cafelei în ceașcă, de la bobul de cafea, râșnire, calibrare și până la desene elaborate folosind tehnica Latte Art.</p>
+<p>Începem să explorăm atent profiluri de gust de pe diferite continente, metode de prelucrare a cafelei, washed și natural, procesul de prăjire și degazificare. Te vei familiariza cu principalele atribute de analiză senzorială, balans în gust, corpolență, aciditate și vei invăța să jurizezi un espresso pe baza fișei de punctaj World Barista Championship.</p>
+<p>Vei avea la dispoziție 2 zile pline care te vor ajuta să te dezvolți în domeniul cafelei de specialitate, în timp ce învățăm și degustăm cafea împreună.</p>
+<p>Cu ajutorul trainerilor, la finalul cursului, vei fi capabil să operezi eficient și curat un espressor, păstrând întotdeauna același nivel de calitate.</p>
+<p><strong>Durată:</strong> 2 zile. Ziua 1, 9:00 -18:00. Ziua 2, 9:00 - 16:00</p>
+<p><strong>Locație:</strong> Origo Academy, Strada Arcului 14B</p>
+<p><strong>Grupă:</strong> 6 cursanți</p>
+<p><strong>Certificare SCA</strong>: O<span>pțională, în urma unei examinări teoretice și practice la finalul cursului. </span>Pentru finalizarea procesului de ob<span>ți</span>nere a diplomei, este necesar<span>ă</span> <span>î</span>nscrierea pe website-ul SCA.</p>
+<p>Obținerea diplomei presupune un cost adițional de 500 RON.<br></p>
+<p><strong><span>Notă informativă: E-mailul cu detalii despre ziua cursului (orar, agendă) va fi trimis cu o săptămână înainte, pe adresa înregistrată la achiziție.</span></strong></p>
+<p><strong>Condiții de anulare: </strong>Te rugăm ca toate anulările sau modificările de participare la cursuri să fie anunțate cu minim 72 h înaintea începerii cursului.</p>
+<p>În cazul în care, date fiind situații independente de participant, anularea trebuie efectuată cu mai puțin de 72 h înainte, acesta va beneficia de un voucher în valoarea cursului anulat, cu valabilitate de 3 luni.  Voucherul va putea fi utilizat fie pentru reprogramarea participării la o altă dată de curs, în limita locurilor disponibile, fie pentru achiziționarea de produse furnizate pe <a href="http://www.origocoffee.ro/">www.origocoffee.ro</a>.</p>
+<p> </p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>curs acreditat</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7899783299325</id>
+      <title>Urmeaza date</title>
+      <s:price currency="RON">2800.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/7776216350973</id>
+    <published>2022-07-16T19:24:07+03:00</published>
+    <updated>2022-07-16T19:24:07+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/sensory-skills-intermediate-1"/>
+    <title>SENSORY SKILLS INTERMEDIATE</title>
+    <s:type></s:type>
+    <s:vendor>laborator practic și teoretic pentru evaluarea cafelei, 2 zile | 6 locuri</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/CursSensorySkills_fotosite.png?v=1657009597"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>laborator practic și teoretic pentru evaluarea cafelei, 2 zile | 6 locuri<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            2800.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><span style="font-weight: 400;">Sensory Skills Intermediate face parte din SCA Coffee Skills Program și completează modulul dedicat evaluării senzoriale a cafelei. Origo Academy este acreditată de SCA prin traineri AST pentru a organiza cursul și oferă posibilitatea de certificare în urma examinării, la finalul celor două zile. </span></p>
+<p><span style="font-weight: 400;">Prin cursul interactiv Sensory Skills Intermediate îți formezi expertiza și obții uneltele prin care poți implementa un program de bază de testare obiectivă a calității cafelei în coffee-shop. </span></p>
+<p><span style="font-weight: 400;">Vei învăța cum să aplici conceptele de bază din știința senzorială pentru a analiza diferențele de aromă, gust și corp în cafea. Te vei familiariza cu diferite metodologii de testare și îți vei putea perfecționa calibrarea în protocolul de cupping SCA. Prin formarea de paneluri de testare, vei  înțelege care sunt cerințele de bază pentru a stabili un program senzorial în lucrul cu cafeaua de specialitate.</span></p>
+<p><span style="font-weight: 400;"><strong>Durată</strong>: 2 zile - prima zi între orele 9:00 și 18:00, a doua zi între orele 9:00 și 16:00</span></p>
+<p><span style="font-weight: 400;"><strong>Grupă</strong>: 6 cursanți</span></p>
+<p><span style="font-weight: 400;"><strong>Locație</strong>: Origo Academy, Strada Arcului nr. 14B, București</span></p>
+<p><strong>Certificare SCA</strong>: O<span>pțională, în urma unei examinări teoretice și practice la finalul cursului. </span>Pentru finalizarea procesului de ob<span>ți</span>nere a diplomei, este necesar<span>ă</span><span> </span><span>î</span>nscrierea pe website-ul SCA.</p>
+<p>Obținerea diplomei presupune un cost adițional de 500 RON.</p>
+<p><strong><span>Notă informativă: E-mailul cu detalii despre ziua cursului (orar, agendă) va fi trimis cu o săptămână înainte, pe adresa înregistrată la achiziție.</span></strong></p>
+<p><span style="font-weight: 400;"><strong>Condiții de anulare: </strong>Te rugăm ca toate anulările sau modificările de participare la cursuri să fie anunțate cu minim 72 h înaintea începerii cursului.</span></p>
+<p><span style="font-weight: 400;">În cazul în care, date fiind situații independente de participant, anularea trebuie efectuată cu mai puțin de 72 h înainte, acesta va beneficia de un voucher în valoarea cursului anulat, cu valabilitate de 3 luni.  Voucherul va putea fi utilizat fie pentru reprogramarea participării la o altă dată de curs, în limita locurilor disponibile, fie pentru achiziționarea de produse furnizate pe </span><span style="color: #000000;"><strong><a href="http://www.origocoffee.ro/" style="color: #000000; text-decoration: underline;">www.origocoffee.ro</a></strong></span><span style="font-weight: 400;">.</span></p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>curs acreditat</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7776216350973</id>
+      <title>23 - 25 Septembrie</title>
+      <s:price currency="RON">2800.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/7507467305213</id>
+    <published>2021-12-16T17:10:19+02:00</published>
+    <updated>2021-12-16T17:10:19+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/brewing-skills-foundation"/>
+    <title>BREWING SKILLS FOUNDATION</title>
+    <s:type></s:type>
+    <s:vendor>curs teoretic și practic pentru filtru, 8 ore | 4 - 6 locuri</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/3_brewingskillsfoundation.jpg?v=1639667365"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>curs teoretic și practic pentru filtru, 8 ore | 4 - 6 locuri<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1200.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Brewing Skills Foundation</strong> face parte din SCA Coffee Skills Program și este primul curs din modulul dedicat preparării cafelei la filtru. <strong>Origo Academy</strong> este acreditată de SCA prin traineri AST pentru a organiza cursurile și oferă posibilitatea de certificare în urma examinării, la finalul cursurilor.</p>
+<p>Prin cursul interactiv <strong>Brewing Skills Foundation</strong> începi specializarea ta în prepararea cafelei la filtru. Discutăm informațiile cheie care privesc rețetele și a factorilor care influențează extracția cafelei la filtru. Preparăm și degustăm împreună ca să deprinzi criteriile după care este apreciat un filtru.</p>
+<p>Cu experiență de peste 9 ani de educație în cafea, la <strong>Origo Academy</strong> suntem entuziaști să îți ghidăm drumul în domeniu. La finalul cursului SCA Brewing Foundation vei avea setul de cunoștințe și aptitudini necesare pentru a extrage cafeaua la orice echipament de filtru.</p>
+<p><strong>Durată:</strong> Aproximativ 8 ore</p>
+<p><strong>Grupă:</strong> 4-6 cursanți</p>
+<p><strong>Locație:</strong> Origo Academy, Strada Arcului nr. 14B, București</p>
+<p><strong>Certificare SCA:</strong><span> Opțională, în urma unei examinări teoretice. Contravaloarea diplomei se achita separat. Diplomele SCA nu sunt acreditate de catre Ministerul Muncii.</span></p>
+<p><span><strong>Notă informativă: E-mailul cu detalii despre ziua cursului (orar, agendă) va fi trimis cu o săptămână înainte, pe adresa înregistrată la achiziție.</strong></span></p>
+<div>
+<div>
+<meta charset="UTF-8">
+<p><strong>Condiții de anulare:</strong> Vă rugăm ca toate anulările sau modificările de participare la cursuri să fie anunțate cu minim 48 h înaintea începerii cursului.</p>
+<div>În cazul în care, date fiind situații independente de participant, anularea trebuie efectuată cu mai puțin de 48 h înainte, acesta va beneficia de un voucher în valoarea cursului anulat, cu valabilitate de 3 luni.  Voucherul va putea fi utilizat fie pentru reprogramarea participării la o altă dată de curs, în limita locurilor disponibile, fie pentru achiziționarea de produse furnizate pe<span> </span><strong><a data-saferedirecturl="https://www.google.com/url?q=http://www.origocoffee.ro&amp;source=gmail&amp;ust=1641634567296000&amp;usg=AOvVaw3rg87nnnXcTib1xntK6fyF" href="http://www.origocoffee.ro/" target="_blank">www.origocoffee.ro</a></strong>.</div>
+<div><br></div>
+<div>
+<div>În cazul în care cursul a fost achiziționat sub formă de card cadou, după anularea participării, valabilitatea acestuia nu se prelungește.</div>
+</div>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>curs acreditat</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7507467305213</id>
+      <title>5 Septembrie</title>
+      <s:price currency="RON">1200.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7507467305213</id>
+      <title>1 Octombrie</title>
+      <s:price currency="RON">1200.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/7507464519933</id>
+    <published>2021-12-16T17:04:24+02:00</published>
+    <updated>2021-12-16T17:04:24+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/barista-skills-foundation"/>
+    <title>BARISTA SKILLS FOUNDATION</title>
+    <s:type></s:type>
+    <s:vendor>introducere practică în domeniul cafelei de specialitate, 8 ore | 4 - 6 locuri</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/2_baristaskillsfoundation.jpg?v=1639667020"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>introducere practică în domeniul cafelei de specialitate, 8 ore | 4 - 6 locuri<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            950.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Barista Skills Foundation</strong> face parte din SCA Coffee Skills Program și este primul curs din modulul dedicat preparării cafelei la espressor. Origo Academy este acreditată de SCA prin traineri AST pentru a organiza cursurile și oferă posibilitatea de certificare în urma examinării, la finalul cursurilor.</p>
+<p>Prin cursul interactiv Barista Skills Foundation începi specializarea ta în prepararea cafelei la espressor. Discutăm informațiile cheie care privesc rețetele la espressor, echipamentele și organizarea unui flux optim de lucru. Dobândești tehnicile necesare calibrării râșniței, stabilirea rețetei corecte, prepararea laptelui și tehnica latte-art-ului. Deprinzi practicile corecte pentru curățarea ustensilelor.</p>
+<p>Cu experiență de 9 ani de educație în cafea, la <strong>Origo Academy</strong> suntem entuziaști să îți ghidăm drumul în domeniu. La finalul cursului SCA Barista Skills Foundation vei avea setul de cunoștințe și aptitudini necesare pentru a opera un espressor în practici corecte și curate.</p>
+<p><strong>Durată:</strong> Aproximativ 8 ore</p>
+<p><strong>Grupă:</strong> 4-6 cursanți</p>
+<p><strong>Locație:</strong> Origo Academy, Strada Arcului nr. 14B, București</p>
+<p><strong>Certificare SCA:</strong> Opțională, în urma unei examinări teoretice. Contravaloarea diplomei se achita separat. Diplomele SCA nu sunt acreditate de către Ministerul Muncii.</p>
+<p><strong>Notă informativă: e-mailul cu detalii despre ziua cursului (orar, agendă) va fi trimis cu o săptămână înainte, pe adresa înregistrată la achiziție.</strong></p>
+<div>
+<div>
+<meta charset="UTF-8">
+<p><strong>Condiții de anulare: </strong>Vă rugăm ca toate anulările sau modificările de participare la cursuri să fie anunțate cu minim 48 h înaintea începerii cursului.</p>
+<div>În cazul în care, date fiind situații independente de participant, anularea trebuie efectuată cu mai puțin de 48 h înainte, acesta va beneficia de un voucher în valoarea cursului anulat, cu valabilitate de 3 luni.  Voucherul va putea fi utilizat fie pentru reprogramarea participării la o altă dată de curs, în limita locurilor disponibile, fie pentru achiziționarea de produse furnizate pe<span> </span><strong><a data-saferedirecturl="https://www.google.com/url?q=http://www.origocoffee.ro&amp;source=gmail&amp;ust=1641634567296000&amp;usg=AOvVaw3rg87nnnXcTib1xntK6fyF" href="http://www.origocoffee.ro/" target="_blank">www.origocoffee.ro</a></strong>.</div>
+<div><br></div>
+<div>
+<div>În cazul în care cursul a fost achiziționat sub formă de card cadou, după anularea participării, valabilitatea acestuia nu se prelungește.</div>
+</div>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>curs acreditat</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7507464519933</id>
+      <title>17 August</title>
+      <s:price currency="RON">950.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7507464519933</id>
+      <title>10 Septembrie</title>
+      <s:price currency="RON">950.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7507464519933</id>
+      <title>21 Septembrie</title>
+      <s:price currency="RON">950.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7507464519933</id>
+      <title>8 Octombrie</title>
+      <s:price currency="RON">950.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7507464519933</id>
+      <title>26 Octombrie</title>
+      <s:price currency="RON">950.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/4860252094543</id>
+    <published>2021-11-23T14:37:52+02:00</published>
+    <updated>2021-11-23T14:37:52+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/introduction-to-coffee"/>
+    <title>INTRODUCTION TO COFFEE</title>
+    <s:type></s:type>
+    <s:vendor>curs pentru barista începători și pasionați, 6 ore | 4 - 8 locuri</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/1_introductiontocoffee.jpg?v=1639666039"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>curs pentru barista începători și pasionați, 6 ore | 4 - 8 locuri<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            750.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Introduction To Coffee</strong> este cursul introductiv din Coffee Skills Program, unul din cele 3 programe certificate internațional de Specialty Coffee Association (SCA) pentru educație în domeniul cafelei de specialitate. Coffee Skills Program este alcătuit din acest curs introductiv și 5 module: Barista, Brewing, Green Coffee, Roasting și Sensory Skills. <strong>Origo Academy</strong> este acreditată de SCA prin traineri AST pentru a organiza cursurile și oferă posibilitatea de certificare în urma examinării, la finalul cursurilor.</p>
+<p>Prin<strong> Introduction To Coffee</strong> dobândești o bază teoretică solidă în domeniul cafelei de specialitate. Fie că ești un pasionat de cafea curios să afle mai multe sau vrei să îți creezi o carieră în domeniu, prin Introduction To Coffee îți mapezi drumul cafelei de la plantă la ceașcă. Povestim despre origini, despre istorie, înlăturăm miturile, gustăm diferite origini și intrăm în zona tehnică cu o scurtă prezentare a metodelor alternative de preparare a cafelei și factorii care pot influența extracția.</p>
+<p>Cu experiență de peste 9 ani de educație în cafea, la <strong>Origo Academy</strong> suntem entuziaști să îți ghidăm drumul în domeniu. La finalul cursului SCA Introduction To Coffee vei avea perspectivă asupra următorilor tăi pași în educația în cafeaua de specialitate. O să știi ce informații să urmărești atunci când alegi o cafea și fiecare ceașcă va deveni o ocazie de a descoperi și de a învăța ceva nou.</p>
+<p><strong>Durată</strong>: Aproximativ 6 ore</p>
+<p><strong>Grupă</strong>: 6-8 cursanți</p>
+<p><strong>Locație</strong>: Origo Academy, Strada Arcului nr. 14B, București</p>
+<p><strong>Certificare SCA:</strong><span> Opțională, în urma unei examinări teoretice. Contravaloarea diplomei se achita separat. Diplomele SCA nu sunt acreditate de catre Ministerul Muncii.</span></p>
+<p><span><strong>Notă informativă: E-mailul cu detalii despre ziua cursului (orar, agendă) va fi trimis cu o săptămână înainte, pe adresa înregistrată la achiziție.</strong></span></p>
+<p><strong>Condiții de anulare</strong>: Vă rugăm ca toate anulările sau modificările de participare la cursuri să fie anunțate cu minim 48 h înaintea începerii cursului.</p>
+<div>În cazul în care, date fiind situații independente de participant, anularea trebuie efectuată cu mai puțin de 48 h înainte, acesta va beneficia de un voucher în valoarea cursului anulat, cu valabilitate de 3 luni.  Voucherul va putea fi utilizat fie pentru reprogramarea participării la o altă dată de curs, în limita locurilor disponibile, fie pentru achiziționarea de produse furnizate pe<span> </span><strong><span style="color: #000000;"><a data-saferedirecturl="https://www.google.com/url?q=http://www.origocoffee.ro&amp;source=gmail&amp;ust=1641634567296000&amp;usg=AOvVaw3rg87nnnXcTib1xntK6fyF" href="http://www.origocoffee.ro/" style="color: #000000;" target="_blank">www.origocoffee.ro</a></span></strong>.</div>
+<div><br></div>
+<div>
+<div>În cazul în care cursul a fost achiziționat sub formă de card cadou, după anularea participării, valabilitatea acestuia nu se prelungește.</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>curs acreditat</s:tag>
+    <s:tag>curs pasionati</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/4860252094543</id>
+      <title>13 August</title>
+      <s:price currency="RON">750.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/4860252094543</id>
+      <title>9 Septembrie</title>
+      <s:price currency="RON">750.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/4860252094543</id>
+      <title>20 Septembrie</title>
+      <s:price currency="RON">750.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/4860252094543</id>
+      <title>7 Octombrie</title>
+      <s:price currency="RON">750.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/4860252094543</id>
+      <title>25 Octombrie</title>
+      <s:price currency="RON">750.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/6632930345039</id>
+    <published>2021-10-27T18:43:41+03:00</published>
+    <updated>2021-10-27T18:43:41+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/sensory-skills-foundation"/>
+    <title>SENSORY SKILLS FOUNDATION</title>
+    <s:type></s:type>
+    <s:vendor>laborator practic și teoretic pentru evaluarea cafelei, 8 ore | 4 - 8 locuri</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/3_brewingskillsfoundation_a54a5062-25d8-420b-8459-a648d1e028f5.jpg?v=1639667687"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>laborator practic și teoretic pentru evaluarea cafelei, 8 ore | 4 - 8 locuri<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            1200.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Sensory Skills Foundation</strong> face parte din SCA Coffee Skills Program și este primul curs din modulul dedicat evaluării senzoriale a cafelei.<strong> Origo Academy</strong> este acreditată de SCA prin traineri AST pentru a organiza cursurile și oferă posibilitatea de certificare în urma examinării, la finalul cursurilor.</p>
+<p>Prin cursul interactiv <strong>Sensory Skills Foundation</strong> începi specializarea ta în evaluarea senzorială a cafelei. Vei putea înțelege și aprecia diferența între cafeaua de specialitate și non-specialitate, și cum folosesc profesioniștii din industrie analiza senzorială. Identificarea, descrierea și diferențierea obiectivă a aromei, gustului și corpului în cafele reprezintă scopul principal al cursului. Prin introducerea și parcurgerea unui protocol SCA de cupping, vei putea reflecta asupra dimensiunii calitative a acestei metodologii de evaluare.</p>
+<p>Cu experiență de peste 9 ani de educație în cafea, la <strong>Origo Academy</strong> suntem entuziaști să îți ghidăm drumul în domeniu. La finalul cursului SCA Sensory Skills Foundation vei dobândi conceptele și limbajul standardizat prin care să poți descrie ce anume simți atunci când bei o cafea.</p>
+<p><strong>Durată:</strong> Aproximativ 8 ore</p>
+<p><strong>Grupă:</strong> 4-8 cursanți</p>
+<p><strong>Locație:</strong> Origo Academy, Strada Arcului nr. 14B, București</p>
+<p><strong>Certificare SCA:</strong><span> Opțională, în urma unei examinări teoretice. Contravaloarea diplomei se achită separat. Diplomele SCA nu sunt acreditate de catre Ministerul Muncii.</span></p>
+<p><span><strong>Notă informativă: E-mailul cu detalii despre ziua cursului (orar, agendă) va fi trimis cu o săptămână înainte, pe adresa înregistrată la achiziție.</strong></span></p>
+<p><strong>Condiții de anulare</strong>: Vă rugăm ca toate anulările sau modificările de participare la cursuri să fie anunțate cu minim 48 h înaintea începerii cursului.</p>
+<div>În cazul în care, date fiind situații independente de participant, anularea trebuie efectuată cu mai puțin de 48 h înainte, acesta va beneficia de un voucher în valoarea cursului anulat, cu valabilitate de 3 luni.  Voucherul va putea fi utilizat fie pentru reprogramarea participării la o altă dată de curs, în limita locurilor disponibile, fie pentru achiziționarea de produse furnizate pe<span> </span><strong><a data-saferedirecturl="https://www.google.com/url?q=http://www.origocoffee.ro&amp;source=gmail&amp;ust=1641634567296000&amp;usg=AOvVaw3rg87nnnXcTib1xntK6fyF" href="http://www.origocoffee.ro/" target="_blank">www.origocoffee.ro</a></strong>.</div>
+<div><br></div>
+<div>
+<div>În cazul în care cursul a fost achiziționat sub formă de card cadou, după anularea participării, valabilitatea acestuia nu se prelungește.</div>
+</div>
+<p> </p>
+<div><br></div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>curs acreditat</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6632930345039</id>
+      <title>20 August</title>
+      <s:price currency="RON">1200.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

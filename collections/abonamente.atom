@@ -1,0 +1,570 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://origocoffee.ro/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://origocoffee.ro/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://origocoffee.ro/collections/abonamente.atom"/>
+  <title>Origo Coffee</title>
+  <updated>2025-01-10T21:55:12+02:00</updated>
+  <author>
+    <name>Origo Coffee</name>
+  </author>
+  <entry>
+    <id>https://origocoffee.ro/products/6536277360719</id>
+    <published>2025-01-10T21:55:12+02:00</published>
+    <updated>2025-01-10T21:55:12+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/abonament-confort"/>
+    <title>ABONAMENT CONFORT</title>
+    <s:type>Abonamente</s:type>
+    <s:vendor>Confort Blend - balansat, constant, ușor de preparat acasă</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/AbonamentConfort.jpg?v=1667403620"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Confort Blend - balansat, constant, ușor de preparat acasă<br>
+        <strong>Type: </strong>Abonamente<br>
+        <strong>Price: </strong>
+            95.00 - 850.00
+            <a href="https://origocoffee.ro/products/abonament-confort">(24 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><div><strong> Acest abonament conține un blend de cafea creat de noi: Confort Blend.</strong></div>
+<ul>
+<li>Este un blend echilibrat, ușor de apreciat, cu note dulci și aciditate plăcută.</li>
+<li>Extracția de cafea va fi clară, plăcută, constantă.</li>
+<li>Profilul de prăjire este dezvoltat pentru extracțiile la espressor, ibric și moka pot. </li>
+<li>În cupping - degustare senzorială in laboratorul prăjitorie - acest blend se remarcă prin corpolență, textură cremoasă, aciditate scăzută, lactică și note de marțipan, stafide, caramel.</li>
+</ul>
+<p><strong>În Confort Blend îmbinăm calitățile a două origini de cafea. Anul acesta este compus din 50% Brazil Fortaleza și 50% Cost Rica El Cedro. </strong></p>
+<p>Echipa Origo deține certificări internaționale pentru Coffee Sensory Skills și Coffee Qgrading, programe prin care sunt definite standardele de calitate pentru cafeaua de specialitate. Acest lucru ne permite să avem control, dar și să abordăm cu creativitate  selecția cafelei, prăjirea ei și dezvoltarea fiecărui profil de gust.</p>
+<p><strong>Pregătirea pachetelor pentru abonamentele de cafea are loc în fiecare zi de miercuri. Astfel, toate comenzile plasate până marți, la 20.00, vor fi predate curierului miercuri.</strong><br> <br><strong>Transportul este inclus.</strong><br>Livrăm pachete de cafea de specialitate în toate orașele din țară, prin curier in 1 - 3 zile de la predarea comenzii. </p>
+<p><strong>Stabilește frecvența cu care vrei să îți trimitem cafeaua acasă, selectând una dintre urmatoarele două variante:</strong></p>
+<ul>
+<li>
+<strong>Degustător echilibrat</strong> : 2 pungi de cafea pe lună, trimise la interval de 2 săptămânii. O pungă conține 250 gr cafea.</li>
+<li>
+<strong>Degustător entuziast:</strong> 4 pungi de cafea pe lună, câte 2 pungi trimise la interval de 2 săptămâni. O pungă conține 250 gr cafea.</li>
+</ul>
+<ul class="tabs-content"></ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>1 luna</s:tag>
+    <s:tag>abonament</s:tag>
+    <s:tag>cafea</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>1 lună / Degustător echilibrat / Vreau cafea boabe</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku>AB C MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>1 lună / Degustător echilibrat / Vreau cafea măcinată pentru Espressor</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku>AB C MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>1 lună / Degustător echilibrat / Vreau cafea măcinată pentru Moka Pot</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku>AB C MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>1 lună / Degustător echilibrat / Vreau cafea măcinată pentru Ibric</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku>AB C MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>1 lună / Degustător entuziast / Vreau cafea boabe</title>
+      <s:price currency="RON">176.00</s:price>
+      <s:sku>AB C HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>1 lună / Degustător entuziast / Vreau cafea măcinată pentru Espressor</title>
+      <s:price currency="RON">176.00</s:price>
+      <s:sku>AB C HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>1 lună / Degustător entuziast / Vreau cafea măcinată pentru Moka Pot</title>
+      <s:price currency="RON">176.00</s:price>
+      <s:sku>AB C HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>1 lună / Degustător entuziast / Vreau cafea măcinată pentru Ibric</title>
+      <s:price currency="RON">176.00</s:price>
+      <s:sku>AB C HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>3 luni / Degustător echilibrat / Vreau cafea boabe</title>
+      <s:price currency="RON">255.00</s:price>
+      <s:sku>AB C MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>3 luni / Degustător echilibrat / Vreau cafea măcinată pentru Espressor</title>
+      <s:price currency="RON">255.00</s:price>
+      <s:sku>AB C MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>3 luni / Degustător echilibrat / Vreau cafea măcinată pentru Moka Pot</title>
+      <s:price currency="RON">255.00</s:price>
+      <s:sku>AB C MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>3 luni / Degustător echilibrat / Vreau cafea măcinată pentru Ibric</title>
+      <s:price currency="RON">255.00</s:price>
+      <s:sku>AB C MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>3 luni / Degustător entuziast / Vreau cafea boabe</title>
+      <s:price currency="RON">450.00</s:price>
+      <s:sku>AB C HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>3 luni / Degustător entuziast / Vreau cafea măcinată pentru Espressor</title>
+      <s:price currency="RON">450.00</s:price>
+      <s:sku>AB C HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>3 luni / Degustător entuziast / Vreau cafea măcinată pentru Moka Pot</title>
+      <s:price currency="RON">450.00</s:price>
+      <s:sku>AB C HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>3 luni / Degustător entuziast / Vreau cafea măcinată pentru Ibric</title>
+      <s:price currency="RON">450.00</s:price>
+      <s:sku>AB C HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>6 luni / Degustător echilibrat / Vreau cafea boabe</title>
+      <s:price currency="RON">480.00</s:price>
+      <s:sku>AB C MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>6 luni / Degustător echilibrat / Vreau cafea măcinată pentru Espressor</title>
+      <s:price currency="RON">480.00</s:price>
+      <s:sku>AB C MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>6 luni / Degustător echilibrat / Vreau cafea măcinată pentru Moka Pot</title>
+      <s:price currency="RON">480.00</s:price>
+      <s:sku>AB C MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>6 luni / Degustător echilibrat / Vreau cafea măcinată pentru Ibric</title>
+      <s:price currency="RON">480.00</s:price>
+      <s:sku>AB C MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>6 luni / Degustător entuziast / Vreau cafea boabe</title>
+      <s:price currency="RON">850.00</s:price>
+      <s:sku>AB C HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>6 luni / Degustător entuziast / Vreau cafea măcinată pentru Espressor</title>
+      <s:price currency="RON">850.00</s:price>
+      <s:sku>AB C HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>6 luni / Degustător entuziast / Vreau cafea măcinată pentru Moka Pot</title>
+      <s:price currency="RON">850.00</s:price>
+      <s:sku>AB C HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536277360719</id>
+      <title>6 luni / Degustător entuziast / Vreau cafea măcinată pentru Ibric</title>
+      <s:price currency="RON">850.00</s:price>
+      <s:sku>AB C HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/6536312225871</id>
+    <published>2021-02-26T19:50:58+02:00</published>
+    <updated>2021-02-26T19:50:58+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/abonament-dinamic"/>
+    <title>ABONAMENT DINAMIC</title>
+    <s:type>Abonamente</s:type>
+    <s:vendor>degustare cu cafele selectate de către prăjitor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/AbonamentDinamic.jpg?v=1667403806"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>degustare cu cafele selectate de către prăjitor<br>
+        <strong>Type: </strong>Abonamente<br>
+        <strong>Price: </strong>
+            120.00 - 1215.00
+            <a href="https://origocoffee.ro/products/abonament-dinamic">(42 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Acest abonament reflectă  activitatea de curatoriat de cafea din cadrul prăjitoriei.</strong><br></p>
+<p>Ne oferă posibilitatea de a crea iubitorilor de cafea o experiență de degustare prin - origini diferite, recolte nou sosite la prăjitorie, profile diferite de gust. <br></p>
+<p>Livrările vor consta în recomandările prăjitorului pentru fiecare lună în curs.</p>
+<p><strong>Pentru cafelele noastre urmărim un profil dulce, curat și complex în gust.</strong></p>
+<p>Echipa Origo deține certificări internaționale pentru Coffee Sensory Skills și Coffee Qgrading, programe prin care sunt definite standardele de calitate pentru cafeaua de specialitate. Acest lucru ne permite să avem control, dar și să abordăm cu creativitate  selecția cafelei  prăjirea ei și dezvoltarea fiecărui profil de gust.  Mostrele de cafea verde sunt prajite, degustate si evaluate pentru a identifica fermele care au obtinut recolte cu aceste caracteristici de calitate.<br> <br><strong>Pregătirea pachetelor pentru abonamentele de cafea are </strong><strong>loc în fiecare zi de miercuri. Astfel, toate comenzile plasate până marți, la 20.00, vor fi predate curierului miercuri.</strong></p>
+<p><strong>Transportul este inclus.</strong><br>Livrăm pachete de cafea de specialitate în toate orașele din țară, prin curier in 1 - 3 zile de la predarea comenzii. </p>
+<p><strong>Stabilește frecvența cu care vrei să îți trimitem cafeaua acasă, selectând una dintre urmatoarele două variante:</strong></p>
+<ul>
+<li>
+<strong>Degustător echilibrat</strong> : 2 pungi de cafea pe lună, trimise la interval de 2 săptămânii. O pungă conține 250 gr cafea.<br>
+</li>
+<li>
+<strong>Degustător entuziast:</strong> 4 pungi de cafea pe lună, câte 2 pungi trimise la interval de 2 săptămâni. O pungă conține 250 gr cafea.</li>
+</ul>
+<ul></ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>1 luna</s:tag>
+    <s:tag>abonament</s:tag>
+    <s:tag>cafea</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>1 lună / Degustător Echilibrat / Vreau cafea boabe pentru Espressor/Ibric/ Moka Pot</title>
+      <s:price currency="RON">120.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>1 lună / Degustător Echilibrat / Vreau cafea măcinată pentru Ibric</title>
+      <s:price currency="RON">120.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>1 lună / Degustător Echilibrat / Vreau cafea măcinată pentru Moka Pot</title>
+      <s:price currency="RON">120.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>1 lună / Degustător Echilibrat / Vreau cafea măcinată pentru Espressor</title>
+      <s:price currency="RON">120.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>1 lună / Degustător Echilibrat / Vreau cafea boabe pentru Filtru/Aeropress/V60/ French Press</title>
+      <s:price currency="RON">135.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>1 lună / Degustător Echilibrat / Vreau cafea măcinată pentru Filtru/Aeropress/V60</title>
+      <s:price currency="RON">135.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>1 lună / Degustător Echilibrat / Vreau cafea măcinată pentru French Press</title>
+      <s:price currency="RON">135.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>1 lună / Degustător Entuziast / Vreau cafea boabe pentru Espressor/Ibric/ Moka Pot</title>
+      <s:price currency="RON">215.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>1 lună / Degustător Entuziast / Vreau cafea măcinată pentru Ibric</title>
+      <s:price currency="RON">215.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>1 lună / Degustător Entuziast / Vreau cafea măcinată pentru Moka Pot</title>
+      <s:price currency="RON">215.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>1 lună / Degustător Entuziast / Vreau cafea măcinată pentru Espressor</title>
+      <s:price currency="RON">215.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>1 lună / Degustător Entuziast / Vreau cafea boabe pentru Filtru/Aeropress/V60/ French Press</title>
+      <s:price currency="RON">240.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>1 lună / Degustător Entuziast / Vreau cafea măcinată pentru Filtru/Aeropress/V60</title>
+      <s:price currency="RON">240.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>1 lună / Degustător Entuziast / Vreau cafea măcinată pentru French Press</title>
+      <s:price currency="RON">240.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>3 luni / Degustător Echilibrat / Vreau cafea boabe pentru Espressor/Ibric/ Moka Pot</title>
+      <s:price currency="RON">325.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>3 luni / Degustător Echilibrat / Vreau cafea măcinată pentru Ibric</title>
+      <s:price currency="RON">325.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>3 luni / Degustător Echilibrat / Vreau cafea măcinată pentru Moka Pot</title>
+      <s:price currency="RON">325.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>3 luni / Degustător Echilibrat / Vreau cafea măcinată pentru Espressor</title>
+      <s:price currency="RON">325.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>3 luni / Degustător Echilibrat / Vreau cafea boabe pentru Filtru/Aeropress/V60/ French Press</title>
+      <s:price currency="RON">360.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>3 luni / Degustător Echilibrat / Vreau cafea măcinată pentru Filtru/Aeropress/V60</title>
+      <s:price currency="RON">360.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>3 luni / Degustător Echilibrat / Vreau cafea măcinată pentru French Press</title>
+      <s:price currency="RON">360.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>3 luni / Degustător Entuziast / Vreau cafea boabe pentru Espressor/Ibric/ Moka Pot</title>
+      <s:price currency="RON">580.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>3 luni / Degustător Entuziast / Vreau cafea măcinată pentru Ibric</title>
+      <s:price currency="RON">580.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>3 luni / Degustător Entuziast / Vreau cafea măcinată pentru Moka Pot</title>
+      <s:price currency="RON">580.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>3 luni / Degustător Entuziast / Vreau cafea măcinată pentru Espressor</title>
+      <s:price currency="RON">580.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>3 luni / Degustător Entuziast / Vreau cafea boabe pentru Filtru/Aeropress/V60/ French Press</title>
+      <s:price currency="RON">620.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>3 luni / Degustător Entuziast / Vreau cafea măcinată pentru Filtru/Aeropress/V60</title>
+      <s:price currency="RON">620.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>3 luni / Degustător Entuziast / Vreau cafea măcinată pentru French Press</title>
+      <s:price currency="RON">620.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>6 luni / Degustător Echilibrat / Vreau cafea boabe pentru Espressor/Ibric/ Moka Pot</title>
+      <s:price currency="RON">615.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>6 luni / Degustător Echilibrat / Vreau cafea măcinată pentru Ibric</title>
+      <s:price currency="RON">615.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>6 luni / Degustător Echilibrat / Vreau cafea măcinată pentru Moka Pot</title>
+      <s:price currency="RON">615.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>6 luni / Degustător Echilibrat / Vreau cafea măcinată pentru Espressor</title>
+      <s:price currency="RON">615.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>6 luni / Degustător Echilibrat / Vreau cafea boabe pentru Filtru/Aeropress/V60/ French Press</title>
+      <s:price currency="RON">670.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>6 luni / Degustător Echilibrat / Vreau cafea măcinată pentru Filtru/Aeropress/V60</title>
+      <s:price currency="RON">670.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>6 luni / Degustător Echilibrat / Vreau cafea măcinată pentru French Press</title>
+      <s:price currency="RON">670.00</s:price>
+      <s:sku>AB RC MD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>6 luni / Degustător Entuziast / Vreau cafea boabe pentru Espressor/Ibric/ Moka Pot</title>
+      <s:price currency="RON">1090.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>6 luni / Degustător Entuziast / Vreau cafea măcinată pentru Ibric</title>
+      <s:price currency="RON">1090.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>6 luni / Degustător Entuziast / Vreau cafea măcinată pentru Moka Pot</title>
+      <s:price currency="RON">1090.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>6 luni / Degustător Entuziast / Vreau cafea măcinată pentru Espressor</title>
+      <s:price currency="RON">1090.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>6 luni / Degustător Entuziast / Vreau cafea boabe pentru Filtru/Aeropress/V60/ French Press</title>
+      <s:price currency="RON">1215.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>6 luni / Degustător Entuziast / Vreau cafea măcinată pentru Filtru/Aeropress/V60</title>
+      <s:price currency="RON">1215.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/6536312225871</id>
+      <title>6 luni / Degustător Entuziast / Vreau cafea măcinată pentru French Press</title>
+      <s:price currency="RON">1215.00</s:price>
+      <s:sku>AB RC HD</s:sku>
+      <s:grams>500</s:grams>
+    </s:variant>
+  </entry>
+</feed>

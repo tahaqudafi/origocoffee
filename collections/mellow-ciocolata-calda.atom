@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://origocoffee.ro/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://origocoffee.ro/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://origocoffee.ro/collections/mellow-ciocolata-calda.atom"/>
+  <title>Origo Coffee</title>
+  <updated>2025-01-03T00:33:33+02:00</updated>
+  <author>
+    <name>Origo Coffee</name>
+  </author>
+  <entry>
+    <id>https://origocoffee.ro/products/9559612129610</id>
+    <published>2025-01-03T00:33:33+02:00</published>
+    <updated>2025-01-03T00:33:33+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/mellow-sea-salt-hot-chocolate-copy"/>
+    <title>MELLOW MORROCAN MINT HOT CHOCOLATE</title>
+    <s:type></s:type>
+    <s:vendor>ciocolată caldă cu mentă marocană și 65% cacao, O&apos;Tuma, Nicaragua, 250g</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/37.png?v=1733329023"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>ciocolată caldă cu mentă marocană și 65% cacao, O&#39;Tuma, Nicaragua, 250g<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            95.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p class="MsoNormal" style="margin-left: .25in;"><span lang="RO" style="mso-ansi-language: RO;">Formula de ciocolată caldă bean-to-cup Mellow conține 65% cacao, cu mentă marocană. O tabletă mare de ciocolată O'Tuma, Nicaragua este răzuită fin pentru a obține o pudră de ciocolată caldă, peste care este adaugată mentă marocană. </span></p>
+<p class="MsoNormal" style="margin-left: .25in;"><b><span lang="RO" style="mso-ansi-language: RO;">Cum îți recomandăm să o prepari: </span></b><span lang="RO" style="mso-ansi-language: RO;">mixează 25g de ciocolată caldă cu 25ml apă fierbinte și 160ml de cremă de lapte. <b></b></span></p>
+<p class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;"> </span></p>
+<p class="MsoNormal" style="margin-left: .25in;"><span lang="RO" style="mso-ansi-language: RO;">Îți curatoriem tot ce-i mai bun în materie de produse complementare cafelei de specialitate. Ciocolata artizanală Mellow este produsă în Copenhaga, în șarje mici, utilizând doar câteva ingrediente atent selecționate, fără secrete. </span></p>
+<p class="MsoNormal" style="margin-left: .25in;"><span lang="RO" style="mso-ansi-language: RO;">Ingrediente: </span></p>
+<ul>
+<li class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">boabe de cacao</span></li>
+<li class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">zahăr din trestie</span></li>
+<li class="MsoNormal"><span lang="RO" style="mso-ansi-language: RO;">mentă marocană</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Ciocolată caldă</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9559612129610</id>
+      <title>Default Title</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku/>
+      <s:grams>250</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/9559610294602</id>
+    <published>2024-11-01T18:14:46+02:00</published>
+    <updated>2024-11-01T18:14:46+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/mellow-classic-hot-chocolate"/>
+    <title>MELLOW CLASSIC HOT CHOCOLATE</title>
+    <s:type></s:type>
+    <s:vendor>ciocolată caldă clasică cu 65% cacao, O&apos;Tuma, Nicaragua, 250g</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/38.png?v=1733329104"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>ciocolată caldă clasică cu 65% cacao, O&#39;Tuma, Nicaragua, 250g<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            95.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p style="margin-left: .25in;" class="MsoNormal"><span style="mso-ansi-language: RO;" lang="RO">Formula de ciocolată caldă bean-to-cup Mellow conține 65% cacao, single origin. Varietatea de cacao Trintario este cultivată de către organizația socială din Waslala, Nicaragua. Boabele sunt fermentate timp de 7 zile. </span></p>
+<p style="margin-left: .25in;" class="MsoNormal"><span style="mso-ansi-language: RO;" lang="RO">Profilul de gust este complex, plăcut, cu note de cacao, nuci, lemn dulce și note subtile de scorțișoară. Textura este cremoasă și catifelată. </span></p>
+<p style="margin-left: .25in;" class="MsoNormal"><b><span style="mso-ansi-language: RO;" lang="RO">Cum îți recomandăm să o prepari: </span></b><span style="mso-ansi-language: RO;" lang="RO">mixează 25g de ciocolată caldă cu 25ml apă fierbinte și 160ml de cremă de lapte. <b></b></span></p>
+<p class="MsoNormal"><span style="mso-ansi-language: RO;" lang="RO"> </span></p>
+<p style="margin-left: .25in;" class="MsoNormal"><span style="mso-ansi-language: RO;" lang="RO">Îți curatoriem tot ce-i mai bun în materie de produse complementare cafelei de specialitate. Ciocolata artizanală Mellow este produsă în Copenhaga, în șarje mici, utilizând doar câteva ingrediente atent selecționate, fără secrete. </span></p>
+<p style="margin-left: .25in;" class="MsoNormal"><span style="mso-ansi-language: RO;" lang="RO">Ingrediente: </span></p>
+<ul>
+<li class="MsoNormal"><span style="mso-ansi-language: RO;" lang="RO">boabe de cacao</span></li>
+<li class="MsoNormal"><span style="mso-ansi-language: RO;" lang="RO">zahăr din trestie</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Ciocolată caldă</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9559610294602</id>
+      <title>Default Title</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>250</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/9559610589514</id>
+    <published>2024-11-01T18:13:03+02:00</published>
+    <updated>2024-11-01T18:13:03+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/mellow-classic-hot-chocolate-copy"/>
+    <title>MELLOW SEA SALT HOT CHOCOLATE</title>
+    <s:type></s:type>
+    <s:vendor>ciocolată caldă cu sare de mare și 65% cacao, O&apos;Tuma, Nicaragua, 250g</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/36.png?v=1733329053"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>ciocolată caldă cu sare de mare și 65% cacao, O&#39;Tuma, Nicaragua, 250g<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            95.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p style="margin-left: .25in;" class="MsoNormal"><span style="mso-ansi-language: RO;" lang="RO">Formula de ciocolată caldă bean-to-cup Mellow conține 65% cacao, cu sare de mare. O tabletă mare de ciocolată O'Tuma, Nicaragua este răzuită fin pentru a obține o pudră de ciocolată caldă, peste care este adaugată sare de mare din Marea Kattegat. </span></p>
+<p style="margin-left: .25in;" class="MsoNormal"><b><span style="mso-ansi-language: RO;" lang="RO">Cum îți recomandăm să o prepari: </span></b><span style="mso-ansi-language: RO;" lang="RO">mixează 25g de ciocolată caldă cu 25ml apă fierbinte și 160ml de cremă de lapte. <b></b></span></p>
+<p class="MsoNormal"><span style="mso-ansi-language: RO;" lang="RO"> </span></p>
+<p style="margin-left: .25in;" class="MsoNormal"><span style="mso-ansi-language: RO;" lang="RO">Îți curatoriem tot ce-i mai bun în materie de produse complementare cafelei de specialitate. Ciocolata artizanală Mellow este produsă în Copenhaga, în șarje mici, utilizând doar câteva ingrediente atent selecționate, fără secrete. </span></p>
+<p style="margin-left: .25in;" class="MsoNormal"><span style="mso-ansi-language: RO;" lang="RO">Ingrediente: </span></p>
+<ul>
+<li class="MsoNormal"><span style="mso-ansi-language: RO;" lang="RO">boabe de cacao</span></li>
+<li class="MsoNormal"><span style="mso-ansi-language: RO;" lang="RO">zahăr din trestie</span></li>
+<li class="MsoNormal"><span style="mso-ansi-language: RO;" lang="RO">sare de mare</span></li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>Ciocolată caldă</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9559610589514</id>
+      <title>Default Title</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku/>
+      <s:grams>250</s:grams>
+    </s:variant>
+  </entry>
+</feed>

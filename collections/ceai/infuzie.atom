@@ -1,0 +1,694 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://origocoffee.ro/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://origocoffee.ro/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://origocoffee.ro/collections/ceai.atom"/>
+  <title>Origo Coffee</title>
+  <updated>2025-04-25T13:24:14+03:00</updated>
+  <author>
+    <name>Origo Coffee</name>
+  </author>
+  <entry>
+    <id>https://origocoffee.ro/products/3176851909</id>
+    <published>2025-04-25T13:24:14+03:00</published>
+    <updated>2025-04-25T13:24:14+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/ceai-verde-citronella"/>
+    <title>GREEN TEA CITRONELLA</title>
+    <s:type>Ceai</s:type>
+    <s:vendor>floral, citric, catifelat</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/image_3c53f5b3-6dcd-49c2-ab45-c482843697c9.jpg?v=1668172798"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>floral, citric, catifelat<br>
+        <strong>Type: </strong>Ceai<br>
+        <strong>Price: </strong>
+            50.00 - 350.00
+            <a href="https://origocoffee.ro/products/ceai-verde-citronella">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<p>Green Tea Citronella este un mix floral și citric de ceai verde cu lemongrass și bucăți de lămâie. Împreună dezvoltă o ceașcă dulce, cu o textură catifelată și o aromă proaspătă florală.</p>
+<p><strong>Compoziție și cum se reflectă aceasta în profilul de gust</strong></p>
+<ul>
+<li>ceai verde (89.7%) – oferă în ceașcă o textură catifelată</li>
+<li>lemongrass (5%) și bucăți de lămâie granulate (5.3%) – dezvoltă caracterul citric al ceaiului</li>
+</ul>
+<p><strong>Preparare</strong></p>
+<p>Cantitate: 2gr / 100ml apă            Temperatură: 75-85 C                    Timp: 3-5 minute</p>
+<p><strong>Indicații de servire</strong></p>
+<p>După trecerea timpului recomandat pentru preparare, separați imediat mixul de ceai și apă. Astfel evitați supraextracția și o senzație uscată.</p>
+<p>Serviți ceaiul imediat după preparare – odată cu pierderea temperaturii, scade intensitatea aromelor.</p>
+<p>Gustați ceaiul înainte de a-i adauga îndulcitori. Natural, acesta dezvoltă aciditate si dulceață.</p>
+</li>
+<li>
+<p><b>Livrăm</b> <b>pachete</b><b> de </b><b>cafea</b><b> de </b><b>specialitate</b> <b>în</b> <b>toate</b> <b>orașele</b><b> din </b><b>țară</b><b>, </b><b>prin</b> <b>curier</b><b> - </b><b>pentru</b> <b>dimineți</b> <b>și</b> <b>pauze</b><b> de </b><b>lucru</b> <b>relaxante</b><b>, </b><b>acasă</b><b>.</b></p>
+<p>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>ceai</s:tag>
+    <s:tag>verde</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/3176851909</id>
+      <title>100</title>
+      <s:price currency="RON">50.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>100</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/3176851909</id>
+      <title>1000</title>
+      <s:price currency="RON">350.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/3176902405</id>
+    <published>2025-02-07T15:27:04+02:00</published>
+    <updated>2025-02-07T15:27:04+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/infuzie-appelsin"/>
+    <title>APELSIN &amp; MINT</title>
+    <s:type>Ceai</s:type>
+    <s:vendor>fructat, suculent, răcoritor</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/5.ApelsinMint-fata.jpg?v=1667471375"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>fructat, suculent, răcoritor<br>
+        <strong>Type: </strong>Ceai<br>
+        <strong>Price: </strong>
+            60.00 - 430.00
+            <a href="https://origocoffee.ro/products/infuzie-appelsin">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<p>Appelsin &amp; Mint este o infuzie relaxantă de 7 ingrediente, potrivită pentru orice vreme, servită atât caldă cât și rece, cu gheață. Împreună în ceașcă, cele 7 ingrediente dezvoltă o textură suculentă, o dulceață ridicată și un gust fructat răcoritor.</p>
+<p><strong>Compoziție și cum se reflectă aceasta în profilul de gust</strong></p>
+<ul>
+<li>bucăți de mere (31.5%), fulgi de morcov (25%), fulgi de portocale (15.5%) – contribuie prin textură suculentă și note fructate</li>
+<li>petale de trandafir (8.5%), gălbenele (2,5%), hibiscus (8.5%) – completează profilul de gust cu note florale</li>
+<li>frunze de eucalipt (8.5%) – oferă ceaiului caracterul răcoritor</li>
+</ul>
+<p><strong>Preparare</strong></p>
+<p>Cantitate: 2gr / 100ml apă            Temperatură: 95-100 C                  Timp: 5-8 minute</p>
+<p><strong>Indicații de servire: </strong></p>
+<p>După trecerea timpului recomandat pentru preparare, separați imediat mixul de ceai și apă. Astfel evitați supraextracția și o senzație uscată.</p>
+<p>Serviți ceaiul imediat după preparare – odată cu pierderea temperaturii, scade intensitatea aromelor.</p>
+<p>Gustați ceaiul înainte de a-i adauga îndulcitori. Natural, acesta dezvoltă aciditate si dulceață.</p>
+<p>Appelsin &amp; Mint poate fi servit și rece, peste gheață, pentru o aciditate mai scăzută și o senzație răcoritoare mai intensă.</p>
+</li>
+<li>
+<p><b>Livrăm</b> <b>pachete</b><b> de </b><b>cafea</b><b> de </b><b>specialitate</b> <b>în</b> <b>toate</b> <b>orașele</b><b> din </b><b>țară</b><b>, </b><b>prin</b> <b>curier</b><b> - </b><b>pentru</b> <b>dimineți</b> <b>și</b> <b>pauze</b><b> de </b><b>lucru</b> <b>relaxante</b><b>, </b><b>acasă</b><b>.</b></p>
+<p>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>ceai</s:tag>
+    <s:tag>infuzie</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/3176902405</id>
+      <title>100</title>
+      <s:price currency="RON">60.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>100</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/3176902405</id>
+      <title>1000</title>
+      <s:price currency="RON">430.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/9616746578250</id>
+    <published>2024-12-16T12:01:39+02:00</published>
+    <updated>2024-12-16T12:01:39+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/cascara-guatemala-washed"/>
+    <title>CASCARA GUATEMALA WASHED</title>
+    <s:type>Ceai</s:type>
+    <s:vendor>fructat, racoritor, suculent</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/cascara-Guatemala-Washed-fata-galbencorect.png?v=1734343296"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>fructat, racoritor, suculent<br>
+        <strong>Type: </strong>Ceai<br>
+        <strong>Price: </strong>
+            26.00 - 209.00
+            <a href="https://origocoffee.ro/products/cascara-guatemala-washed">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<p dir="ltr"><span>Cascara Guatemala este o infuzie dulce-acrișoară, fructată, suculentă, din pulpa uscată a boabelor de cafea, potrivită pentru orice vreme, care poate fi savurată atât caldă, cât și rece, cu gheață. </span></p>
+<p dir="ltr"><span>Cascara are cu 50% mai puțină cofeină decât cafeaua arabica. </span></p>
+<p dir="ltr"><span>Cascara Guatemala provine de la ferma de cafea Santa Isabel, situată la o altitudine cuprinsă între 1.200 și 1.400 m. Toate cafelele produse la Finca Santa Isabel sunt cultivate sub umbra densă a unui ecosistem puternic protejat. Ghidat de principiile sale de a conserva mediul înconjurător, fermierul care se ocupă de recoltă, Alex Keller, a început să exploreze practicile biodinamice pentru a îmbunătăți sănătatea și calitatea cafelelor sale. </span></p>
+<p dir="ltr"><span>Rezultatul este o cascara de o calitate excelentă, certificată organic. Cascara este obținută în timpul procesului de decojire a bobului de cafea din cireașa de cafea, apoi ceea ce rezultă este uscat pe paturi africane. Cafeaua din care provine această cascara a fost procesată prin spălare. </span></p>
+<p dir="ltr"><span>În ceașcă, cascara dezvoltă o textură suculentă, delicată și un gust fructat dulce-acrișor. </span></p>
+<p dir="ltr"><span>Compoziție și cum se reflectă aceasta în profilul de gust</span></p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>pulpă uscată rezultată din cireașa boabelor de cafea, ferma Santa Isabel, 1.200-1.400 m altitudine - textură suculentă, delicată. Infuzia este dulce acrișoară, plăcut fructată. </span></p>
+</li>
+</ul>
+<p dir="ltr"><strong>Preparare</strong></p>
+<p dir="ltr">Rețeta caldă</p>
+<p dir="ltr"><span>Cantitate: 3gr / 100ml apă            Temperatură: 95 C                  Timp: 5 minute</span></p>
+<p dir="ltr">Rețeta rece</p>
+<p dir="ltr"><span>Cantitate: 3.5gr / 100ml apă            Temperatura camerei                  Timp: 8 ore</span></p>
+<p dir="ltr"><strong>Indicații de servire:</strong></p>
+<p dir="ltr"><span>După trecerea timpului recomandat pentru preparare, separați imediat mixul de cascara și apă. Astfel evitați supraextracția și o senzație uscată.</span></p>
+<p dir="ltr"><span>Serviți infuzia imediat după preparare – odată cu pierderea temperaturii, scade intensitatea aromelor.</span></p>
+<p dir="ltr"><span>Gustați infuzia înainte de a-i adauga îndulcitori. Natural, acesta dezvoltă aciditate si dulceață.</span></p>
+<p dir="ltr"><span>Cascara Guatemala poate fi servită și rece, peste gheață, pentru o aciditate mai scăzută și o senzație răcoritoare mai intensă.</span></p>
+</li>
+<li>
+<p><b>Livrăm</b> <b>pachete</b><b> de </b><b>cafea</b><b> de </b><b>specialitate</b> <b>în</b> <b>toate</b> <b>orașele</b><b> din </b><b>țară</b><b>, </b><b>prin</b> <b>curier</b><b> - </b><b>pentru</b> <b>dimineți</b> <b>și</b> <b>pauze</b><b> de </b><b>lucru</b> <b>relaxante</b><b>, </b><b>acasă</b><b>.</b></p>
+<p>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>ceai</s:tag>
+    <s:tag>infuzie</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9616746578250</id>
+      <title>100</title>
+      <s:price currency="RON">26.00</s:price>
+      <s:sku/>
+      <s:grams>100</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9616746578250</id>
+      <title>1000</title>
+      <s:price currency="RON">209.00</s:price>
+      <s:sku/>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/9616738156874</id>
+    <published>2024-12-16T11:52:51+02:00</published>
+    <updated>2024-12-16T11:52:51+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/cascara-guatemala-natural"/>
+    <title>CASCARA GUATEMALA NATURAL</title>
+    <s:type>Ceai</s:type>
+    <s:vendor>floral, dulce, delicat</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/cascara-Guatemala-Natural-fata-galben-corect.png?v=1734342760"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>floral, dulce, delicat<br>
+        <strong>Type: </strong>Ceai<br>
+        <strong>Price: </strong>
+            26.00 - 209.00
+            <a href="https://origocoffee.ro/products/cascara-guatemala-natural">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<p dir="ltr"><span>Cascara Guatemala este o infuzie dulce, florală, delicată, din pulpa uscată a boabelor de cafea, potrivită pentru orice vreme, care poate fi savurată atât caldă, cât și rece, cu gheață. </span></p>
+<p dir="ltr"><span>Cascara are cu 50% mai puțină cofeină decât cafeaua arabica. </span></p>
+<p dir="ltr"><span>Cascara Guatemala provine de la ferma de cafea Santa Isabel, situată la o altitudine cuprinsă între 1.200 și 1.400 m. Toate cafelele produse la Finca Santa Isabel sunt cultivate sub umbra densă a unui ecosistem puternic protejat. Ghidat de principiile sale de a conserva mediul înconjurător, fermierul care se ocupă de recoltă, Alex Keller, a început să exploreze practicile biodinamice pentru a îmbunătăți sănătatea și calitatea cafelelor sale. </span></p>
+<p dir="ltr"><span>Rezultatul este o cascara de o calitate excelentă, certificată organic. Pentru a o obține, cafeaua este mai întâi uscată cu coajă, pe paturi ridicate în primele câteva zile, apoi pe o platformă. După această etapă de uscare și o perioadă de repaus, cafeaua este decojită. Coaja este recuperată, apoi trecută printr-o sită pentru a îndepărta praful, particulele mici și impuritățile nedorite. </span></p>
+<p dir="ltr"><span>Cafeaua din care provine această cascara a fost procesată natural. </span></p>
+<p dir="ltr"><span>În ceașcă, cascara dezvoltă o textură delicată și un gust floral, dulceag. </span></p>
+<p dir="ltr"><strong>Compoziție și cum se reflectă aceasta în profilul de gust</strong></p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>pulpă uscată rezultată din cireașa boabelor de cafea, ferma Santa Isabel, 1.200-1.400 m altitudine - textură delicată, fină. Infuzia este florală, dulce.</span></p>
+</li>
+</ul>
+<p dir="ltr"><strong>Preparare</strong></p>
+<p dir="ltr"><span>Rețeta caldă</span></p>
+<p dir="ltr"><span>Cantitate: 3gr / 100ml apă            Temperatură: 95 C                  Timp: 5 minute</span></p>
+<p dir="ltr"><span>Rețeta rece</span></p>
+<p dir="ltr"><span>Cantitate: 3.5gr / 100ml apă            Temperatura camerei                  Timp: 8 ore</span></p>
+<p><span style="font-size: 0.875rem;"><b><br></b></span></p>
+<p dir="ltr"><strong>Indicații de servire:</strong></p>
+<p dir="ltr"><span>După trecerea timpului recomandat pentru preparare, separați imediat mixul de cascara și apă. Astfel evitați supraextracția și o senzație uscată.</span></p>
+<p dir="ltr"><span>Serviți infuzia imediat după preparare – odată cu pierderea temperaturii, scade intensitatea aromelor.</span></p>
+<p dir="ltr"><span>Gustați infuzia înainte de a-i adauga îndulcitori. Natural, acesta dezvoltă aciditate si dulceață.</span></p>
+<p dir="ltr"><span>Cascara Guatemala poate fi servită și rece, peste gheață, pentru o aciditate mai scăzută și o senzație răcoritoare mai intensă.</span></p>
+</li>
+<li>
+<p><b>Livrăm</b> <b>pachete</b><b> de </b><b>cafea</b><b> de </b><b>specialitate</b> <b>în</b> <b>toate</b> <b>orașele</b><b> din </b><b>țară</b><b>, </b><b>prin</b> <b>curier</b><b> - </b><b>pentru</b> <b>dimineți</b> <b>și</b> <b>pauze</b><b> de </b><b>lucru</b> <b>relaxante</b><b>, </b><b>acasă</b><b>.</b></p>
+<p>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>ceai</s:tag>
+    <s:tag>infuzie</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9616738156874</id>
+      <title>100</title>
+      <s:price currency="RON">26.00</s:price>
+      <s:sku/>
+      <s:grams>100</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9616738156874</id>
+      <title>1000</title>
+      <s:price currency="RON">209.00</s:price>
+      <s:sku/>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/9442271232330</id>
+    <published>2024-08-20T11:01:16+03:00</published>
+    <updated>2024-08-20T11:01:16+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/coffee-leaves"/>
+    <title>Coffee Leaves</title>
+    <s:type>Ceai</s:type>
+    <s:vendor>floral, răcoritor, delicat</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/CoffeeLeaves-fata.png?v=1724140292"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>floral, răcoritor, delicat<br>
+        <strong>Type: </strong>Ceai<br>
+        <strong>Price: </strong>
+            21.00 - 307.00
+            <a href="https://origocoffee.ro/products/coffee-leaves">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li dir="ltr" aria-level="1">
+<p dir="ltr"><span>Coffee Leaves Infusion este o infuzie delicată, plăcută, din frunze de cafea, potrivită pentru orice vreme. Poate fi savurată atât caldă, cât și rece, cu gheață. </span></p>
+<p dir="ltr"><span>Frunzele provin de la ferma de cafea Las Terrazas del Pisque, o fermă atipică. Situată în mijlocul deșertului, în Ecuador, la o altitudine de 2.000 m, ferma este susținută printr-un întreg ecosistem creat de la zero, într-o zonă aridă. Arnaud Causse, fermierul care se ocupă de recoltă, a depus personal toate eforturile pentru a plantat aici 25 de specii de arbori, plante și arbuști care să creeze umbră, printre care și inga, acacia, lămâi, copaci de avocado. Fermierul este recunoscut pentru faptul că nu folosește pesticide și își tratează arborii de cafea cu uleiuri esențiale de levănțică și rozmarin, produse de el însuși. După recoltă, frunzele de cafea sunt păstrate și puse la uscat pentru a fi folosite la infuzii. </span></p>
+<p dir="ltr"><span>Coffee Leaves Infusion este rezultatul unui întreg ecosistem și practicii de o viață dedicate sustenabilității și biodiversității. </span></p>
+<p dir="ltr"><span>În ceașcă, frunzele de cafea dezvoltă o textură fină, delicată, o dulceață subtilă și un gust floral răcoritor. </span></p>
+<p dir="ltr"><span><b><br></b></span></p>
+<p dir="ltr"><strong>Compoziție și cum se reflectă aceasta în profilul de gust</strong></p>
+<ul>
+<li dir="ltr" aria-level="1">
+<p dir="ltr" role="presentation"><span>frunze de cafea arabica, ferma Terrazas del Pisque, 2.000 m altitudine – textură fină, delicată, culoare aurie plăcută. Infuzia este dulce, clară, cu note care amintesc de miere, piersică albă, acacia, flori de tei, iasomie. </span></p>
+</li>
+</ul>
+<p dir="ltr"><br></p>
+<p dir="ltr"><strong>Preparare</strong></p>
+<p dir="ltr"><span>Rețetă caldă</span></p>
+<p dir="ltr"><span>Cantitate: 1.4gr / 100ml apă            Temperatură: 95 C                  Timp: 4 minute</span></p>
+<p dir="ltr"><span>Rețetă rece</span></p>
+<p dir="ltr"><span>Cantitate: 1.3gr / 100ml apă            Temperatură: camerei                  Timp: 8 ore</span></p>
+<p dir="ltr"><br></p>
+<p dir="ltr"><strong>Indicații de servire</strong></p>
+<p dir="ltr"><span>După trecerea timpului recomandat pentru preparare, separați imediat mixul de frunze și apă. Astfel evitați supraextracția și o senzație uscată.</span></p>
+<p dir="ltr"><span>Serviți ceaiul imediat după preparare – odată cu pierderea temperaturii, scade intensitatea aromelor.</span></p>
+<p dir="ltr"><span>Gustați ceaiul înainte de a-i adauga îndulcitori. Natural, acesta dezvoltă aciditate si dulceață.</span></p>
+<p dir="ltr"><span>Coffee Leaves Infusion poate fi servit și rece, peste gheață, pentru o aciditate mai scăzută și o senzație răcoritoare mai intensă.</span></p>
+</li>
+<li>
+<p><b>Livrăm</b> <b>pachete</b><b> de </b><b>cafea</b><b> de </b><b>specialitate</b> <b>în</b> <b>toate</b> <b>orașele</b><b> din </b><b>țară</b><b>, </b><b>prin</b> <b>curier</b><b> - </b><b>pentru</b> <b>dimineți</b> <b>și</b> <b>pauze</b><b> de </b><b>lucru</b> <b>relaxante</b><b>, </b><b>acasă</b><b>.</b></p>
+<p>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>ceai</s:tag>
+    <s:tag>infuzie</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9442271232330</id>
+      <title>50</title>
+      <s:price currency="RON">21.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>100</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9442271232330</id>
+      <title>1000</title>
+      <s:price currency="RON">307.00</s:price>
+      <s:sku/>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/3176851653</id>
+    <published>2023-05-22T11:12:04+03:00</published>
+    <updated>2023-05-22T11:12:04+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/ceai-negru-earl-grey"/>
+    <title>BLACK TEA EARL GREY</title>
+    <s:type>Ceai</s:type>
+    <s:vendor>intens, lemnos, citric, elegant</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/2.BlackTeaEarlGrey-fata.jpg?v=1667471285"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>intens, lemnos, citric, elegant<br>
+        <strong>Type: </strong>Ceai<br>
+        <strong>Price: </strong>
+            50.00 - 350.00
+            <a href="https://origocoffee.ro/products/ceai-negru-earl-grey">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<p>Earl Grey este un mix elegant de ceai negru cu ulei din coajă de citrice. În ceașcă, ceaiul dezvoltă o aromă puternică și persistentă, cu note lemnoase și citrice, completată de o corpolență elegantă.</p>
+<p><strong>Compoziție și cum se reflectă aceasta în profilul de gust</strong></p>
+<ul>
+<li>ceai negru (98%) – contribuie prin textură și complexitate în ceașcă</li>
+<li>ulei din coajă din citrice (2%) – oferă caracterul citric, elegant, specific Earl Grey</li>
+</ul>
+<p><strong>Preparare</strong></p>
+<p>Cantitate: 2gr / 100ml apă            Temperatură: 85-95 C                    Timp: 1-3 minute</p>
+<p><strong>Indicații de servire </strong></p>
+<p>După trecerea timpului recomandat pentru preparare, separați imediat mixul de ceai și apă. Astfel evitați supraextracția și o senzație uscată.</p>
+<p>Serviți ceaiul imediat după preparare – odată cu pierderea temperaturii, scade intensitatea aromelor.</p>
+<p>Gustați ceaiul înainte de a-i adauga îndulcitori. Natural, acesta dezvoltă aciditate si dulceață.</p>
+<p>Dacă adăugați lapte la Black Tea Earl Grey este recomandat ca acesta să fie la temperatura camerei pentru a evita șocul termic – care ar dezvolta în ceașcă o senzație de uscat.</p>
+</li>
+<li>
+<p><b>Livrăm</b> <b>pachete</b><b> de </b><b>cafea</b><b> de </b><b>specialitate</b> <b>în</b> <b>toate</b> <b>orașele</b><b> din </b><b>țară</b><b>, </b><b>prin</b> <b>curier</b><b> - </b><b>pentru</b> <b>dimineți</b> <b>și</b> <b>pauze</b><b> de </b><b>lucru</b> <b>relaxante</b><b>, </b><b>acasă</b><b>.</b></p>
+<p>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Îți</b> <b>mulțumim</b> <b>că</b><b> ne </b><b>împărtășești</b> <b>pasiunea</b> <b>pentru</b> <b>cafea</b><b>! </b></p>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>ceai</s:tag>
+    <s:tag>negru</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/3176851653</id>
+      <title>100</title>
+      <s:price currency="RON">50.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>100</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/3176851653</id>
+      <title>1000</title>
+      <s:price currency="RON">350.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/3176866757</id>
+    <published>2022-11-11T14:52:56+02:00</published>
+    <updated>2022-11-11T14:52:56+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/ceai-negru-studio-54"/>
+    <title>BLACK TEA STUDIO 54</title>
+    <s:type>Ceai</s:type>
+    <s:vendor>floral, fructat, catifelat</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/image_1448b639-1eba-4d7f-b2d2-2998520cd732.jpg?v=1668171181"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>floral, fructat, catifelat<br>
+        <strong>Type: </strong>Ceai<br>
+        <strong>Price: </strong>
+            50.00 - 350.00
+            <a href="https://origocoffee.ro/products/ceai-negru-studio-54">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<p>Black Tea Studio 54 este un ceai negru într-un mix cu ingrediente speciale – șampanie, căpșune și flori. Împreună vor dezvolta în ceașcă o textură catifelată, o dulceață ridicată și un gust complex prin note florale și fructate.</p>
+<p><strong>Compoziție și cum se reflectă aceasta în profilul de gust</strong></p>
+<ul>
+<li>ceai negru (95%) – contribuie prin textură și complexitate în ceașcă</li>
+<li>gălbenele (1.8%), flori de porumb (0.4%) – completează profilul de gust cu note florale</li>
+<li>căpșune, smântână și vin spumant (2.8%) – oferă o corpolență specifică, ceaiul devine catifelat și elegant în gust</li>
+</ul>
+<p><strong>Preparare</strong></p>
+<p>Cantitate: 2gr / 100ml apă            Temperatură: 85-95 C                    Timp: 1-3 minute</p>
+<p><strong>Indicații de servire </strong></p>
+<p>După trecerea timpului recomandat pentru preparare, separați imediat mixul de ceai și apă. Astfel evitați supraextracția și o senzație uscată.</p>
+<p>Serviți ceaiul imediat după preparare – odată cu pierderea temperaturii, scade intensitatea aromelor.</p>
+<p>Gustați ceaiul înainte de a-i adauga îndulcitori. Natural, acesta dezvoltă aciditate si dulceață.</p>
+</li>
+<li>
+<p><b>Livrăm</b> <b>pachete</b><b> de </b><b>cafea</b><b> de </b><b>specialitate</b> <b>în</b> <b>toate</b> <b>orașele</b><b> din </b><b>țară</b><b>, </b><b>prin</b> <b>curier</b><b> - </b><b>pentru</b> <b>dimineți</b> <b>și</b> <b>pauze</b><b> de </b><b>lucru</b> <b>relaxante</b><b>, </b><b>acasă</b><b>.</b></p>
+<p>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>ceai</s:tag>
+    <s:tag>negru</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/3176866757</id>
+      <title>100</title>
+      <s:price currency="RON">50.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>100</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/3176866757</id>
+      <title>1000</title>
+      <s:price currency="RON">350.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/3176896901</id>
+    <published>2020-12-15T09:20:22+02:00</published>
+    <updated>2020-12-15T09:20:22+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/infuzie-camomilla"/>
+    <title>CAMOMILLA</title>
+    <s:type>Ceai</s:type>
+    <s:vendor>floral, citric, catifelat</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/3.Camomilla-fata.jpg?v=1667471316"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>floral, citric, catifelat<br>
+        <strong>Type: </strong>Ceai<br>
+        <strong>Price: </strong>
+            50.00 - 690.00
+            <a href="https://origocoffee.ro/products/infuzie-camomilla">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<p>Camomilla este o infuzie de mușețel într-un un mix de ingrediente care îi oferă complexitate – lemongrass, măceșe și lemn de santal. Împreună dezvoltă un gust dulce, floral cu note citrice și o textură catifelată.</p>
+<p><strong>Compoziție și cum se reflectă aceasta în profilul de gust</strong></p>
+<ul>
+<li>mușețel (64.5%) – dezvoltă caracterul catifelat în ceașcă</li>
+<li>lemongrass (15%), măceșe (10%) – completează profilul de gust cu note citrice</li>
+<li>lemn de santal (7.5%) – contribuie prin corpolență și textură catifelată</li>
+</ul>
+<p><strong>Preparare</strong></p>
+<p>Cantitate: 2gr / 100ml apă            Temperatură: 75-85 C                    Timp: 3-5 minute</p>
+<p><strong>Indicații de servire </strong></p>
+<p>După trecerea timpului recomandat pentru preparare, separați imediat mixul de ceai și apă. Astfel evitați supraextracția și o senzație uscată.</p>
+<p>Serviți ceaiul imediat după preparare – odată cu pierderea temperaturii, scade intensitatea aromelor.</p>
+<p>Gustați ceaiul înainte de a-i adauga îndulcitori. Natural, acesta dezvoltă aciditate si dulceață.</p>
+</li>
+<li>
+<p><b>Livrăm</b> <b>pachete</b><b> de </b><b>cafea</b><b> de </b><b>specialitate</b> <b>în</b> <b>toate</b> <b>orașele</b><b> din </b><b>țară</b><b>, </b><b>prin</b> <b>curier</b><b> - </b><b>pentru</b> <b>dimineți</b> <b>și</b> <b>pauze</b><b> de </b><b>lucru</b> <b>relaxante</b><b>, </b><b>acasă</b><b>.</b></p>
+<p>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>ceai</s:tag>
+    <s:tag>infuzie</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/3176896901</id>
+      <title>50</title>
+      <s:price currency="RON">50.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>50</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/3176896901</id>
+      <title>1000</title>
+      <s:price currency="RON">690.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/3176815749</id>
+    <published>2020-11-04T15:28:57+02:00</published>
+    <updated>2020-11-04T15:28:57+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/ceai-alb-spirulina"/>
+    <title>WHITE TEA SPIRULINA</title>
+    <s:type>Ceai</s:type>
+    <s:vendor>floral, citric, cremos</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/1.WhiteTeaSpirulina-fata.jpg?v=1667471009"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>floral, citric, cremos<br>
+        <strong>Type: </strong>Ceai<br>
+        <strong>Price: </strong>
+            50.00 - 750.00
+            <a href="https://origocoffee.ro/products/ceai-alb-spirulina">(2 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<p><span style="font-weight: 400;">White Tea Spirulina este un ceai cu un caracter floral. Datorită mixul de ingrediente – jiao gu lan, mușețel, floare de lumânărică, portocală, spirulină, noni și gaviola, infuzia dezvoltă un gust dulce și o textură densă, cremoasă. </span></p>
+<br>
+<p><b>Compoziție și cum se reflectă aceasta în profilul de gust</b></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">ceai alb (82.25%), jiao gu lan (4%), mușețel (1.75%), floare de Lumânărică (1.75%) – dezvoltă caracterul floral și dulceața în ceașcă</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">coji de portocale (5%) – completează profilul de gust cu note citrice</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">spirulină (1.75%), noni și gaviola (3.5%) – contribuie prin corpolență untoasă</span></li>
+</ul>
+<br>
+<p><b>Preparare</b></p>
+<p><span style="font-weight: 400;">Cantitate: 2gr / 100ml apă</span> <span style="font-weight: 400;">Temperatură: 75-85 C</span> <span style="font-weight: 400;">Timp: 1-3 minute</span></p>
+<br>
+<p><b>Indicații de servire </b></p>
+<p><span style="font-weight: 400;">După trecerea timpului recomandat pentru preparare, separați imediat mixul de ceai și apă. Astfel evitați supraextracția și o senzație uscată.</span></p>
+<p><span style="font-weight: 400;">Serviți ceaiul imediat după preparare – odată cu pierderea temperaturii, scade intensitatea aromelor. </span></p>
+<p><span style="font-weight: 400;">Gustați ceaiul înainte de a-i adauga îndulcitori. Natural, acesta dezvoltă aciditate si dulceață.</span></p>
+<p><span style="font-weight: 400;">White Tea Spirulina poate fi servit și rece, peste gheață, pentru o dulceață mai ridicată și un post-gust floral mai puternic.</span></p>
+<br>
+</li>
+<li>
+<p><b>Livrăm</b> <b>pachete</b><b> de </b><b>cafea</b><b> de </b><b>specialitate</b> <b>în</b> <b>toate</b> <b>orașele</b><b> din </b><b>țară</b><b>, </b><b>prin</b> <b>curier</b><b> - </b><b>pentru</b> <b>dimineți</b> <b>și</b> <b>pauze</b><b> de </b><b>lucru</b> <b>relaxante</b><b>, </b><b>acasă</b><b>.</b></p>
+<p>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>.</b></p>
+</li>
+</ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>acasa</s:tag>
+    <s:tag>alb</s:tag>
+    <s:tag>ceai</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/3176815749</id>
+      <title>50</title>
+      <s:price currency="RON">50.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>50</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/3176815749</id>
+      <title>1000</title>
+      <s:price currency="RON">750.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+  </entry>
+</feed>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://origocoffee.ro/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://origocoffee.ro/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://origocoffee.ro/collections/lapte-alternativ.atom"/>
+  <title>Origo Coffee</title>
+  <updated>2023-08-28T17:35:50+03:00</updated>
+  <author>
+    <name>Origo Coffee</name>
+  </author>
+  <entry>
+    <id>https://origocoffee.ro/products/8476875653450</id>
+    <published>2023-08-28T17:35:50+03:00</published>
+    <updated>2023-08-28T17:35:50+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/roa-lapte-de-ovaz"/>
+    <title>ROA Barista Oat M*lk</title>
+    <s:type>Lapte alternativ</s:type>
+    <s:vendor>lapte de ovăz - ingrediente puține, textură cremoasă, gust echilibrat</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/be517b_88a7b619367e4e78944962804a9b3b27_mv2_jpg.jpg?v=1693229377"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>lapte de ovăz - ingrediente puține, textură cremoasă, gust echilibrat<br>
+        <strong>Type: </strong>Lapte alternativ<br>
+        <strong>Price: </strong>
+            20.00 - 8196.00
+            <a href="https://origocoffee.ro/products/roa-lapte-de-ovaz">(6 variants)</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+</ul>
+<p>L-am găsit și îl împărtășim cu tine. Un nou produs inovativ care complimentează cafeaua de specialitate.</p>
+<p><span style="font-size: 0.875rem;">În căutarea unei cești perfecte cu lapte alternativ, ne-am dorit să bifăm 3 criterii esențiale: gust </span><span style="font-size: 0.875rem;">echilibrat, textură cremoasă și o etichetă curată.</span></p>
+<p><strong style="font-size: 0.875rem;">ROA Oat M*lk</strong><span style="font-size: 0.875rem;"> este un lapte alternativ testat, degustat și apreciat de la barista până în prăjtorie. L-am </span><span style="font-size: 0.875rem;">ales pentru cafenele Origo și ne-a plăcut atât de mult încât l-am inclus în portofoliul nostru de </span><span style="font-size: 0.875rem;">distribuție.</span></p>
+<p><strong style="font-size: 0.875rem;">Balansează gustul cafelei</strong><br style="font-size: 0.875rem;"><span style="font-size: 0.875rem;">Este creat pentru a complimenta aroma, păstrând autenticitatea profilului de gust.</span></p>
+<p><strong style="font-size: 0.875rem;">Textura sa cremoasă răspunde nevoilor unui barista exigent</strong><br style="font-size: 0.875rem;"><span style="font-size: 0.875rem;">Rezistă la temperaturi înalte, este versatilă și ușor de manevrat, permițându-ți să creezi o ceașcă cu o </span><span style="font-size: 0.875rem;">cremă densă și catifelată, pentru un latte art perfect.</span><br style="font-size: 0.875rem;"><br style="font-size: 0.875rem;"><span style="font-size: 0.875rem;">Este produs artizanal, creat în Olanda, în mod sustenabil, cu un impact scăzut asupra mediului, fără </span><span style="font-size: 0.875rem;">compromisuri în privința gustului și a calității. Are o etichetă curată, cu un minim de ingrediente atent </span><span style="font-size: 0.875rem;">curatoriate. Este îmbogățit cu vitamine, minerale și grăsimi nesaturate. Nu conține zahăr adăugat pentru </span><span style="font-size: 0.875rem;">că își obține dulceața în mod natural din ovăz de cea mai bună calitate, având astfel un conținut caloric </span><span style="font-size: 0.875rem;">scăzut.</span><br style="font-size: 0.875rem;"><br style="font-size: 0.875rem;"><strong style="font-size: 0.875rem;">Caracteristici</strong><br style="font-size: 0.875rem;"><span style="font-size: 0.875rem;">Ingrediente: apă, ovăz european (9,5%), ulei de rapiță, dipotasiu fosfat, carbonat de calciu, sare, </span><span style="font-size: 0.875rem;">vitamine (D2, riboflavină, B12).</span><br style="font-size: 0.875rem;"><span style="font-size: 0.875rem;">Fără lactoză și fără soia. Conține gluten.</span><br style="font-size: 0.875rem;"><span style="font-size: 0.875rem;">Fără zahăr adăugat. Doar dulceața naturală a ovăzului.</span><br style="font-size: 0.875rem;"><span style="font-size: 0.875rem;">Realizat din boabe întregi de ovăz, folosind doar cele mai bune ingrediente.</span><br style="font-size: 0.875rem;"><span style="font-size: 0.875rem;">Cutia poate fi depozitată într-un spațiu răcoros timp de până la un an. După deschidere, trebuie păstrată </span><span style="font-size: 0.875rem;">la frigider, la o temperatură de 2 - 8°C și o consumată în termen de șapte zile.</span><br></p>
+<ul class="tabs"></ul></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>B2B</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8476875653450</id>
+      <title>1 buc</title>
+      <s:price currency="RON">20.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>1000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8476875653450</id>
+      <title>1 bax (6buc)</title>
+      <s:price currency="RON">99.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>6000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8476875653450</id>
+      <title>5 bax (30buc)</title>
+      <s:price currency="RON">466.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>30000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8476875653450</id>
+      <title>10 bax (60 buc)</title>
+      <s:price currency="RON">893.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>60000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8476875653450</id>
+      <title>50 bax (300 buc)</title>
+      <s:price currency="RON">4276.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>300000</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8476875653450</id>
+      <title>100 bax (600 buc)</title>
+      <s:price currency="RON">8196.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>600000</s:grams>
+    </s:variant>
+  </entry>
+</feed>

@@ -1,0 +1,411 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://origocoffee.ro/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://origocoffee.ro/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://origocoffee.ro/collections/cursuri-pasionati.atom"/>
+  <title>Origo Coffee</title>
+  <updated>2022-08-10T12:36:19+03:00</updated>
+  <author>
+    <name>Origo Coffee</name>
+  </author>
+  <entry>
+    <id>https://origocoffee.ro/products/7825485398269</id>
+    <published>2022-08-10T12:36:19+03:00</published>
+    <updated>2022-08-10T12:36:19+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/latte-art-orientation"/>
+    <title>LATTE ART ORIENTATION</title>
+    <s:type></s:type>
+    <s:vendor>curs practic, 4 ore | 4 - 6 locuri</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/CursLatteArt_vizualsite.png?v=1660124255"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>curs practic, 4 ore | 4 - 6 locuri<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            700.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>După 9 ani de experiență de educație în cafeaua de specialitate răspundem în mod creativ nevoii de cunoaștere a pasionaților de cafea, care nu lucrează în domeniu. La <strong>Origo Academy</strong> am creat un spațiu deschis curiozității și dedicat transferului de cunoștințe prin experiențe practice și senzoriale.</p>
+<p>Cursul practic <strong>Latte Art</strong> este construit special pentru a te ajuta să explorezi și să înțelegi împreună cu noi procesul prin care ajungem să avem în ceașcă crema de lapte perfectă.</p>
+<p>Pentru început te vei familiariza cu laptele – principalul ingredient ce sta la baza tehnicii de <strong>Latte Art</strong>. Tipul de lapte folosit și modul în care proteina și grăsimea din lapte acționează împreună sunt elemente importante care influențează preparatul final.</p>
+<p>Vei învăța diferențele dintre cremă și spumă de lapte, texturarea corectă a laptelui, dar și modul în care temperatura cremei de lapte poate schimba gustul băuturii. Cu ajutorul trainerului, vei putea realiza tehnica de „freepour” sub forma unei inimi sau tulip.</p>
+<p>Cursul se desfășoară la <strong>Origo Academy</strong> cu echipamente profesionale, dar tu poți aplica ușor principiile învățate și cu echipamentele de acasă. La finalul cursului, vei avea încredere în aptitudinile dobândite și îți vei putea încânta prietenii cu un cappuccino în care imaginația și creativitatea ta vor lua forma cremei de lapte.</p>
+<p><strong>Durată:</strong> Aproximativ 4 ore</p>
+<p><strong>Grupă: </strong>4-6 participanți</p>
+<p><strong>Locație:</strong> Origo Academy, Strada Arcului nr. 14B, București</p>
+<p><strong>Certificare SCA:</strong><span> Nu</span><span> putem oferi diploma SCA in cazul cursurilor de pasionați.</span></p>
+<p><strong><span>Notă informativă: E-mailul cu detalii despre ziua cursului (orar, agendă) va fi trimis cu o săptămână înainte, pe adresa înregistrată la achiziție. </span></strong></p>
+<p><strong>Condiții de anulare</strong>: Te rugăm ca toate anulările sau modificările de participare la cursuri să fie anunțate cu minim 48 h înaintea începerii cursului.</p>
+<p>În cazul în care, date fiind situații independente de participant, anularea trebuie efectuată cu mai puțin de 48 h înainte, acesta va beneficia de un voucher în valoarea cursului anulat, cu valabilitate de 3 luni.  Voucherul va putea fi utilizat fie pentru reprogramarea participării la o altă dată de curs, în limita locurilor disponibile, fie pentru achiziționarea de produse furnizate pe <a href="http://www.origocoffee.ro/">www.origocoffee.ro</a>.</p>
+<p>În cazul în care cursul a fost achiziționat sub formă de card cadou, după anularea participării, valabilitatea acestuia nu se prelungește.</p>
+<p><span> </span></p>
+<div><br></div>
+<div><br></div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>curs pasionati</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7825485398269</id>
+      <title>30 August ora 15:00</title>
+      <s:price currency="RON">700.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7825485398269</id>
+      <title>27 Septembrie ora 15:00</title>
+      <s:price currency="RON">700.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/7497483845885</id>
+    <published>2022-01-12T13:16:10+02:00</published>
+    <updated>2022-01-12T13:16:10+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/card-cadou-hobby-classes"/>
+    <title>Cursuri</title>
+    <s:type>VOUCHER</s:type>
+    <s:vendor>un cadou pentru întâlniri cu și despre cafea</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/Cursuri.png?v=1668504757"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>un cadou pentru întâlniri cu și despre cafea<br>
+        <strong>Type: </strong>VOUCHER<br>
+        <strong>Price: </strong>
+            700.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Poți comanda acest <strong>gift card</strong> pentru a face o surpriză unui iubitor de cafea.</p>
+<p><strong>Destinatarul cadoului t</strong><strong>ău va putea alege dintr-o listă de </strong><strong>5 cursuri dedicate amatorilor de cafea:</strong></p>
+<p>Introduction to coffee | curs practic, 6 ore | 4 - 6 locuri</p>
+<p>Espresso Orientation | Curs practic, 4 ore | 4 - 8 locuri</p>
+<p>Brewing Orientation | Curs practic, 4 ore | 4 - 8 locuri</p>
+<p>Sensory Orientation | Cultura și știința cafelei, curs practic | 5 ore | 4 - 8 locuri</p>
+<p>Latte Art Orientation | Curs practic | 4 ore | 4 - 8 locuri</p>
+<p>Participarea la aceste cursuri nu necesită cunoștințe anterioare în domeniul cafelei de specialitate. Afla mai multe informații despre acest program de cursuri <a href="https://origocoffee.ro/collections/cursuri-pasionati"><strong>aici</strong></a><strong>.</strong></p>
+<p>La aceste întâlniri aducem la aceeași masă curiozitățile pasionaților de cafea și cunoștințele echipei noastre. Vor degusta cafele bune, vor testa echipamente, vor accesa simplu și creativ înformațiile senzoriale, vom calibra rețete. Tot ce sunt curioși să înțeleagă sau să practice din domeniul cafelei de specialitate se va întâmpla. Este o întâlnire lejeră, cu oameni și cafea.</p>
+<p><strong>Cum pregătim acest cadou:</strong></p>
+<p><span style="font-size: 11.0pt; font-family: 'Calibri',sans-serif;">După plasarea comenzii, vei primi un e-mail automat de confirmare. </span><span style="font-size: 11.0pt; font-family: 'Calibri',sans-serif;">Odată ce am procesat-o și am înregistrat plata, îți vom trimite un al doilea e-mail cu voucher-ul în format digital. Procesul poate dura pânǎ la 48 de ore. Acesta va fi personalizat cu informațiile necesare destinatarului final pentru a selecta și pentru a primi produsele dorite. Va fi nevoie doar sa îl trimiți și se va putea bucura de surpriza ta. </span><span style="font-size: 11.0pt; font-family: 'Calibri',sans-serif;"> </span></p>
+<p><strong>Valabilitate card cadou:</strong> 12 luni de la data achiziționării </p>
+<p><strong>Locatie: </strong>Origo Academy,<strong> </strong>Strada Arcului nr. 14B, sector 2, Bucuresti.</p>
+<p><strong>Certificare SCA:</strong> se poate acorda, optional și contra cost, doar pentru alegerea cursului Introduction to Coffee. Pentru celelalte cursuri de pasionati, nu putem oferi diploma SCA. </p>
+<p><strong>Minim participanti:</strong> Cursul se desfășoară în cadrul unei grupe formate din minim 4 participanți. În cazul în care grupa nu este completă, locul la curs se va reporta pentru oricare dintre datele disponibile.</p>
+<p><strong>Ne bucurăm că ai ales să oferi acest cadou!</strong></p>
+<p>În cazul cardurilor cadou, după anularea participării, valabilitatea cardului nu se prelungește.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>curs pasionati</s:tag>
+    <s:tag>VOUCHER</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7497483845885</id>
+      <title>700</title>
+      <s:price currency="RON">700.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/7507485524221</id>
+    <published>2021-12-16T17:38:33+02:00</published>
+    <updated>2021-12-16T17:38:33+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/sensory-skills"/>
+    <title>SENSORY ORIENTATION</title>
+    <s:type></s:type>
+    <s:vendor>cultura și știința cafelei într-un curs practic | 5 ore | 4 - 6 locuri</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/3_SensorySkills.jpg?v=1639669096"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>cultura și știința cafelei într-un curs practic | 5 ore | 4 - 6 locuri<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            700.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>După 9 ani de experiență de educație în cafeaua de specialitate răspundem în mod creativ nevoii de cunoaștere a pasionaților de cafea, care nu lucrează în domeniu. La <strong>Origo Academy</strong> am creat un spațiu deschis curiozității și dedicat transferului de cunoștințe prin experiențe practice și senzoriale.</p>
+<p><strong>Sensory Orientation</strong> este unul din seria de cursuri dedicate amatorilor de cafea, întâlniri în care aducem la aceeași masă curiozitățile pasionaților de cafea și cunoștințele echipei noastre.</p>
+<p><strong>Agenda cursului:</strong></p>
+<ul>
+<li>definirea simțurilor pe care le folosim în analiza senzorială a cafelei – văz, gust, miros, auz, simț tactil</li>
+<li>exersarea simțului gustativ – explorarea practică a celor 5 gusturi (sărat, acru, dulce, amar, umami), cum se reflectă în cafea și cum se dezvoltă în băuturi; dezvoltarea conceptului de aciditate în cafea.</li>
+<li>exersarea simțului tactil – explorarea practică a texturilor, degustare de cafea procesată natural vs procesată prin spălare</li>
+<li>exersarea simțului olfactiv – explorarea practică a aromei și cum ne ajută mirosul să identificam profilul aromatic din cafea</li>
+<li>exersarea legăturii strânse între gust și miros</li>
+<li>dezvoltarea vocabularului necesar în descrierea unei cești de cafea și a elementelor ce o compun</li>
+</ul>
+<p>După întâlnirea la Sensory Orientation în care explicăm, explorăm și ne bucurăm de știința și exercițiul evaluării senzoriale în cafea, vei stăpâni conceptele și limbajul de bază care să îți permită să descrii ce simți într-o ceașcă de cafea. Fiecare ceașcă de cafea după acest curs devine un prilej de a exersa și de a conversa alături de pasionați și profesioniști din cafea.</p>
+<p><strong>Durată:</strong> Aproximativ 5 ore</p>
+<p><strong>Grupă:</strong> 4-6 persoane</p>
+<p><strong>Locație:</strong> Origo Academy, Strada Arcului nr. 14B, București</p>
+<p><strong>Certificare SCA:</strong> Nu putem acorda diploma SCA in cazul cursurilor de pasionați. </p>
+<p><strong><span>Notă informativă: E-mailul cu detalii despre ziua cursului (orar, agendă) va fi trimis cu o săptămână înainte, pe adresa înregistrată la achiziție.</span></strong></p>
+<p><strong>Condiții de anulare: </strong>Vă rugăm ca toate anulările sau modificările de participare la cursuri să fie anunțate cu minim 48 h înaintea începerii cursului.</p>
+<div>În cazul în care, date fiind situații independente de participant, anularea trebuie efectuată cu mai puțin de 48 h înainte, acesta va beneficia de un voucher în valoarea cursului anulat, cu valabilitate de 3 luni.  Voucherul va putea fi utilizat fie pentru reprogramarea participării la o altă dată de curs, în limita locurilor disponibile, fie pentru achiziționarea de produse furnizate pe<span> </span><strong><a href="http://www.origocoffee.ro/" data-saferedirecturl="https://www.google.com/url?q=http://www.origocoffee.ro&amp;source=gmail&amp;ust=1641634567296000&amp;usg=AOvVaw3rg87nnnXcTib1xntK6fyF" target="_blank">www.origocoffee.ro</a></strong>.</div>
+<div><br></div>
+<div>
+<div>În cazul în care cursul a fost achiziționat sub formă de card cadou, după anularea participării, valabilitatea acestuia nu se prelungește.</div>
+</div>
+<div><br></div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>curs pasionati</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7507485524221</id>
+      <title>Se vor anunta date</title>
+      <s:price currency="RON">700.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/7507484279037</id>
+    <published>2021-12-16T17:37:00+02:00</published>
+    <updated>2021-12-16T17:37:00+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/brewing-orientation"/>
+    <title>BREWING ORIENTATION</title>
+    <s:type></s:type>
+    <s:vendor>curs practic, 4 ore | 4 - 6 locuri</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/2_BrewingOrientation.jpg?v=1639669009"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>curs practic, 4 ore | 4 - 6 locuri<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            700.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>După 9 ani de experiență de educație în cafeaua de specialitate răspundem în mod creativ nevoii de cunoaștere a pasionaților de cafea, care nu lucrează în domeniu. La <strong>Origo Academy</strong> am creat un spațiu deschis curiozității și dedicat transferului de cunoștințe prin experiențe practice și senzoriale.</p>
+<p><strong>Brewing Orientation</strong> este unul din seria de cursuri dedicate amatorilor de cafea, întâlniri în care aducem la aceeași masă curiozitățile pasionaților de cafea și cunoștințele echipei noastre.</p>
+<p><strong>Agenda cursului:</strong></p>
+<p>Introducere cu informații și curiozități rapide din domeniul cafelei de specialitate</p>
+<ul>
+<li>cum se reflectă originea, varietatea și procesarea unei cafele în profilul de gust</li>
+<li>care sunt condițiile de păstrare și depozitare pentru cafea</li>
+<li>cum citim data de prăjire și termenul de valabilitate la cafea</li>
+</ul>
+<p>Preparare filtru</p>
+<ul>
+<li>discutarea metodelor alternative de preparare a cafelei și a diferențele între ele – imersie totală vs pour over.</li>
+<li>rutina și ustensilele care ne ajută să avem constanță în prepararea unui filtru</li>
+<li>explicarea și explorarea factorilor care influențează extracția cafelei: gradul de măcinare, temperatura apei, timp de expunere apă și cafea, agitație, rețete</li>
+</ul>
+<p>După întâlnirea la Brewing Orientation în care explicăm, explorăm și ne bucurăm de știința și artizanatul cafelei la filtru, vei avea încrederea să îți prepari singur o cafea la orice metodă alternativă de preparare. Informațiile și exercițiile vor fi simple, practice astfel încât să poți replica totul acasă, în fiecare dimineață.</p>
+<p><strong>Durată:</strong> 4 ore</p>
+<p><strong>Grupă:</strong> 4-6 persoane</p>
+<p><strong>Locație:</strong> Origo Academy, Strada Arcului nr. 14B, București</p>
+<p><strong>Certificare SCA:</strong> Nu putem acorda diplome SCA in cazul cursurilor de pasionați. </p>
+<p><strong><span>Notă informativă: E-mailul cu detalii despre ziua cursului (orar, agendă) va fi trimis cu o săptămână înainte, pe adresa înregistrată la achiziție.</span></strong></p>
+<p><strong>Condiții de anulare: </strong>Vă rugăm ca toate anulările sau modificările de participare la cursuri să fie anunțate cu minim 48 h înaintea începerii cursului.</p>
+<div>În cazul în care, date fiind situații independente de participant, anularea trebuie efectuată cu mai puțin de 48 h înainte, acesta va beneficia de un voucher în valoarea cursului anulat, cu valabilitate de 3 luni.  Voucherul va putea fi utilizat fie pentru reprogramarea participării la o altă dată de curs, în limita locurilor disponibile, fie pentru achiziționarea de produse furnizate pe<span> </span><strong><a data-saferedirecturl="https://www.google.com/url?q=http://www.origocoffee.ro&amp;source=gmail&amp;ust=1641634567296000&amp;usg=AOvVaw3rg87nnnXcTib1xntK6fyF" href="http://www.origocoffee.ro/" target="_blank">www.origocoffee.ro</a></strong>.</div>
+<div><br></div>
+<div>
+<div>În cazul în care cursul a fost achiziționat sub formă de card cadou, după anularea participării, valabilitatea acestuia nu se prelungește.</div>
+</div>
+<div><br></div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>curs pasionati</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7507484279037</id>
+      <title>4 Mai</title>
+      <s:price currency="RON">700.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/7507482902781</id>
+    <published>2021-12-16T17:34:45+02:00</published>
+    <updated>2021-12-16T17:34:45+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/espresso-orientation"/>
+    <title>ESPRESSO ORIENTATION</title>
+    <s:type></s:type>
+    <s:vendor>curs practic, 4 ore | 4 - 6 locuri</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/1_EspressoOrientation.jpg?v=1639668868"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>curs practic, 4 ore | 4 - 6 locuri<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            700.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>După 9 ani de experiență de educație în cafeaua de specialitate răspundem în mod creativ nevoii de cunoaștere a pasionaților de cafea, care nu lucrează în domeniu. La <strong>Origo Academy</strong> am creat un spațiu deschis curiozității și dedicat transferului de cunoștințe prin experiențe practice și senzoriale.</p>
+<p><strong>Espresso Orientation</strong> este unul din seria de cursuri dedicate amatorilor de cafea, întâlniri în care aducem la aceeași masă curiozitățile pasionaților de cafea și cunoștințele echipei noastre.</p>
+<p><strong>Agenda cursului: </strong></p>
+<p>Introducere cu informații și curiozități rapide din domeniul cafelei de specialitate</p>
+<ul>
+<li>cum se reflectă originea, varietatea și procesarea unei cafele în profilul de gust</li>
+<li>care sunt condițiile de păstrare și depozitare pentru cafea</li>
+<li>cum citim data de prăjire și termenul de valabilitate la cafea</li>
+</ul>
+<p>Preparare espresso<br></p>
+<ul>
+<li>cei mai importanți pași în prepararea unui espresso</li>
+<li>calibrarea râșniței și setarea rețetei unui espresso</li>
+<li>rutina care ne ajută să avem constanță în prepararea unui espresso</li>
+<li>indicatorii care afecteaza negativ calitatea unui espresso - tampare incorectă, cum se creează efectul de channeling.</li>
+<li>evaluarea unui espresso – miros, textură, aciditate, gust, post gust.</li>
+<li>îngrijirea și curățarea aparatelor de cafea</li>
+</ul>
+<p><strong>Introducere pentru tehnica de latte art</strong></p>
+<ul>
+<li>texturarea corectă a laptelui</li>
+<li>turnare</li>
+<li>tehnica contrastului între elementul de desen în lapte și baza de espresso</li>
+</ul>
+<p>După întâlnirea la Espresso Orientation în care explicăm, explorăm și ne bucurăm de știința și artizanatul cafelei la espressor, vei avea încrederea să îți prepari singur un espresso sau un cappuccino. Informațiile și exercițiile vor fi simple, practice astfel încât să poți replica totul acasă, în fiecare dimineață. Dacă ai echipamente nou achiziționate, te ajutăm să descoperi funcțiile pe care le poți folosi, cum să transformi tehnologia pentru o cafea delicioasă și ușor de preparat acasă.</p>
+<p><strong>Durată:</strong> Aproximativ 4 ore</p>
+<p><strong>Grupă:</strong> 4-6 persoane</p>
+<p><strong>Locație:</strong> Origo Academy, Strada Arcului nr. 14B, București</p>
+<p><strong>Certificare SCA:</strong> Nu se acorda diploma SCA in cazul cursurilor de pasionati.</p>
+<p><strong><span>Notă informativă: E-mailul cu detalii despre ziua cursului (orar, agendă) va fi trimis cu o săptămână înainte, pe adresa înregistrată la achiziție.</span></strong></p>
+<div>
+<div>
+<meta charset="UTF-8">
+<p><strong>Condiții de anulare:</strong> Vă rugăm ca toate anulările sau modificările de participare la cursuri să fie anunțate cu minim 48 h înaintea începerii cursului.</p>
+<div>În cazul în care, date fiind situații independente de participant, anularea trebuie efectuată cu mai puțin de 48 h înainte, acesta va beneficia de un voucher în valoarea cursului anulat, cu valabilitate de 3 luni.  Voucherul va putea fi utilizat fie pentru reprogramarea participării la o altă dată de curs, în limita locurilor disponibile, fie pentru achiziționarea de produse furnizate pe<span> </span><strong><a data-saferedirecturl="https://www.google.com/url?q=http://www.origocoffee.ro&amp;source=gmail&amp;ust=1641634567296000&amp;usg=AOvVaw3rg87nnnXcTib1xntK6fyF" href="http://www.origocoffee.ro/" target="_blank">www.origocoffee.ro</a></strong>.</div>
+<div><br></div>
+<div>
+<div>În cazul în care cursul a fost achiziționat sub formă de card cadou, după anularea participării, valabilitatea acestuia nu se prelungește.</div>
+</div>
+</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>curs pasionati</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7507482902781</id>
+      <title>30 August</title>
+      <s:price currency="RON">700.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/7507482902781</id>
+      <title>27 Septembrie</title>
+      <s:price currency="RON">700.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/4860252094543</id>
+    <published>2021-11-23T14:37:52+02:00</published>
+    <updated>2021-11-23T14:37:52+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/introduction-to-coffee"/>
+    <title>INTRODUCTION TO COFFEE</title>
+    <s:type></s:type>
+    <s:vendor>curs pentru barista începători și pasionați, 6 ore | 4 - 8 locuri</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/products/1_introductiontocoffee.jpg?v=1639666039"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>curs pentru barista începători și pasionați, 6 ore | 4 - 8 locuri<br>
+        <strong>Type: </strong><br>
+        <strong>Price: </strong>
+            750.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p><strong>Introduction To Coffee</strong> este cursul introductiv din Coffee Skills Program, unul din cele 3 programe certificate internațional de Specialty Coffee Association (SCA) pentru educație în domeniul cafelei de specialitate. Coffee Skills Program este alcătuit din acest curs introductiv și 5 module: Barista, Brewing, Green Coffee, Roasting și Sensory Skills. <strong>Origo Academy</strong> este acreditată de SCA prin traineri AST pentru a organiza cursurile și oferă posibilitatea de certificare în urma examinării, la finalul cursurilor.</p>
+<p>Prin<strong> Introduction To Coffee</strong> dobândești o bază teoretică solidă în domeniul cafelei de specialitate. Fie că ești un pasionat de cafea curios să afle mai multe sau vrei să îți creezi o carieră în domeniu, prin Introduction To Coffee îți mapezi drumul cafelei de la plantă la ceașcă. Povestim despre origini, despre istorie, înlăturăm miturile, gustăm diferite origini și intrăm în zona tehnică cu o scurtă prezentare a metodelor alternative de preparare a cafelei și factorii care pot influența extracția.</p>
+<p>Cu experiență de peste 9 ani de educație în cafea, la <strong>Origo Academy</strong> suntem entuziaști să îți ghidăm drumul în domeniu. La finalul cursului SCA Introduction To Coffee vei avea perspectivă asupra următorilor tăi pași în educația în cafeaua de specialitate. O să știi ce informații să urmărești atunci când alegi o cafea și fiecare ceașcă va deveni o ocazie de a descoperi și de a învăța ceva nou.</p>
+<p><strong>Durată</strong>: Aproximativ 6 ore</p>
+<p><strong>Grupă</strong>: 6-8 cursanți</p>
+<p><strong>Locație</strong>: Origo Academy, Strada Arcului nr. 14B, București</p>
+<p><strong>Certificare SCA:</strong><span> Opțională, în urma unei examinări teoretice. Contravaloarea diplomei se achita separat. Diplomele SCA nu sunt acreditate de catre Ministerul Muncii.</span></p>
+<p><span><strong>Notă informativă: E-mailul cu detalii despre ziua cursului (orar, agendă) va fi trimis cu o săptămână înainte, pe adresa înregistrată la achiziție.</strong></span></p>
+<p><strong>Condiții de anulare</strong>: Vă rugăm ca toate anulările sau modificările de participare la cursuri să fie anunțate cu minim 48 h înaintea începerii cursului.</p>
+<div>În cazul în care, date fiind situații independente de participant, anularea trebuie efectuată cu mai puțin de 48 h înainte, acesta va beneficia de un voucher în valoarea cursului anulat, cu valabilitate de 3 luni.  Voucherul va putea fi utilizat fie pentru reprogramarea participării la o altă dată de curs, în limita locurilor disponibile, fie pentru achiziționarea de produse furnizate pe<span> </span><strong><span style="color: #000000;"><a data-saferedirecturl="https://www.google.com/url?q=http://www.origocoffee.ro&amp;source=gmail&amp;ust=1641634567296000&amp;usg=AOvVaw3rg87nnnXcTib1xntK6fyF" href="http://www.origocoffee.ro/" style="color: #000000;" target="_blank">www.origocoffee.ro</a></span></strong>.</div>
+<div><br></div>
+<div>
+<div>În cazul în care cursul a fost achiziționat sub formă de card cadou, după anularea participării, valabilitatea acestuia nu se prelungește.</div>
+</div></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>curs acreditat</s:tag>
+    <s:tag>curs pasionati</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/4860252094543</id>
+      <title>13 August</title>
+      <s:price currency="RON">750.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/4860252094543</id>
+      <title>9 Septembrie</title>
+      <s:price currency="RON">750.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/4860252094543</id>
+      <title>20 Septembrie</title>
+      <s:price currency="RON">750.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/4860252094543</id>
+      <title>7 Octombrie</title>
+      <s:price currency="RON">750.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/4860252094543</id>
+      <title>25 Octombrie</title>
+      <s:price currency="RON">750.00</s:price>
+      <s:sku/>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>

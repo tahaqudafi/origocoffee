@@ -1,0 +1,919 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://origocoffee.ro/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://origocoffee.ro/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://origocoffee.ro/collections/microlot.atom"/>
+  <title>Origo Coffee</title>
+  <updated>2025-05-27T14:12:44+03:00</updated>
+  <author>
+    <name>Origo Coffee</name>
+  </author>
+  <entry>
+    <id>https://origocoffee.ro/products/10203219591498</id>
+    <published>2025-05-27T14:12:44+03:00</published>
+    <updated>2025-05-27T14:12:44+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/indonesia-frinsa-manis-10"/>
+    <title>Indonesia Frinsa Manis #2</title>
+    <s:type>Microlot</s:type>
+    <s:vendor>blueberry, peach, rum</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/Indonesia-Frinsa-Manis-2-Uniroast-200g-fa_a_4b9d1330-ec62-4208-8d85-1812269f02ed.png?v=1748344359"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>blueberry, peach, rum<br>
+        <strong>Type: </strong>Microlot<br>
+        <strong>Price: </strong>
+            75.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<p dir="ltr"><span>Acesta este al doilea lot din cea mai recentă recoltă de cafea de la Frinsa Estate, apreciat pentru profilul său fructat și fermentat.</span></p>
+<p dir="ltr"><strong>Profil de gust</strong></p>
+<p dir="ltr"><span>Notele de afine, piersică și rom definesc profilul de gust pentru această cafea. Cu o corpolență ridicată și o textură siropoasă, este un lot care impresionează, aducând prospețime în ceașcă. Dulceața completează perfect experiența senzorială, lăsând un postgust intens pe palat.</span></p>
+<p dir="ltr"><strong>89 puncte QGrading – evaluare pentru calitatea cafelei verzi</strong></p>
+<p dir="ltr"><strong>Profil de prăjire</strong></p>
+<p dir="ltr"><span>Cu 600 KG în prăjitorie, am dezvoltat un profil de prăjire uniroast, potrivit pentru espresso și filtru. Nivelul de coacere este mediu și am urmărit să protejăm calitatea nativă a bobului – foarte curată, dulce, complexă. Precizia cu care obținem profilul dorit este datorat unei practici zilnice cu o tehnologie performantă, Loring Smart Roaster.</span></p>
+<p dir="ltr"><strong>Informații cafea verde</strong></p>
+<p dir="ltr"><span>Frinsa Estate își are rădăcinile în regiunea Sunda din vestul insulei Java și este rezultatul colaborării dintre mai mulți fermieri care cultivă diverse varietăți (precum Borbor, Lini S, Ateng Super, Timor sau P88) la altitudini cuprinse între 1300 și 1600 m. Cireșele sunt procesate cu grijă la Frinsa Estate, o stație situată la 1400 m, dotată cu facilități moderne pentru fermentare și uscare controlată, care permit controlul complet asupra calității cafelei - de la recoltă până la ambalare. Ferma include șase parcele principale de cultivare: Weninggalih, Mekarwangi, Tilu Mountain, Pengalengan, Malabar Mountain și Garut.</span></p>
+<p dir="ltr"><span>În spatele proiectului se află Wildan Mustofa și soția acestuia, Atieq Mustikaningtyas, care au pus bazele fermei în 2010, cu accent pe calitate și sustenabilitate. Spre deosebire de metoda tradițională „wet-hull” folosită frecvent în Indonezia, Frinsa se concentrează pe procesarea spălată completă, cu fermentare atent controlată. Rezultatul: cafele clare, complexe și echilibrate.</span></p>
+<p dir="ltr"><span>Pe lângă producția proprie, Frinsa colaborează cu mici fermieri locali, procesând și comercializând loturile lor sub numele de Frinsa Collective. Infrastructura modernă permite separarea cafelelor pe loturi, varietăți și date de recoltare, asigurândconsistență. Proiectul Frinsa are un impact pozitiv nu doar în plan economic și social, ci și asupra mediului, prin eforturi de reîmpădurire și conservare a resurselor de apă.</span></p>
+</li>
+<li>
+<p><b>Livrăm</b> <b>pachete</b><b> de </b><b>cafea</b><b> de </b><b>specialitate</b> <b>în</b> <b>toate</b> <b>orașele</b><b> din </b><b>țară</b><b>, </b><b>prin</b> <b>curier</b><b> - </b><b>pentru</b> <b>dimineți</b> <b>și</b> <b>pauze</b><b> de </b><b>lucru</b> <b>relaxante</b><b>, </b><b>acasă</b><b>.</b></p>
+<p>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Îți</b> <b>mulțumim</b> <b>că</b><b> ne </b><b>împărtășești</b> <b>pasiunea</b> <b>pentru</b> <b>cafea</b><b>! </b></p>
+</li>
+</ul>
+<table>
+<tbody>
+<tr>
+<td>Regiune</td>
+<td>Altitudine</td>
+<td>Varietate</td>
+<td>Procesare</td>
+</tr>
+<tr>
+<td><strong><span data-sheets-root="1">West Java, Weninggalih</span></strong></td>
+<td>
+<h4>1400m<br>
+</h4>
+</td>
+<td>
+<h4><span><span data-sheets-root="1">Borbor, Sigarar Utang, Andung Sari, P88</span></span></h4>
+</td>
+<td>
+<h4><span> natural anaerobă</span></h4>
+</td>
+</tr>
+</tbody>
+</table></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>microlot</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/10203219591498</id>
+      <title>200g / Nu. Vreau cafea boabe.</title>
+      <s:price currency="RON">75.00</s:price>
+      <s:sku/>
+      <s:grams>200</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/9341398024522</id>
+    <published>2025-05-06T12:11:44+03:00</published>
+    <updated>2025-05-06T12:11:44+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/peru-san-sebastian"/>
+    <title>Peru San Sebastián</title>
+    <s:type>Microlot</s:type>
+    <s:vendor>floral, vanilla, grapes</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/Peru-San-Sebastian-200g-fa_a.png?v=1718701721"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>floral, vanilla, grapes<br>
+        <strong>Type: </strong>Microlot<br>
+        <strong>Price: </strong>
+            100.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<p dir="ltr"><span>Continuăm linia cafelor curate, clare, din Peru, pe care le îndrăgim pentru profilul lor unic, dulce. Am căutat o Gesha procesată prin spălare și am fost impresionați de această descoperire: Peru San </span><span>Sebastián</span><span>. În cupping, am evaluat-o cu 88 puncte QGrading. </span></p>
+<p dir="ltr"><strong>Profil de gust </strong></p>
+<p dir="ltr"><span>Note deschise care amintesc de flori, vanilie și struguri compun profilul de gust delicios al acestui lot. În degustare te va seduce cu textura suculentă, dată de corpolența scăzută și aciditatea medie-înaltă, armonios integrată în profilul cafelei, în care identifici treptat tartaric și citric. Peru San Sebastian este memorabilă prin notele de desert, continuate în post-gustul lung, dulceag, suculent.</span></p>
+<p dir="ltr"><strong>88 puncte QGrading – evaluare pentru calitatea cafelei verzi</strong></p>
+<p dir="ltr"><strong>Profil de prăjire</strong></p>
+<p dir="ltr"><span>Cu o cantitate mică în prăjitorie - 207 kg, am dezvoltat un profil de prăjire uniroast, potrivit pentru espresso și filtru. Nivelul de coacere este mediu și am urmărit să protejăm calitatea nativă a bobului – foarte curată, dulce, complexă. Precizia cu care obținem profilul dorit este datorat unei practici zilnice cu o tehnologie performantă, Loring Smart Roaster.</span></p>
+<p dir="ltr"><strong>Informații cafea verde</strong></p>
+<p dir="ltr"><span>Cireșele din acest lot provin din regiunea Cusco, de la o altitudine de 2.400 m. Cusco a fost scena principală a marilor culturi, precum cea incașă, care au construit structuri urbane impresionante și care au lăsat oamenilor o moștenire ancestrală prin cunoștințe valoroase, tradiții, diferite semințe și multe altele. Mai mult decât atât, condițiile geografice și climatice fac din Cusco o regiune privilegiată din punct de vedere agricultural. Aici, peste 3.000 de varietăți de cartofi nativi și alte plante tip tubercul au fost prezervate până în ziua de astăzi de către comunitățile locale, ocupând astăzi un loc de renume în istoricul cultural al poporului. </span></p>
+<p dir="ltr"><span>În plus, pământul din zonă este de asemenea potrivit și pentru culturi mai tropicale, cum ar fi cafeaua. Cafeaua din Cusco crește din ce în ce mai mult în popularitate și se estimează că va continua să câștige tot mai multă recunoaștere în ceea ce privește eforturile familiilor de producători din zonă. Majoritatea famiilor duc mai departe moștenirea ancestrală, sub forma obiceiurilor incașe, precum Ayny și Minka. În limba quechua, vorbită de mulți indigeni în zona Anzilor, „Ayni” înseamnă „astăzi pentru mine, mâine pentru tine”. Reprezintă principiul echilibrului dintre a dărui și a primi. În contextul comunității și relațiilor sociale, Ayni se referă la obiceiul de a-i ajuta pe ceilalți, la împărțirea resurselor și la lucrul împreună pentru beneficiul colectiv al întregii comunități. Termenul „Minka” de asemenea provine din limba quechua și se referă la efortul colectiv în cadrul căruia membrii comunității se strâng împreună pentru a ajuta o familie sau pentru a contribui la un proiect specific, cum ar fi, în cazul de față, producția cafelei: cultivarea, recoltarea și munca depusă în procesarea ei. </span></p>
+<p dir="ltr"><span>Ferma lui Julio Chávez poartă numele de San Sebastián în onoarea fiului său cel mai în vârstă, și se află în vestul sectorului Inkawasi. </span></p>
+<p dir="ltr"><span>În curatoriere, rămânem dedicați efortului de a selecta cafele excepționale și de a sprijini comunități de producători și fermieri. Suntem entuziasmați să împărtășim cafelele unice care provin din zone cu tradiție din Peru, dar și inovatoare, cu toți iubitorii de cafea.</span></p>
+</li>
+<li>
+<p><b>Livrăm</b> <b>pachete</b><b> de </b><b>cafea</b><b> de </b><b>specialitate</b> <b>în</b> <b>toate</b> <b>orașele</b><b> din </b><b>țară</b><b>, </b><b>prin</b> <b>curier</b><b> - </b><b>pentru</b> <b>dimineți</b> <b>și</b> <b>pauze</b><b> de </b><b>lucru</b> <b>relaxante</b><b>, </b><b>acasă</b><b>.</b></p>
+<p>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Îți</b> <b>mulțumim</b> <b>că</b><b> ne </b><b>împărtășești</b> <b>pasiunea</b> <b>pentru</b> <b>cafea</b><b>! </b></p>
+</li>
+</ul>
+<table>
+<tbody>
+<tr>
+<td>Regiune</td>
+<td>Altitudine</td>
+<td>Varietate</td>
+<td>Procesare</td>
+</tr>
+<tr>
+<td><strong>Cusco</strong></td>
+<td>
+<h4>2240m<br>
+</h4>
+</td>
+<td>
+<h4><span>Gesha</span></h4>
+</td>
+<td>
+<h4><span>spălată</span></h4>
+</td>
+</tr>
+</tbody>
+</table></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>microlot</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9341398024522</id>
+      <title>200g / Cafea boabe</title>
+      <s:price currency="RON">100.00</s:price>
+      <s:sku/>
+      <s:grams>200</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/10141939335498</id>
+    <published>2025-04-11T16:32:21+03:00</published>
+    <updated>2025-04-11T16:32:21+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/panama-24262"/>
+    <title>Panama #24260</title>
+    <s:type>Microlot</s:type>
+    <s:vendor>red berries, floral, tropical</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/Panama-24260-Uniroast-200g-fa_a_ad4deaf0-4322-4d2b-aa97-ab8b466c3013.png?v=1744378325"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>red berries, floral, tropical<br>
+        <strong>Type: </strong>Microlot<br>
+        <strong>Price: </strong>
+            250.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<p dir="ltr"><span>Joseph Brodsky, partenerul nostru îndelungat, ne impresionează cu un nou microlot – Panama #24260. Această cafea ne-a atras atenția la cupping-uri prin echilibrul și complexitatea profilului aromatic.</span></p>
+<p dir="ltr"><strong>Profil de gust</strong></p>
+<p dir="ltr"><span>Panama #24260 se remarcă printr-un profil de gust vibrant. La prima înghițitură, ies în evidență note de fructe roșii, flori și accente tropicale, care se împletesc armonios. Corpul mediu și textura netedă oferă o senzație catifelată pe palat, în timp ce aciditatea ridicată aduce prospețime și definește claritatea gustului. Postgustul este elegant și prelungit, completând experiența senzorială.</span></p>
+<p dir="ltr"><strong>91 puncte QGrading – evaluare pentru calitatea cafelei verzi</strong></p>
+<p dir="ltr"><strong>Profil de prăjire</strong></p>
+<p dir="ltr"><span>Cu 50 KG în prăjitorie, am dezvoltat un profil de prăjire uniroast, potrivit pentru espresso și filtru. Nivelul de coacere este mediu și am urmărit să protejăm calitatea nativă a bobului – foarte curată, dulce, complexă. Precizia cu care obținem profilul dorit este datorat unei practici zilnice cu o tehnologie performantă, Loring Smart Roaster.</span></p>
+<p dir="ltr"><strong>Informații cafea verde</strong></p>
+<p dir="ltr"><span>La poalele vulcanului Barú, în inima regiunii Volcan Valley din Panama, iau naștere unele dintre cele mai remarcabile cafele din lume. Cu peste 1000 de hectare de plantații gestionate și o experiență de peste 20 de ani în cultivarea cafelei de specialitate, Volcan Valley duce mai departe viziunea Ninety Plus: biodiversitate, sustenabilitate și inovație continuă în explorarea celor mai bune cafele.</span></p>
+<p dir="ltr"><span>Printre primele metode experimentale dezvoltate de Ninety Plus, Thermolic redefinește procesarea cafelei prin utilizarea căldurii pentru a accelera reacțiile chimice din timpul fermentației. Cireșele de cafea proaspăt recoltate sunt încălzite treptat cu ajutorul soarelui, într-un mediu anaerob, unde bacteriile benefice transformă zaharurile din mucilaj, amplificând profunzimea gustului. Rezultatul? Un profil aromatic intens, cu un corp bogat și note de ciocolată neagră, curmale cuișoare, adesea cu accente vinicole.</span></p>
+<p dir="ltr"><span>Volcan Valley nu este doar o plantație de cafea – este un ecosistem vibrant unde natura și oamenii coexistă. Fermierii cultivă și procesează cafeaua în mijlocul pădurilor tropicale, aproape de izvoare termale, cascade și situri culturale străvechi. Își petrec zilele printre arbori de cafea, respirând aerul pur al munților și explorând terroir-ul unic care definește fiecare boabă.</span></p>
+<p dir="ltr"><span>Fiecare lot de cafea din Volcan Valley surprinde esența peisajelor spectaculoase în care au fost cultivate. Profilul de gust este influențat de solul vulcanic bogat, climatul ideal și meticulozitatea procesării, oferind o experiență gustativă cu adevărat aparte. Prin această cafea descoperi o lume unde tradiția întâlnește inovația și natura își spune propria poveste.</span></p>
+<p dir="ltr"><span>Cafelele Ninety Plus au câștigat o reputație solidă în cadrul competițiilor internaționale de barista și au cel mai mare grad de calitate. Relația noastră strânsă cu Ninety Plus a avut o evoluție constantă din 2014. Prezente în cafenele într-un meniu special pentru degustare, am găsit mereu în loturile Ninety Plus o complexitate captivantă a profilului de gust.</span></p>
+<p dir="ltr"><b style="font-size: 0.875rem;"><b id="docs-internal-guid-4c01792a-7fff-d53e-72b3-9ae877eece4a"></b></b></p>
+</li>
+<li>
+<p dir="ltr"><b style="font-size: 0.875rem;"><b id="docs-internal-guid-4c01792a-7fff-d53e-72b3-9ae877eece4a"></b>Livrăm</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">pachete</b><b style="font-size: 0.875rem;"> de </b><b style="font-size: 0.875rem;">cafea</b><b style="font-size: 0.875rem;"> de </b><b style="font-size: 0.875rem;">specialitate</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">în</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">toate</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">orașele</b><b style="font-size: 0.875rem;"> din </b><b style="font-size: 0.875rem;">țară</b><b style="font-size: 0.875rem;">, </b><b style="font-size: 0.875rem;">prin</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">curier</b><b style="font-size: 0.875rem;"> - </b><b style="font-size: 0.875rem;">pentru</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">dimineți</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">și</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">pauze</b><b style="font-size: 0.875rem;"> de </b><b style="font-size: 0.875rem;">lucru</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">relaxante</b><b style="font-size: 0.875rem;">, </b><b style="font-size: 0.875rem;">acasă</b><b style="font-size: 0.875rem;">.</b></p>
+</li>
+</ul>
+<p>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Îți</b> <b>mulțumim</b> <b>că</b><b> ne </b><b>împărtășești</b> <b>pasiunea</b> <b>pentru</b> <b>cafea</b><b>! </b></p>
+<table style="width: 99.919%; height: 49.75px;">
+<tbody>
+<tr style="height: 19.5972px;">
+<td style="width: 20.8434%; height: 19.5972px;">Regiune</td>
+<td style="width: 24.8454%; height: 19.5972px;">Altitudine</td>
+<td style="width: 22.5263%; height: 19.5972px;">Varietate</td>
+<td style="width: 27.1619%; height: 19.5972px;">Procesare</td>
+</tr>
+<tr style="height: 30.1528px;">
+<td style="width: 20.8434%; height: 30.1528px;">
+<h4>
+<span data-sheets-root="1">Quetzal</span><br>
+</h4>
+</td>
+<td style="width: 24.8454%; height: 30.1528px;">
+<h4>
+<span data-sheets-root="1">1500m</span><br>
+</h4>
+</td>
+<td style="width: 22.5263%; height: 30.1528px;">
+<h4>Gesha</h4>
+</td>
+<td style="width: 27.1619%; height: 30.1528px;">
+<h4><span data-sheets-root="1">Thermolic</span></h4>
+</td>
+</tr>
+</tbody>
+</table></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>microlot</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/10141939335498</id>
+      <title>200g / Cafea boabe</title>
+      <s:price currency="RON">250.00</s:price>
+      <s:sku/>
+      <s:grams>200</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/9422596047178</id>
+    <published>2025-04-11T15:06:44+03:00</published>
+    <updated>2025-04-11T15:06:44+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/panama-23139"/>
+    <title>Panama #24257</title>
+    <s:type>Microlot</s:type>
+    <s:vendor>chocolate, red fruits, winey</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/Panama-24257-Uniroast-200g-fa_a_fc909017-39a0-4fc5-9ecf-6660c1997774.png?v=1744373193"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>chocolate, red fruits, winey<br>
+        <strong>Type: </strong>Microlot<br>
+        <strong>Price: </strong>
+            400.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<p dir="ltr"><span>Joseph Brodsky, partenerul nostru de lungă durată, ne surprinde din nou cu un microlot excepțional – Panama #24257. Această cafea s-a remarcat la cupping-uri prin echilibrul său și complexitatea profilului aromatic.</span></p>
+<p dir="ltr"><strong>Profil de gust</strong></p>
+<p dir="ltr"><span>Panama #24257 strălucește în ceașcă prin note intense și ușor fermentate de ciocolată și fructe roșii. Corpolența ridicată se combină cu o aciditate vibrantă, creând o experiență senzorială memorabilă, prelungită într-un postgust bogat.</span></p>
+<p dir="ltr"><strong>92 puncte QGrading – evaluare pentru calitatea cafelei verzi</strong></p>
+<p dir="ltr"><strong>Profil de prăjire</strong></p>
+<p dir="ltr"><span>Cu 30 KG în prăjitorie, am dezvoltat un profil de prăjire uniroast, potrivit pentru espresso și filtru. Nivelul de coacere este mediu și am urmărit să protejăm calitatea nativă a bobului – foarte curată, dulce, complexă. Precizia cu care obținem profilul dorit este datorat unei practici zilnice cu o tehnologie performantă, Loring Smart Roaster.</span></p>
+<p dir="ltr"><strong>Informații cafea verde</strong></p>
+<p dir="ltr"><span>La poalele vulcanului Barú, în inima regiunii Volcan Valley din Panama, iau naștere unele dintre cele mai remarcabile cafele din lume. Cu peste 1000 de hectare de plantații gestionate și o experiență de peste 20 de ani în cultivarea cafelei de specialitate, Volcan Valley duce mai departe viziunea Ninety Plus: biodiversitate, sustenabilitate și inovație continuă în explorarea celor mai bune cafele.</span></p>
+<p dir="ltr"><span>Printre primele metode experimentale dezvoltate de Ninety Plus, Thermolic redefinește procesarea cafelei prin utilizarea căldurii pentru a accelera reacțiile chimice din timpul fermentației. Cireșele de cafea proaspăt recoltate sunt încălzite treptat cu ajutorul soarelui, într-un mediu anaerob, unde bacteriile benefice transformă zaharurile din mucilaj, amplificând profunzimea gustului. Rezultatul? Un profil aromatic intens, cu un corp bogat și note de ciocolată neagră, curmale cuișoare, adesea cu accente vinicole.</span></p>
+<p dir="ltr"><span>Volcan Valley nu este doar o plantație de cafea – este un ecosistem vibrant unde natura și oamenii coexistă. Fermierii cultivă și procesează cafeaua în mijlocul pădurilor tropicale, aproape de izvoare termale, cascade și situri culturale străvechi. Își petrec zilele printre arbori de cafea, respirând aerul pur al munților și explorând terroir-ul unic care definește fiecare boabă.</span></p>
+<p dir="ltr"><span>Fiecare lot de cafea din Volcan Valley surprinde esența peisajelor spectaculoase în care au fost cultivate. Profilul de gust este influențat de solul vulcanic bogat, climatul ideal și meticulozitatea procesării, oferind o experiență gustativă cu adevărat aparte. Prin această cafea descoperi o lume unde tradiția întâlnește inovația și natura își spune propria poveste.</span></p>
+<p dir="ltr"><span>Cafelele Ninety Plus au câștigat o reputație solidă în cadrul competițiilor internaționale de barista și au cel mai mare grad de calitate. Relația noastră strânsă cu Ninety Plus a avut o evoluție constantă din 2014. Prezente în cafenele într-un meniu special pentru degustare, am găsit mereu în loturile Ninety Plus o complexitate captivantă a profilului de gust.</span></p>
+<p dir="ltr"><b style="font-size: 0.875rem;"><b id="docs-internal-guid-4c01792a-7fff-d53e-72b3-9ae877eece4a"></b></b></p>
+</li>
+<li>
+<p dir="ltr"><b style="font-size: 0.875rem;"><b id="docs-internal-guid-4c01792a-7fff-d53e-72b3-9ae877eece4a"></b>Livrăm</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">pachete</b><b style="font-size: 0.875rem;"> de </b><b style="font-size: 0.875rem;">cafea</b><b style="font-size: 0.875rem;"> de </b><b style="font-size: 0.875rem;">specialitate</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">în</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">toate</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">orașele</b><b style="font-size: 0.875rem;"> din </b><b style="font-size: 0.875rem;">țară</b><b style="font-size: 0.875rem;">, </b><b style="font-size: 0.875rem;">prin</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">curier</b><b style="font-size: 0.875rem;"> - </b><b style="font-size: 0.875rem;">pentru</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">dimineți</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">și</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">pauze</b><b style="font-size: 0.875rem;"> de </b><b style="font-size: 0.875rem;">lucru</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">relaxante</b><b style="font-size: 0.875rem;">, </b><b style="font-size: 0.875rem;">acasă</b><b style="font-size: 0.875rem;">.</b></p>
+</li>
+</ul>
+<p>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Îți</b> <b>mulțumim</b> <b>că</b><b> ne </b><b>împărtășești</b> <b>pasiunea</b> <b>pentru</b> <b>cafea</b><b>! </b></p>
+<table>
+<tbody>
+<tr>
+<td>Regiune</td>
+<td>Altitudine</td>
+<td>Varietate</td>
+<td>Procesare</td>
+</tr>
+<tr>
+<td>
+<h4>
+<span data-sheets-root="1">Puma</span><br>
+</h4>
+</td>
+<td>
+<h4>
+<span data-sheets-root="1">1500m</span><br>
+</h4>
+</td>
+<td>
+<h4>Gesha</h4>
+</td>
+<td>
+<h4><span data-sheets-root="1">Thermolic</span></h4>
+</td>
+</tr>
+</tbody>
+</table></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>microlot</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9422596047178</id>
+      <title>200g / Cafea boabe</title>
+      <s:price currency="RON">400.00</s:price>
+      <s:sku/>
+      <s:grams>200</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/10060411437386</id>
+    <published>2025-03-03T16:00:20+02:00</published>
+    <updated>2025-03-03T16:00:20+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/colombia-el-recreo"/>
+    <title>Colombia El Recreo</title>
+    <s:type>Microlot</s:type>
+    <s:vendor>blackberry, floral, melon</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/Colombia-El-Recreo-Uniroast-200g-fata.png?v=1741010545"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>blackberry, floral, melon<br>
+        <strong>Type: </strong>Microlot<br>
+        <strong>Price: </strong>
+            95.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<meta charset="utf-8">
+<p dir="ltr"><span>În urma degustărilor, am ales lotul acesta de cafea pentru profilul de gust exotic, obținut prin combinația dintre procesarea naturală și varietatea Gesha.</span></p>
+<p dir="ltr"><strong>Profil de gust</strong></p>
+<p dir="ltr"><span>Colombia El Recreo se remarcă prin profilul de gust complex, cu note de de coacăze negre, flori și pepene galben, acompaniat de o aciditate echilibrată și o corpolență medie. Această cafea se distinge și prin textura velvety, care se prelungește într-un postgust bogat, rămânând mult timp după prima sorbitură.</span></p>
+<p dir="ltr"><strong>89 puncte QGrading – evaluare pentru calitatea cafelei verzi</strong></p>
+<p dir="ltr"><strong>Profil de prăjire</strong></p>
+<p dir="ltr"><span>Cu 60 KG în prăjitorie, am dezvoltat un profil de prăjire uniroast, potrivit pentru espresso și filtru. Nivelul de coacere este mediu și am urmărit să protejăm calitatea nativă a bobului – foarte curată, dulce, complexă. Precizia cu care obținem profilul dorit este datorat unei practici zilnice cu o tehnologie performantă, Loring Smart Roaster.</span></p>
+<p dir="ltr"><span><strong>Informații cafea verde</strong></span></p>
+<p dir="ltr"><span>Situată în peisajele pitorești ale regiunii Palestina din Huila, ferma El Recreo este un adevărat testament al celor patru generații de experți în cultivarea cafelei. Deținută de Jose Albeiro Arias Mamian, această proprietate de 8 hectare este un mozaic vibrant de culturi de cafea și biodiversitate. El Recreo dedică 5 hectare producției de cafea, cultivând mai multe varietăți, precum Gesha, Pink Bourbon, Tabi, Caturra și Castillo. Restul terenului este folosit pentru culturi de porumb, fasole și pomi fructiferi, diversificând producția fermei, promovând sănătatea solului și oferind umbră naturală plantelor de cafea. Ferma beneficiază de o sursă naturală de apă, pe care Jose Albeiro o protejează cu grijă. Acest angajament față de protecția mediului este confirmat și de certificarea Rainforest Alliance (RFA), pe care ferma o menține cu ajutorul colaborării cu Inconexus.</span></p>
+<p dir="ltr"><span>Ce face El Recreo cu adevărat specială este combinația tradiției de cultivare a cafelei cu o abordare modernă a agriculturii. Începând din 2015, ferma a fost un pionier al implementării metodologiei Nucleului de Management al Extensiunii Agricole. Această abordare inovatoare a permis crearea și împărtășirea cunoștințelor și implementarea practicilor agricole regenerabile și sustenabile. În 2021, Nucleul de Extensie „CREA” și-a consolidat poziția ca un centru de inovație în procesarea, fermentarea și uscarea cafelei. Colaborarea cu Inconexus a jucat un rol important în dezvoltarea fermei El Recreo, ajutând nu doar la obținerea certificării RFA, dar și la crearea grupului nucleului CREA, construirea unui laborator la fermă și oferirea de instruire esențială.</span></p>
+<p dir="ltr"><span>Deși Jose Albeiro aduce cu sine ani de experiență, el lucrează îndeaproape cu nepotul său, Maicol Arias. Chiar dacă este mai tânăr, Maicol adaugă idei noi și un spirit inovator în operarea fermei, creând o combinație perfectă între tradiție și modernitate. Privind spre viitor, Jose Albeiro are obiective clare pentru El Recreo: să atingă un profil de gust constant, să îmbunătățească productivitatea pe hectar, să optimizeze randamentul cafelei și să mențină certificarea RFA.</span></p>
+<p dir="ltr"><span>Impactul fermei El Recreo se extinde dincolo de granițele sale. Ferma participă activ la proiecte sociale, inclusiv la consolidarea Asociației Coffee Mujer, care sprijină femeile din industria cafelei. Angajamentul lor față de excelență nu a rămas neobservat – în 2023, cafeaua El Recreo a participat la Cup of Excellence, o realizare remarcabilă, dovadă a calității cafelei.</span></p>
+<p dir="ltr"><span>Producția de cafea în Huila face parte dintr-un ecosistem de păduri montane subtropicale și umede. Precipitațiile, solul bogat și temperatura potrivită permit cultivarea cafelei excepționale la altitudini de până la 1.900 m aproape pe tot parcursul anului, ceea ce face ca Huila să fie foarte competitivă pe piețele internaționale. Huila oferă o cafea complexă, echilibrată și delicată, de obicei cu un corp cremos și cu note citrice, de fructe galbene, mere crocante, ciocolată, miere și caramel.</span></p>
+<b id="docs-internal-guid-8520e49d-7fff-671f-6996-d970148d15aa"></b>
+</li>
+<li>
+<p><b style="font-size: 0.875rem;">Livrăm</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">pachete</b><b style="font-size: 0.875rem;"> de </b><b style="font-size: 0.875rem;">cafea</b><b style="font-size: 0.875rem;"> de </b><b style="font-size: 0.875rem;">specialitate</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">în</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">toate</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">orașele</b><b style="font-size: 0.875rem;"> din </b><b style="font-size: 0.875rem;">țară</b><b style="font-size: 0.875rem;">, </b><b style="font-size: 0.875rem;">prin</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">curier</b><b style="font-size: 0.875rem;"> - </b><b style="font-size: 0.875rem;">pentru</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">dimineți</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">și</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">pauze</b><b style="font-size: 0.875rem;"> de </b><b style="font-size: 0.875rem;">lucru</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">relaxante</b><b style="font-size: 0.875rem;">, </b><b style="font-size: 0.875rem;">acasă</b><b style="font-size: 0.875rem;">. </b>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Îți</b> <b>mulțumim</b> <b>că</b><b> ne </b><b>împărtășești</b> <b>pasiunea</b> <b>pentru</b> <b>cafea</b><b>! </b></p>
+</li>
+</ul>
+<table style="width: 99.919%; height: 49.75px;">
+<tbody>
+<tr style="height: 19.5972px;">
+<td style="width: 27.1493%; height: 19.5972px;">Regiune</td>
+<td style="width: 28.5356%; height: 19.5972px;">Altitudine</td>
+<td style="width: 18.8894%; height: 19.5972px;">Varietate</td>
+<td style="width: 20.8029%; height: 19.5972px;">Procesare</td>
+</tr>
+<tr style="height: 30.1528px;">
+<td style="width: 27.1493%; height: 30.1528px;"><strong><span data-sheets-root="1">Huila, Palestina</span></strong></td>
+<td style="width: 28.5356%; height: 30.1528px;">
+<h4>
+<span data-sheets-root="1">1650-1780m</span><br>
+</h4>
+</td>
+<td style="width: 18.8894%; height: 30.1528px;">
+<h4><span>Gesha</span></h4>
+</td>
+<td style="width: 20.8029%; height: 30.1528px;">
+<h4><span>naturală</span></h4>
+</td>
+</tr>
+</tbody>
+</table>
+<style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>microlot</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/10060411437386</id>
+      <title>200g / Cafea boabe</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku/>
+      <s:grams>200</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/10060402229578</id>
+    <published>2025-03-03T15:57:14+02:00</published>
+    <updated>2025-03-03T15:57:14+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/colombia-la-loma-2"/>
+    <title>Colombia La Loma</title>
+    <s:type>Microlot</s:type>
+    <s:vendor>hibiscus, violets, raspberry</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/Colombia-La-Loma-Uniroast-200g-fata_c170f810-0497-49cd-b71a-6e204c651ef0.png?v=1741010222"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>hibiscus, violets, raspberry<br>
+        <strong>Type: </strong>Microlot<br>
+        <strong>Price: </strong>
+            95.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<meta charset="utf-8">
+<p dir="ltr"><span>Colombia La Loma ne-a încântat prin profilul său floral, caracteristic varietății Gesha, renumită pentru complexitatea pe care o poate aduce în ceașcă.</span></p>
+<p dir="ltr"><strong>Profil de gust</strong></p>
+<p dir="ltr"><span>Notele de hibiscus, violete și zmeură conturează profilul de gust. Cu o corpolență scăzută și o textură delicată, această cafea se distinge printr-o aciditate medie, bine echilibrată. Dulceața cafelei se simte în fiecare sorbitură, lăsând un postgust lung și catifelat.</span></p>
+<p dir="ltr"><strong>89 puncte QGrading – evaluare pentru calitatea cafelei verzi</strong></p>
+<p dir="ltr"><strong>Profil de prăjire</strong></p>
+<p dir="ltr"><span>Cu 60 KG în prăjitorie, am dezvoltat un profil de prăjire uniroast, potrivit pentru espresso și filtru. Nivelul de coacere este mediu și am urmărit să protejăm calitatea nativă a bobului – foarte curată, dulce, complexă. Precizia cu care obținem profilul dorit este datorat unei practici zilnice cu o tehnologie performantă, Loring Smart Roaster.</span></p>
+<p dir="ltr"><strong>Informații cafea verde</strong></p>
+<p dir="ltr"><span>Ferma La Loma este amplasată la înălțimi mari, în zona Buesaco din regiunea Nariño, unde aerul este proaspăt și curat. La o altitudine de 1.900-1.930 de metri, această fermă de 2,4 hectare este casa lui Nevar Jamer Velásquez Inchima și a familiei sale.</span></p>
+<p dir="ltr"><span>Povestea La Loma a început în 2005, când familia Velásquez Inchima a achiziționat terenul. Totuși, „renașterea” fermelor a avut loc cu adevărat acum aproximativ nouă ani, când Nevar Jamer a preluat terenul de la părinții săi. Cu dorința puternică de a asigura o viață mai bună pentru familia sa, a început un drum de îmbunătățiri care l-au adus mai aproape de cafeaua de specialitate.</span></p>
+<p dir="ltr"><span>A renovat terenul și a început să cultive diverse varietăți, precum Gesha, Papayo, Colombia și Castillo. Ferma dispune, de asemenea, de o pepinieră proprie, unde cresc plante de cafea rezistente la altitudini mari și la microclimatul unic al zonei. Pe lângă cafea, fermierii au și pomi de mandarin și portocali, care contribuie la diversitatea fermei. De exemplu, frunzele căzute acționează ca îngrășământ natural pentru sol. În timpul sezonului de recoltare, angajează până la opt lucrători care îi ajută să culeagă cireșele de cafea coapte.</span></p>
+<p dir="ltr"><span>Nevar Jamer colaborează cu echipa Inconexus, participând la sesiuni de instruire privind cultivarea solului, varietățile de cafea și metodele de procesare. Privind spre viitor, visul său este să achiziționeze un alt teren pentru a-și extinde producția de cafea.</span></p>
+<p dir="ltr"><span>Departamentul Nariño este cel mai sud-vestic stat din Colombia dedicat cafelei, aflat la granița cu Ecuadorul și Oceanul Pacific. În Buesaco, majoritatea fermelor au o dimensiune medie de 3 hectare. Poziția statului Nariño aproape de Ecuator îi conferă o expunere intensă la soare pe tot parcursul anului, influențând rata de maturare a cireșelor. Aerul cald se ridică din canioanele adânci noaptea și acționează ca o pătură protectoare pentru plantele de cafea așezate la înălțimi mari pe vârfurile munților, până la 2.300 m altitudine. Aceste trăsături combinate fac ca plantele de cafea să absoarbă pasiv energia soarelui atât ziua, cât și noaptea. Aceasta se traduce printr-o înflorire abundentă și perioade lungi de maturare a cireșelor, semințe mai mici, dar de mare densitate și arome intense. Aceste condiții oferă cafelei note de fructe uscate, flori și malț, note citrice, aciditate ridicată și un corp catifelat.</span></p>
+<b id="docs-internal-guid-8520e49d-7fff-671f-6996-d970148d15aa"></b>
+</li>
+<li>
+<p><b style="font-size: 0.875rem;">Livrăm</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">pachete</b><b style="font-size: 0.875rem;"> de </b><b style="font-size: 0.875rem;">cafea</b><b style="font-size: 0.875rem;"> de </b><b style="font-size: 0.875rem;">specialitate</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">în</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">toate</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">orașele</b><b style="font-size: 0.875rem;"> din </b><b style="font-size: 0.875rem;">țară</b><b style="font-size: 0.875rem;">, </b><b style="font-size: 0.875rem;">prin</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">curier</b><b style="font-size: 0.875rem;"> - </b><b style="font-size: 0.875rem;">pentru</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">dimineți</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">și</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">pauze</b><b style="font-size: 0.875rem;"> de </b><b style="font-size: 0.875rem;">lucru</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">relaxante</b><b style="font-size: 0.875rem;">, </b><b style="font-size: 0.875rem;">acasă</b><b style="font-size: 0.875rem;">. </b>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Îți</b> <b>mulțumim</b> <b>că</b><b> ne </b><b>împărtășești</b> <b>pasiunea</b> <b>pentru</b> <b>cafea</b><b>! </b></p>
+</li>
+</ul>
+<table style="width: 99.919%; height: 49.75px;">
+<tbody>
+<tr style="height: 19.5972px;">
+<td style="width: 27.1493%; height: 19.5972px;">Regiune</td>
+<td style="width: 28.5356%; height: 19.5972px;">Altitudine</td>
+<td style="width: 18.8894%; height: 19.5972px;">Varietate</td>
+<td style="width: 20.8029%; height: 19.5972px;">Procesare</td>
+</tr>
+<tr style="height: 30.1528px;">
+<td style="width: 27.1493%; height: 30.1528px;"><strong><span data-sheets-root="1">Narino, Buesaco</span></strong></td>
+<td style="width: 28.5356%; height: 30.1528px;">
+<h4>
+<span data-sheets-root="1">1900-1930m</span><br>
+</h4>
+</td>
+<td style="width: 18.8894%; height: 30.1528px;">
+<h4><span>Gesha</span></h4>
+</td>
+<td style="width: 20.8029%; height: 30.1528px;">
+<h4><span>spălată</span></h4>
+</td>
+</tr>
+</tbody>
+</table>
+<style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>microlot</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/10060402229578</id>
+      <title>200g / Cafea boabe</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku/>
+      <s:grams>200</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/9616860578122</id>
+    <published>2024-12-16T14:47:43+02:00</published>
+    <updated>2024-12-16T14:47:43+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/ethiopia-gargari-1"/>
+    <title>Ethiopia Gargari</title>
+    <s:type>Microlot</s:type>
+    <s:vendor>apricot, cherry, jasmine</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/Ethiopia-Gargari-Uniroast-200g-fa_a_b2b3efb9-b06f-41dc-ab03-c91004c2d340.png?v=1734353235"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>apricot, cherry, jasmine<br>
+        <strong>Type: </strong>Microlot<br>
+        <strong>Price: </strong>
+            110.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<p dir="ltr"><span>O cafea excepțională, acest lot de Ethiopia Gargari este remarcabil prin profilul de gust intens complex, fructat, floral și textura cremoasă. </span></p>
+<p dir="ltr"><strong>Profil de gust</strong></p>
+<p dir="ltr"><span>Caise, cireșe și iasomie sunt notele care compun profilul de gust al acestei cafele. Corpolența ridicată oferă o textură cremoasă, care îmbracă o aciditate medie, plăcută, armonios integrată în profilul cafelei. Dulceața fructată, florală se continuă mult după prima sorbitură, într-un postgust elegant, plin. </span></p>
+<p dir="ltr"><strong>88 puncte QGrading – evaluare pentru calitatea cafelei verzi</strong></p>
+<p dir="ltr"><b>Profil de prăjire</b></p>
+<p dir="ltr"><span>Cu 90 saci în prăjitorie, am dezvoltat un profil de prăjire uniroast, potrivit pentru espresso și filtru. Nivelul de coacere este mediu și am urmărit să protejăm calitatea nativă a bobului – foarte curată, dulce, complexă. Precizia cu care obținem profilul dorit este datorat unei practici zilnice cu o tehnologie performantă, Loring Smart Roaster.</span></p>
+<p dir="ltr"><strong>Informații cafea verde</strong></p>
+<p dir="ltr"><span>Cireșele care compun acest lot provin de la stația de spălare Gargari Gutiti, zona Gedeo, situată în districtul Gedeb, parte a regiunii mai mari Yirgacheffe, din sudul Ethiopiei. Cireșele provin de la mai mulți mici producători, de la o altitudine de 1.983 m.</span></p>
+<p dir="ltr"><span>Stația de spălare Gargari Gutiti este o facilitate de procesare a cireșelor de cafea situată în Banko, Gedeb, specializată în metode experimentale de procesare a cafelei. </span></p>
+<p dir="ltr"><span>„Supernatural” este o metodă nouă de procesare care îmbunătățește procesul natural tradițional de uscare la soare prin creșterea oportunităților de fermentare aerobă controlată în timpul uscării.</span></p>
+<p dir="ltr"><span>Gargari Gutiti se remarcă prin standardele sale stricte, care nu lasă loc compromisurilor în ceea ce privește calitatea procesării. Micii fermieri din această regiune cultivă de obicei Jarc 74110, 7412 și 74165, sub-varietăți ale soiurilor tradiționale etiopiene moștenite, pe mici parcele din grădina din jurul locuințelor lor.</span></p>
+<p dir="ltr"><span>Stația Gargari Gutiti se află în kebele (satul) Banko, în districtul Gedeb, zona Gedeo, din regiunea „Southern Nations, Nationalities &amp; Peoples” (SNNP) din Etiopia. Stația este situată în apropierea orașului Gedeb și este considerată, în general, parte a regiunii de cultivare a cafelei Yirgacheffe. De-a lungul anilor, această regiune a dobândit o reputație pentru excelența în cafelele fine, producând unele dintre cele mai căutate microloturi din lume. Combinația dintre altitudinea ridicată (până la 2.200 m în unele zone), solul fertil, ploile constante și abundente și cunoștințele locale contribuie la statutul înalt al cafelelor Yirgacheffe.</span></p>
+<p dir="ltr"><span>În procesarea naturală tradițională etiopiană a cafelei de specialitate, cireșele sunt întinse pe un strat subțire pe paturi înălțate și uscate la soare, direct sau indirect. În cazul procesului „supernatural”, cireșele sunt întinse pe un strat gros pe rafturi, într-o cutie semi-permeabilă, care restricționează accesul la lumina soarelui, permițând totodată o ventilație și o oxigenare limitată. Acest lucru prelungește timpul total de uscare și intensifică fermentarea naturală a zaharurilor prezente latent în cireșe, pe parcursul perioadei de uscare.</span></p>
+<p dir="ltr"><span>Pentru a asigura menținerea standardelor și pentru a preveni suprafermentarea și a evita formarea mucegaiului, monitorizarea strictă a tuturor condițiilor de procesare este prioritatea cea mai mare a echipei responsabile. Temperatura, valorile Brix și umiditatea sunt înregistrate periodic, iar mici ajustări ale fluxului de aer și ale temperaturii ambientale sunt realizate în funcție de nevoie. </span></p>
+<p dir="ltr"><span>Odată ce conținutul optim de umiditate este atins (aproximativ 12,5%), cireșele sunt lăsate să se odihnească într-un mediu răcoros înainte de procesarea secundară (decorticare, clasificare, sortare manuală și ambalare în GrainPro pentru export).</span></p>
+<p dir="ltr"><span>Varietățile indigene „heirloom” locale, care cresc sălbatic în Etiopia, sunt responsabile pentru notele aromatice unice, care oferă o ceașcă de cafea neobișnuită, dar rafinată. Atunci când sunt procesate natural prin uscare la soare, aceste varietăți oferă arome suculente de fructe cu sâmbure, note florale și de ciocolată, alături de un corp cremos.</span></p>
+<p dir="ltr"><span>Suntem recunoscători pentru aceste eforturi și ne bucurăm să putem împărtăși cu comunitatea noastră loturile excepționale, delicate și fructate care provin din Ethiopia, an de an.</span></p>
+</li>
+<li>
+<p><b>Livrăm</b> <b>pachete</b><b> de </b><b>cafea</b><b> de </b><b>specialitate</b> <b>în</b> <b>toate</b> <b>orașele</b><b> din </b><b>țară</b><b>, </b><b>prin</b> <b>curier</b><b> - </b><b>pentru</b> <b>dimineți</b> <b>și</b> <b>pauze</b><b> de </b><b>lucru</b> <b>relaxante</b><b>, </b><b>acasă</b><b>.</b></p>
+<p>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Îți</b> <b>mulțumim</b> <b>că</b><b> ne </b><b>împărtășești</b> <b>pasiunea</b> <b>pentru</b> <b>cafea</b><b>! </b></p>
+</li>
+</ul>
+<table>
+<tbody>
+<tr>
+<td>Regiune</td>
+<td>Altitudine</td>
+<td>Varietate</td>
+<td>Procesare</td>
+</tr>
+<tr>
+<td>
+<h4><span data-sheets-value='{"1":2,"2":"Hayma Kharijiya"}' data-sheets-userformat='{"2":573,"3":{"1":0},"5":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"6":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"7":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"8":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"12":0}' data-mce-fragment="1"><span data-sheets-root="1">Banko</span></span></h4>
+</td>
+<td>
+<h4><span data-sheets-userformat='{"2":8765,"3":{"1":0},"5":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"6":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"7":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"8":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"12":0,"16":10}' data-sheets-value='{"1":2,"2":"2000-2200m"}'><span data-sheets-root="1">1983m</span></span></h4>
+</td>
+<td>
+<h4><span data-sheets-userformat='{"2":8829,"3":{"1":0},"5":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"6":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"7":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"8":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"9":0,"12":0,"16":10}' data-sheets-value='{"1":3,"3":74110}' data-mce-fragment="1" mce-data-marked="1"><span data-sheets-root="1">Heirloom</span></span></h4>
+</td>
+<td>
+<h4>
+<span data-sheets-root="1">naturală</span><br>
+</h4>
+</td>
+</tr>
+</tbody>
+</table></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>microlot</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9616860578122</id>
+      <title>200gr / Cafea boabe</title>
+      <s:price currency="RON">110.00</s:price>
+      <s:sku/>
+      <s:grams>200</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/9599210225994</id>
+    <published>2024-12-02T12:27:17+02:00</published>
+    <updated>2024-12-02T12:27:17+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/yemen-hayma-xi-1"/>
+    <title>Yemen Hayma XI</title>
+    <s:type>Microlot</s:type>
+    <s:vendor>blueberry, vanilla, tropical</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/Yemen-Hayma-XI-Uniroast-200g-fa_a.png?v=1733135020"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>blueberry, vanilla, tropical<br>
+        <strong>Type: </strong>Microlot<br>
+        <strong>Price: </strong>
+            395.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<p dir="ltr"><span>Al patrulea lot de Yemen pe care îl aducem în prăjitorie impresionează prin profilul puternic tropical, fructat, favorizat de metoda de procesare inovativă și complexă folosită - Alchemy. Este una dintre cele mai bune cafele pe care Yemen le are de oferit la ora actuală. În cupping, am gustat 26 de mostre pentru a alege acest lot, pe care l-am evaluat cu 90 puncte QGrading. </span></p>
+<p dir="ltr"><strong>Profil de gust</strong></p>
+<p dir="ltr"><span>Yemen Hayma XI creează o întreagă experiență în ceașcă, cu note care îți vor aminti de afine, vanilie și fructe exotice. Ca un spectacol senzorial, te va impresiona și prin corpolența ridicată, cu o textură suculentă, care învelește o aciditate pronunțată, foarte plăcută, de-a lungul întregii degustări. Cafeaua rămâne în memorie mult după prima sorbitură. Dulceața tropicală continuă într-un post-gust delicios, lung. </span></p>
+<p dir="ltr"><strong>90 puncte QGrading – evaluare pentru calitatea cafelei verzi</strong></p>
+<p dir="ltr"><strong>Profil de prăjire</strong></p>
+<p dir="ltr"><span>Cu 90 kg în prăjitorie, vom dezvolta un profil de prăjire uniroast, potrivit pentru espresso și filtru. Nivelul de coacere este mediu și am urmărit să protejăm calitatea nativă a bobului – foarte curată, dulce, complexă. Precizia cu care obținem profilul dorit este datorat unei practici zilnice cu o tehnologie performantă, Loring Smart Roaster.</span></p>
+<p dir="ltr"><strong>Informații cafea verde</strong></p>
+<p dir="ltr"><span>Acest lot este unul dintre cele mai bune loturi de cafea pe care Yemenul le are de oferit la ora actuală, înscriindu-se în categoria cafelelor rare, de competiție, cu scor de calitate ridicat, 90+. Acest lot excepțional combină genetica revoluționară Yemenia cu procesarea inovatoare Alchemy. Yemenia, o varietate-mamă unică în Yemen, dezvăluie o diversitate genetică neexploatată, în timp ce procesarea Alchemy amplifică complexitatea aromelor prin tehnici avansate de fermentație și uscare. Cultivată într-una dintre cele mai emblematice regiuni ale Yemenului, această cafea reprezintă un omagiu adus tradiției, inovației și moștenirii durabile a cultivării cafelei yemenite.</span></p>
+<p dir="ltr"><span>Cafeaua provine de la mici producători din regiunea Sana'a, zona Hayma, de la o altitudine de 2.200 m. </span></p>
+<p dir="ltr"><span>Situat în zonele montane centrale ale Yemenului, Guvernoratul Sana’a este renumit pentru terenul său muntos accidentat, văile fertile și climatul unic – toate acestea contribuind la crearea unor condiții excepționale pentru cultivarea cafelei.</span></p>
+<p dir="ltr"><span>Ascunsă în zonele muntoase de vest ale Guvernoratului Sana’a, Hayma Dakhiliya este o regiune de cultivare a cafelei, bogată în istorie și tradiție. Situată la doar 50 km vest de capitala Sana’a, regiunea este formată din 11 sate izolate pe vârfuri de munte, inclusiv Al Mezab, Al Yaer și Bait Yaseen. Aceste sate, înconjurate de un teren accidentat și accesibile doar prin drumuri dificile, rămân în mare parte izolate, păstrând un mod de viață care a rezistat de-a lungul secolelor.</span></p>
+<p dir="ltr"><span>De peste 300 de ani, familiile de fermieri din Hayma Dakhiliya își îngrijesc arborii de cafea cu o atenție deosebită, producând o cafea ce reflectă terroir-ul unic al regiunii. Astăzi, aproximativ 400 de familii de cultivatori de cafea numesc această regiune „acasă”. Totuși, regiunea se confruntă cu provocări semnificative, precum îmbătrânirea arborilor de cafea, accesul limitat la materiale de înaltă calitate și randamentele scăzute cauzate de bolile plantelor. Fondată în 2016, Qima Coffee este o organizație internațională de prestigiu, specializată în aprovizionarea, dezvoltarea și comercializarea cafelei. De opt ani, Qima Coffee colaborează îndeaproape cu comunitățile din Hayma Dakhiliya pentru a aborda toate provocările cu care aceștia se confruntă. Prin instruirea fermierilor în cele mai bune practici agricole și distribuirea de răsaduri genetic verificate, organizația ajută familiile de fermieri să-și reîntinerească arborii de cafea și să-și îmbunătățească mijloacele de trai.</span></p>
+<p dir="ltr"><span>Aceste eforturi sunt esențiale pentru a păstra moștenirea regiunii ca una dintre cele mai emblematice zone de cultivare a cafelei din Yemen. </span></p>
+<p dir="ltr"><span>Dincolo de aprovizionarea cu cafea, organizația a investit resurse semnificative în cercetarea peisajului genetic al cafelei din Yemen și a publicat numeroase lucrări științifice pe această temă. În 2020, Qima a anunțat descoperirea varietății Yemenia, un grup genetic anterior necunoscut din specia Arabica. Grupul genetic Yemenia s-a remarcat prin calitatea unică și complexă a aromei și printr-un potențial semnificativ pentru reziliența climatică – o caracteristică care ar putea fi benefică pentru milioane de fermieri la nivel global. Descoperirea a fost detaliată în lucrarea științifică „Unveiling a Unique Genetic Diversity of Cultivated Coffea Arabica L. in Its Main Domestication Center: Yemen.”</span></p>
+<p dir="ltr"><span>Condițiile extreme de cultivare a cafelei din Yemen, caracterizate de precipitații reduse și variații drastice de temperatură, au modelat fără îndoială soiuri rezistente pe parcursul a 600 de ani, de la introducerea cafelei în anii 1400 până în prezent. </span></p>
+<p dir="ltr"><span>Yemenia, care nu a fost observată în altă parte a lumii, oferă o oportunitate transformatoare pentru cafeaua globală, dezvăluind un potențial genetic neexplorat. Cercetările continuă pentru a identifica noi varietăți în cadrul grupului Yemenia.</span></p>
+<p dir="ltr"><span>Acest lot de cafea a fost procesat minuțios pentru a se extrage cele mai pure și complexe note. Procesarea Alchemy, tehnologia avansată dezvoltată intern de Qima, este rezultatul a peste 1.300 de experimente minuțioase, redefinind procesarea cafelei printr-o abordare precisă, bazată pe date. Această tehnică unică, numită alchimie, a căpătat o popularitate tot mai mare în ultimii ani. Procesul de alchimie se bazează pe o combinație de presiune (până la 10 bari/145 psi), controlul temperaturii, reglarea gazului și gestionare atentă a uscării, pentru a dezvolta cafele cu adevărat nemaiîntâlnite, cu profiluri de gust senzaționale, care se exprimă în cești exotice, cu structură unică. </span></p>
+<p dir="ltr"><span>Nicicând nu a fost un moment mai interesant pentru cafelele de specialitate decât acesta. Faptul că putem aduce în prăjitorie și în ceștile oaspeților noștri asemenea cafele, din regiuni istorice, ca cea a Yemenului, renumite pentru felul în care agricultura, știința, tehnologia se împletesc la cel mai înalt nivel, în numele cafelei de specialitate, ne bucură enorm</span></p>
+</li>
+<li>
+<p><b>Livrăm</b> <b>pachete</b><b> de </b><b>cafea</b><b> de </b><b>specialitate</b> <b>în</b> <b>toate</b> <b>orașele</b><b> din </b><b>țară</b><b>, </b><b>prin</b> <b>curier</b><b> - </b><b>pentru</b> <b>dimineți</b> <b>și</b> <b>pauze</b><b> de </b><b>lucru</b> <b>relaxante</b><b>, </b><b>acasă</b><b>.</b></p>
+<p>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Îți</b> <b>mulțumim</b> <b>că</b><b> ne </b><b>împărtășești</b> <b>pasiunea</b> <b>pentru</b> <b>cafea</b><b>! </b></p>
+</li>
+</ul>
+<table>
+<tbody>
+<tr>
+<td>Regiune</td>
+<td>Altitudine</td>
+<td>Varietate</td>
+<td>Procesare</td>
+</tr>
+<tr>
+<td>
+<h4><span data-sheets-userformat='{"2":573,"3":{"1":0},"5":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"6":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"7":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"8":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"12":0}' data-sheets-value='{"1":2,"2":"Hayma Kharijiya"}' data-mce-fragment="1">Sana'a</span></h4>
+</td>
+<td>
+<h4><span data-sheets-value='{"1":2,"2":"2000-2200m"}' data-sheets-userformat='{"2":8765,"3":{"1":0},"5":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"6":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"7":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"8":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"12":0,"16":10}'>2200m</span></h4>
+</td>
+<td>
+<h4><span data-sheets-value='{"1":3,"3":74110}' data-sheets-userformat='{"2":8829,"3":{"1":0},"5":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"6":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"7":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"8":{"1":[{"1":2,"2":0,"5":{"1":2,"2":0}},{"1":0,"2":0,"3":3},{"1":1,"2":0,"4":1}]},"9":0,"12":0,"16":10}' mce-data-marked="1" data-mce-fragment="1">Yemenia</span></h4>
+</td>
+<td>
+<h4>Alchemy<br>
+</h4>
+</td>
+</tr>
+</tbody>
+</table></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>microlot</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9599210225994</id>
+      <title>200gr / Cafea boabe</title>
+      <s:price currency="RON">395.00</s:price>
+      <s:sku/>
+      <s:grams>200</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/9452575392074</id>
+    <published>2024-08-27T16:41:58+03:00</published>
+    <updated>2024-08-27T16:41:58+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/guatemala-la-hermosa-2"/>
+    <title>Guatemala La Hermosa</title>
+    <s:type>Microlot</s:type>
+    <s:vendor>floral, almond, orange</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/Guatemala-La-Hermosa-Uniroast-200g-fata.png?v=1725864460"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>floral, almond, orange<br>
+        <strong>Type: </strong>Microlot<br>
+        <strong>Price: </strong>
+            130.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<p dir="ltr"><span>O nouă cafea din Guatemala, varietate Gesha, ne-a atras atenția. Procesată prin spălare, Guatemala La Hermosa impresionează prin profilul dulce, textura delicată și notele deschise, citrice, florale. În cupping, am evaluat-o cu 89 puncte QGrading. </span></p>
+<p dir="ltr"><strong>Profil de gust</strong></p>
+<p dir="ltr"><span>Flori, migdale și portocală sunt notele care compun profilul de gust al acestui lot. Corpolență scăzută oferă o textură delicată. Aciditatea este medie, elegant integrată în profilul cafelei, în straturi complexe: vei simți citric, lactic, malic și tartaric. </span></p>
+<p dir="ltr"><span>Dulceața ei fructată se continuă plăcut într-un post-gust lung, delicios. </span></p>
+<p dir="ltr"><strong>89 puncte QGrading – evaluare pentru calitatea cafelei verzi</strong></p>
+<p dir="ltr"><strong>Profil de prăjire</strong></p>
+<p dir="ltr"><span>Cu 170 kg în prăjitorie, </span><span>vom dezvolta un profil de prăjire uniroast, potrivit pentru espresso si filtru. Nivelul de coacere este mediu și am urmărit să protejăm calitatea nativă a bobului – foarte curată, dulce, complexă. Precizia cu care obținem profilul dorit este datorat unei practici zilnice cu o tehnologie performantă, Loring Smart Roaster.</span></p>
+<p dir="ltr"><strong>Informații cafea verde</strong></p>
+<p dir="ltr"><span>Cireșele care compun acest lot provin din regiunea Acetenango, de la o altitudine cuprinsă între 1.900 și 2.100 m, de la ferma La Hermosa. Deținută și gestionată de către familia Pérez, Finca La Hermosa este o fermă premiată, situată pe pantele vulcanului Acatenango din sudul Guatemalei. Fiind prezentă de mai multe ori în clasamentul Cup of Excellence de-a lungul anilor, ferma este recunoscută pentru producția cafelelor de excepție. </span></p>
+<p dir="ltr"><span>Născut și crescut în mijlocul unei ferme de cafea și al unui depozit de pergament acasă, Max Pérez a avut dintotdeauna ideea de a începe o afacere cu cafea. Max se află la a patra generație de producători de cafea din regiunea Huehuetenango. La vârsta de 25 de ani, a absolvit ca avocat și s-a căsătorit cu Claudia, colega sa de facultate. Împreună, în 2011, au înființat Finca La Hermosa pentru a-și urma visul comun. </span></p>
+<p dir="ltr"><span>Finca este situată în Acatenango, Chimaltenango, o vale localizată la aproximativ 80 km de Ciudad de Guatemala, înconjurată de munți și vulcani. Ferma beneficiază de condiții ideale de cultivare a cafelei: altitudini ridicate, sol vulcanic bogat în minerale, precipitații de 1.000 mm și o temperatură medie de 21ºC, ceea ce se traduce într-unul dintre cele mai bune microclimate din lume pentru producția cafelelor de specialitate. </span></p>
+<p dir="ltr"><span>Variabilele climatice ale acestei regiuni și caracteristicile solului au un efect aparte asupra echilibrului componentelor chimice din boabe. Această combinație unică de condiții se reflectă în ceașcă. La masa de degustare, cafelele din Acetenango se remarcă prin unicitatea profilurilor lor de gust. </span></p>
+<p dir="ltr"><span>Acatenango este cu siguranță o regiune privilegiată, gazdă pentru ferme care urmează standarde înalte de calitate, cafele savuroase și cultivatori de cafea dedicați care iubesc ceea ce fac și se bucură de roadele muncii lor. </span></p>
+<p dir="ltr"><span>Nu este de mirare că este una dintre singurele două zone de origine din Guatemala care au fost recunoscute pentru protejarea regiunilor de cafea excepționale. Ferma este împărțită în treisprezece parcele pe timpul producției. Sunt cultivate aici varietățile Pache, Typica, Caturra, Red Bourbon, Yellow Bourbon, Pink Bourbon și Catuai, dar și varietățile Pacamara și Gesha. </span></p>
+<p dir="ltr"><span>Angajamentul pentru excelență începe încă de la etapa de recoltare. Cireșele sunt culese manual pe baza măsurătorilor Brix de 24-25°. </span><span>Odată recoltate, cireșele sunt livrate la stația de spălare unde sunt scufundate în apă. Aici sunt înlăturate cireșele de calitate mai slabă, de regulă cele care plutesc deasupra. </span><span>Uscarea se realizează pe paturi ridicate, boabele sunt rotite constant, beneficiază de o ventilație amplă, proces care durează în întregime în medie între 20 și 25 de zile. Ceea ce este interesant la toate loturile de cafea din Guatemala care provin de la acest producător este că, la fiecare liră plătită, 5 cenți merg către un program social dedicat copiilor, care se concentrează pe educația și nutriția copiilor, cu scopul de a minimiza riscul exploatării acestora. Astfel, părinții care muncesc au asigurat un loc în care să își lase copiii atunci când sunt implicați în munca de la fermele de cafea.</span></p>
+<p dir="ltr"><span>Guatemala este una dintre țările cele mai influente în producția și exportul cafelei la nivel global, fiind considerată o mină de aur pentru fermierii de cafea. Mediul călduros și umed, climatul specific altitudinilor înalte creează condițiile ideale de creștere a cafelelor cu potențial de gust fantastic. </span></p>
+<p dir="ltr"><span>Este o onoare să putem aduce în prăjitorie și la masa de degustare a oaspeților noștri cafelele care provin din aceste regiuni ale Guatemalei.</span></p>
+<p dir="ltr"><b style="font-size: 0.875rem;"><b id="docs-internal-guid-c104c2e3-7fff-7037-8bf9-05f39f371e31"></b>Livrăm</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">pachete</b><b style="font-size: 0.875rem;"> de </b><b style="font-size: 0.875rem;">cafea</b><b style="font-size: 0.875rem;"> de </b><b style="font-size: 0.875rem;">specialitate</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">în</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">toate</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">orașele</b><b style="font-size: 0.875rem;"> din </b><b style="font-size: 0.875rem;">țară</b><b style="font-size: 0.875rem;">, </b><b style="font-size: 0.875rem;">prin</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">curier</b><b style="font-size: 0.875rem;"> - </b><b style="font-size: 0.875rem;">pentru</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">dimineți</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">și</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">pauze</b><b style="font-size: 0.875rem;"> de </b><b style="font-size: 0.875rem;">lucru</b><span style="font-size: 0.875rem;"> </span><b style="font-size: 0.875rem;">relaxante</b><b style="font-size: 0.875rem;">, </b><b style="font-size: 0.875rem;">acasă</b><b style="font-size: 0.875rem;">.</b><br></p>
+</li>
+<li>
+<p>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Îți</b> <b>mulțumim</b> <b>că</b><b> ne </b><b>împărtășești</b> <b>pasiunea</b> <b>pentru</b> <b>cafea</b><b>! </b></p>
+</li>
+</ul>
+<table>
+<tbody>
+<tr>
+<td>Regiune</td>
+<td>Altitudine</td>
+<td>Varietate</td>
+<td>Procesare</td>
+</tr>
+<tr>
+<td><strong><span data-sheets-root="1">Acetenango</span></strong></td>
+<td>
+<h4>
+<span data-sheets-root="1">1900-2100m</span><br>
+</h4>
+</td>
+<td>
+<h4><span>Gesha</span></h4>
+</td>
+<td>
+<h4><span>spălată</span></h4>
+</td>
+</tr>
+</tbody>
+</table></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>microlot</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/9452575392074</id>
+      <title>200g / Cafea boabe</title>
+      <s:price currency="RON">130.00</s:price>
+      <s:sku/>
+      <s:grams>200</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/8564458029386</id>
+    <published>2024-02-29T14:49:43+02:00</published>
+    <updated>2024-02-29T14:49:43+02:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/panama-23188"/>
+    <title>Panama #23186</title>
+    <s:type>Microlot</s:type>
+    <s:vendor>yuzu, floral, exotic</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/Panama_23186-website-fa_a_23b7d89f-5f90-4248-8f74-9456ed1801da.png?v=1699261505"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>yuzu, floral, exotic<br>
+        <strong>Type: </strong>Microlot<br>
+        <strong>Price: </strong>
+            1300.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><ul class="tabs">
+<li>Descriere</li>
+<li>Transport</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<p><span style="font-weight: 400;">Panama #23186 este</span> <span style="font-weight: 400;">lotul cel mai mic, 3kg, și cel mai impresionant din noua recoltă Ninety Plus pe care îl aducem în prăjitorie. Procesarea este inovativă - Thermolic, o metodă care </span><span style="font-weight: 400;">folosește căldura pentru a accelera descompunerea zaharurilor și proteinelor complexe care se regăsesc în mucilagiul cafelei. </span></p>
+<p><span style="font-weight: 400;">Am ales acest lot pentru profilul extrem de complex, care activează mai multe dimensiuni în memoria de gust, de la note intense până la cele mai elegante. </span></p>
+<p><b>Profil de gust</b></p>
+<p><span style="font-weight: 400;">Note rare, deschise, elegante compun profilul unic de gust pentru această cafea- yuzu, fructe tropicale, flori. În ceașcă se creează un concert senzorial, memorabil prin aciditatea pronunțată, complexă, bine structurată. Vei simți cum straturile lactice, acetice și citrice se topesc armonios într-un corp rotund, cu o textură suculentă, delicioasă.   </span><span style="font-size: 0.875rem;"><br><br></span></p>
+<p><b>94 puncte QGrading – evaluare pentru calitatea cafelei verzi</b></p>
+<p><b>Profil de prăjire</b></p>
+<p><span style="font-weight: 400;">Cu 3 kg în prăjitorie, am dezvoltat un profil de prăjire uniroast, potrivit pentru espresso și filtru. Nivelul de coacere este mediu și am urmărit să protejăm calitatea nativă a bobului – foarte curată, dulce, complexă. Precizia cu care obținem profilul dorit este datorat unei practici zilnice cu o tehnologie performantă, Loring Smart Roaster.</span></p>
+<p><b>Informații cafea verde</b></p>
+<p><span style="font-weight: 400;">Atenția pentru inovație și ecologie a fermei Ninety Plus Gesha Estates aduce un gust unic și complex, în ceașcă. O compoziție efervescentă, suculentă, fructată, florală și dulce. </span></p>
+<p><span style="font-weight: 400;">Acest lot a fost recoltat pe 18 februarie 2023 la ferma Estate #75, situată în inima Gesha Estates, la o altitudine de 1.560 m, având o suprafață totală de 0.68 hectare pământ. Arborii de la această fermă au 8 ani, o vârstă matură pentru producția cafelei și mai ales pentru dezvoltarea profilelor de gust unice. </span></p>
+<p><span style="font-weight: 400;">Metoda de procesare pentru această cafea este Thermolic, o metodă inovativă dezvoltată de Ninety Plus, care folosește căldura pentru a accelera descompunerea zaharurilor și proteinelor complexe care se regăsesc în mucilagiul cafelei. Odată ce sunt culese cireșele de cafea, acestea sunt încălzite treptat pentru a atinge temperatura dorită. De regulă acestea sunt expuse la temperaturi medii spre mari, între 30 și 50 grade Celsius, într-un mediu cu nivel de oxigen controlat. Acest mediu are rolul de a potența profilul aromatic al cafelei. În timpul fermentării, bacteriile prezente în cafea produc note unice care vor contura mai târziu profilul de gust al cafelei rezultate – proces care nu poate avea loc în mod normal prin metodele tradiționale. </span></p>
+<p><span style="font-weight: 400;">După ce acest pas este finalizat, boabele sunt depozitate pe formațiuni dispuse pe un singur strat, nu mai gros de 2 cm, iar apoi sunt ridicate pe paturi africane în Red Room. Cireșele sunt dispuse la nivelul cel mai de sus până ating 18% umiditate și sunt mutate treptat pe straturile inferioare pentru a extinde timpul de uscare. În acest proces, sunt rotite la fiecare 2 ore pe timpul zilei, pentru a se asigura uscarea uniformă și a se evita crearea de zone supraîncălzite. Uscarea durează între 20 și 25 de zile până când cafeaua atinge 11.5% umiditate. </span></p>
+<p><span style="font-weight: 400;">Cafeaua care rezultă în urma acestui proces este recunoscută pentru profilul de gust intens complex, unic, adesea cu note de fructe tropicale, citrice și uneori și cu note de vin. </span></p>
+<p><span style="font-weight: 400;">Prima cafea procesată Thermolic a fost în 2013 – Simeon Abbay – din Shakiso Estates Ethiopia, folosită 2 ani mai târziu pentru a câștiga 2015 World Brewers Cup în Stockholm.</span></p>
+<p><span style="font-weight: 400;">Mai mult decât atât, pentru acest lot a fost folosită și o extensie de procesare – denumită Folio – care acționează ca un pas suplimentar în procesarea de bază, mai degrabă decât ca o metodă de procesare de sine stătătoare. Acest nou strat adaugă mai multă profunzime și complexitate în profilul de gust al cafelei. Folio presupune adăugarea în procesare a uneia sau mai multor părți din planta de cafea (frunze, cireșe, flori de cafea) – fiind un indicator al nivelului înalt de specializare pentru care Ninety Plus au devenit consacrați încă din 2014. </span></p>
+<p><span style="font-weight: 400;">Prima cafea lansată având acest strat de procesare adăugat a fost renumita Yuzo Ninety Plus în 2020. Versiunile de procesare Folio adăugate proceselor de bază au fost folosite pentru a câștiga numeroase competiții naționale în toată lumea, în ultimii 3 ani. </span></p>
+<p><span style="font-weight: 400;">Crescător și producător de cafea single-origin din Panama, Ninety Plus își dedică activitatea pentru cultivarea pe termen lung, ecologică, a varietăților Heirloom, care cresc în condiții 100% naturale, conservând biodiversitatea ecosistemului. </span></p>
+<p><span style="font-size: 0.875rem;"><span style="font-weight: 400;">Cafelele Ninety Plus au câștigat o reputație solidă în cadrul competițiilor internaționale de barista și au cel mai mare grad de calitate. </span><span style="font-weight: 400;">Relația noastră strânsă cu Ninety Plus a avut o evoluție constantă din 2014. Prezente în cafenele într-un meniu special pentru degustare, am găsit mereu în loturile Ninety Plus o complexitate captivantă a profilului de gust</span>.</span><br></p>
+</li>
+</ul>
+<ul class="tabs-content">
+<li>
+<p><b>Livrăm</b> <b>pachete</b><b> de </b><b>cafea</b><b> de </b><b>specialitate</b> <b>în</b> <b>toate</b> <b>orașele</b><b> din </b><b>țară</b><b>, </b><b>prin</b> <b>curier</b><b> - </b><b>pentru</b> <b>dimineți</b> <b>și</b> <b>pauze</b><b> de </b><b>lucru</b> <b>relaxante</b><b>, </b><b>acasă</b><b>.</b></p>
+<p>Livrarea se face prin intermediul serviciului de curierat: în 1 - 3 zile zile de la plasarea comenzii, în timpul săptămănii. Comenzile plasate VINERI, vor fi procesate LUNI dimineață.</p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b> <b>în</b> <b>Bucuresti</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 100 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  10 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Pentru</b> <b>colete</b> <b>trimise</b><b>  </b><b>în</b> <b>țară</b><b>, </b><b>costul</b> <b>transportului</b> <b>este</b> <b>gratuit</b> <b>pentru</b><b> o </b><b>comandă</b> <b>minimă</b><b> de 140 lei. </b><b>Dacă</b> <b>optați</b> <b>pentru</b><b> un </b><b>coș</b><b> cu o </b><b>valoare</b> <b>mai</b> <b>mică</b><b>,  </b><b>costul</b><b> de </b><b>curierat</b> <b>va</b><b> fi  17,5 lei/</b><b>colet</b><b>. </b></p>
+<p><b>Îți</b> <b>mulțumim</b> <b>că</b><b> ne </b><b>împărtășești</b> <b>pasiunea</b> <b>pentru</b> <b>cafea</b><b>! </b></p>
+</li>
+</ul>
+<table>
+<tbody>
+<tr>
+<td>Regiune</td>
+<td>Altitudine</td>
+<td>Varietate</td>
+<td>Procesare</td>
+</tr>
+<tr>
+<td>
+<h4>Silla de Pando<br>
+</h4>
+</td>
+<td>
+<h4>1560m<br>
+</h4>
+</td>
+<td>
+<h4>Gesha</h4>
+</td>
+<td>
+<h4>Thermolic Folio</h4>
+</td>
+</tr>
+</tbody>
+</table></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:tag>microlot</s:tag>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8564458029386</id>
+      <title>200g / Cafea boabe</title>
+      <s:price currency="RON">1300.00</s:price>
+      <s:sku/>
+      <s:grams>200</s:grams>
+    </s:variant>
+  </entry>
+</feed>

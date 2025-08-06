@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xml:lang="en" xmlns="http://www.w3.org/2005/Atom" xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:s="http://jadedpixel.com/-/spec/shopify">
+  <id>https://origocoffee.ro/collections/all.atom</id>
+  <link rel="alternate" type="text/html" href="https://origocoffee.ro/collections/all"/>
+  <link rel="self" type="application/atom+xml" href="https://origocoffee.ro/collections/editie-aniversara.atom"/>
+  <title>Origo Coffee</title>
+  <updated>2023-06-05T15:18:19+03:00</updated>
+  <author>
+    <name>Origo Coffee</name>
+  </author>
+  <entry>
+    <id>https://origocoffee.ro/products/8431173042506</id>
+    <published>2023-06-05T15:18:19+03:00</published>
+    <updated>2023-06-05T15:18:19+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/shopping-bag-urban-vibes"/>
+    <title>SHOPPING BAG URBAN VIBES</title>
+    <s:type>Specials</s:type>
+    <s:vendor>sacoșă din bumbac reciclat personalizată de Printoteca</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/17.jpg?v=1685967188"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>sacoșă din bumbac reciclat personalizată de Printoteca<br>
+        <strong>Type: </strong>Specials<br>
+        <strong>Price: </strong>
+            75.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>La 10 ani de Origo, te invităm să descoperi o creație inspirată de interacțiunea dintre cafea și design.</p>
+<p>Sacoșa din bumbac reciclat este personalizat cu grijă și în mod sustenabil de Printoteca – primul atelier de print din România care a obținut certificarea Global Organic Textile Standard. Producția a fost realizată în condiții responsabile, cu respect pentru natură și oameni.</p>
+<p><b>Caracteristici</b></p>
+<p>Sacoșă din pânză.</p>
+<p>Este realizată din 80% bumbac reciclat și 20% poliester reciclat.</p>
+<p>Cerneala utilizată pentru print este prietenoasă cu mediul.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431173042506</id>
+      <title>Default Title</title>
+      <s:price currency="RON">75.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/8431145386314</id>
+    <published>2023-06-05T15:18:09+03:00</published>
+    <updated>2023-06-05T15:18:09+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/tricou-great-coffee"/>
+    <title>TRICOU GREAT COFFEE</title>
+    <s:type>Specials</s:type>
+    <s:vendor>Tricou unisex din bumbac 100% personalizat de Printoteca</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/13.jpg?v=1685966681"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Tricou unisex din bumbac 100% personalizat de Printoteca<br>
+        <strong>Type: </strong>Specials<br>
+        <strong>Price: </strong>
+            95.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>La 10 ani de Origo, te invităm să descoperi o creație inspirată de interacțiunea dintre cafea și design.</p>
+<p>Acest tricou poartă energia comunității: oameni creativi, educați, deschiși. Mai mult decât un print, este un mesaj al celor care s-au împrietenit necondiționat la cafea.</p>
+<p>Tricoul unisex din bumbac organic este personalizat cu grijă și în mod sustenabil de Printoteca – primul atelier de print din România care a obținut certificarea Global Organic Textile Standard. Producția a fost realizată în condiții responsabile, cu respect pentru natură și oameni.</p>
+<p><b>Caracteristici</b></p>
+<p>Tricou unisex cu croială supradimensionată.</p>
+<p>Materialul este jerseu simplu, cu guler rotund.</p>
+<p>Este realizat 100% din bumbac organic ring spun pieptănat.</p>
+<p>Cerneala utilizată pentru print este prietenoasă cu mediul.</p>
+<p>Design-ul este aplicat pe spatele tricoului.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431145386314</id>
+      <title>XS / Crem</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431145386314</id>
+      <title>XS / Alb</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431145386314</id>
+      <title>XS / Negru</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431145386314</id>
+      <title>S / Crem</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431145386314</id>
+      <title>S / Alb</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431145386314</id>
+      <title>S / Negru</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431145386314</id>
+      <title>M / Crem</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431145386314</id>
+      <title>M / Alb</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431145386314</id>
+      <title>M / Negru</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/8431142568266</id>
+    <published>2023-06-05T15:17:57+03:00</published>
+    <updated>2023-06-05T15:17:57+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/tricou-urban-vibes"/>
+    <title>TRICOU URBAN VIBES</title>
+    <s:type>Specials</s:type>
+    <s:vendor>Tricou unisex din bumbac 100% personalizat de Printoteca</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/9.jpg?v=1685966805"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>Tricou unisex din bumbac 100% personalizat de Printoteca<br>
+        <strong>Type: </strong>Specials<br>
+        <strong>Price: </strong>
+            95.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>La 10 ani de Origo, te invităm să descoperi o creație inspirată de interacțiunea dintre cafea și design.</p>
+<p>Am desenat acest tricou pentru noi, o comunitate de oameni creativi, educați, deschiși, care s-au împrietenit necondiționat și care împărtășesc experiențe și povești de viață la cafea. </p>
+<p>Tricoul unisex, din bumbac organic este personalizat cu grijă și în mod sustenabil de Printoteca – primul atelier de print din România care a obținut certificarea Global Organic Textile Standard. Producția a fost realizată în condiții responsabile, cu respect pentru natură și oameni.</p>
+<p><b>Caracteristici</b></p>
+<p>Tricou unisex cu croială supradimensionată.</p>
+<p>Materialul este jerseu simplu, cu guler rotund.</p>
+<p>Este realizat 100% din bumbac organic ring spun pieptănat.</p>
+Cerneala utilizată pentru print este prietenoasă cu mediul.</td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431142568266</id>
+      <title>XS / Negru</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431142568266</id>
+      <title>XS / Alb</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431142568266</id>
+      <title>XS / Crem</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431142568266</id>
+      <title>S / Negru</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431142568266</id>
+      <title>S / Alb</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431142568266</id>
+      <title>S / Crem</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431142568266</id>
+      <title>M / Negru</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431142568266</id>
+      <title>M / Alb</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431142568266</id>
+      <title>M / Crem</title>
+      <s:price currency="RON">95.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/8431140208970</id>
+    <published>2023-06-05T15:17:48+03:00</published>
+    <updated>2023-06-05T15:17:48+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/tricou-cu-pin-din-argint-origo-x-contemporia"/>
+    <title>TRICOU CU PIN DIN ARGINT ORIGO X CONTEMPORIA</title>
+    <s:type>Specials</s:type>
+    <s:vendor>tricou unisex din bumbac 100% însoțit de un pin lucrat manual</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/5_2018ae7a-2939-45f3-8f7d-74636e9fbed4.jpg?v=1685966873"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tricou unisex din bumbac 100% însoțit de un pin lucrat manual<br>
+        <strong>Type: </strong>Specials<br>
+        <strong>Price: </strong>
+            240.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>La 10 ani de Origo, te invităm să descoperi o creație inspirată de interacțiunea dintre cafea și design.</p>
+<p><br> Tricoul aduce împreună măiestria Contemporia și #printulbun Printoteca.</p>
+<p>Contemporia imaginează și meșterește povești de purtat încă din 2014: bijuterii contemporane, create din pasiune și dragoste pentru artă de Ioana Streza și Alex Burlacu.</p>
+<p>Pentru aniversarea noastră, au transformat logo-ul Origo într-un accesoriu versatil, ușor de purtat de către orice iubitor de cafea.</p>
+<p>Am ales să-l alăturăm unui tricou unisex, din bumbac organic, personalizat cu grijă și în mod sustenabil de Printoteca – primul atelier de print din România care a obținut certificarea Global Organic Textile Standard. Producția a fost realizată în condiții responsabile, cu respect pentru natură și oameni.</p>
+<p><b>Caracteristici bijuterie</b></p>
+<p>Bijuteria este realizată din argint 925.</p>
+<p>Nu conține strat de placare cu nichel.</p>
+<p>Are 25 mm lungime și 25 mm lățime.</p>
+<p>Greutatea este de aproximativ 5,4 grame.</p>
+<p>O poți îngriji folosind un material din bumbac.</p>
+<p><b>Caracteristici tricou</b></p>
+<p>Tricou unisex cu croială supradimensionată.</p>
+<p>Materialul este jerseu simplu, cu guler rotund.</p>
+<p>Este realizat 100% din bumbac organic ring spun pieptănat.</p>
+<p>Cerneala utilizată pentru print este prietenoasă cu mediul.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431140208970</id>
+      <title>XS</title>
+      <s:price currency="RON">240.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431140208970</id>
+      <title>S</title>
+      <s:price currency="RON">240.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431140208970</id>
+      <title>M</title>
+      <s:price currency="RON">240.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/8431138013514</id>
+    <published>2023-06-05T15:17:30+03:00</published>
+    <updated>2023-06-05T15:17:30+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/tricou-cu-pin-din-alama-origo-x-contemporia"/>
+    <title>TRICOU CU PIN DIN ALAMĂ ORIGO X CONTEMPORIA</title>
+    <s:type>Specials</s:type>
+    <s:vendor>tricou unisex din bumbac 100% însoțit de un pin lucrat manual</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/1_ca855316-bc60-4e3d-92e4-f4cba29a75d7.jpg?v=1685966947"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>tricou unisex din bumbac 100% însoțit de un pin lucrat manual<br>
+        <strong>Type: </strong>Specials<br>
+        <strong>Price: </strong>
+            210.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>La 10 ani de Origo, te invităm să descoperi o creație inspirată de interacțiunea dintre cafea și design.</p>
+<p><br> Tricoul aduce împreună măiestria Contemporia și #printulbun Printoteca.</p>
+<p>Contemporia imaginează și meșterește povești de purtat încă din 2014: bijuterii contemporane, create din pasiune și dragoste pentru artă de Ioana Streza și Alex Burlacu.</p>
+<p>Pentru aniversarea noastră, au transformat logo-ul Origo într-un accesoriu versatil, ușor de purtat de către orice iubitor de cafea.</p>
+<p>Am ales să-l alăturăm unui tricou unisex, din bumbac organic, personalizat cu grijă și în mod sustenabil de Printoteca – primul atelier de print din România care a obținut certificarea Global Organic Textile Standard. Producția a fost realizată în condiții responsabile, cu respect pentru natură și oameni.</p>
+<p><b>Caracteristici bijuterie</b></p>
+<p>Bijuteria este realizată din alamă.</p>
+<p>Are 25 mm lungime și 25 mm lățime.</p>
+<p>Greutatea este de aproximativ 6,6 grame.</p>
+<p>O poți îngriji folosind un material din bumbac.</p>
+<p><b>Caracteristici tricou</b></p>
+<p>Tricou unisex cu croială supradimensionată.</p>
+<p>Materialul este jerseu simplu, cu guler rotund.</p>
+<p>Este realizat 100% din bumbac organic ring spun pieptănat.</p>
+<p>Cerneala utilizată pentru print este prietenoasă cu mediul.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431138013514</id>
+      <title>XS</title>
+      <s:price currency="RON">210.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431138013514</id>
+      <title>S</title>
+      <s:price currency="RON">210.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431138013514</id>
+      <title>M</title>
+      <s:price currency="RON">210.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/8431135621450</id>
+    <published>2023-06-05T15:17:20+03:00</published>
+    <updated>2023-06-05T15:17:20+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/pin-din-alama"/>
+    <title>PIN DIN ALAMĂ</title>
+    <s:type>Specials</s:type>
+    <s:vendor>gravat și decupat cu finețe de Contemporia</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/27.jpg?v=1685966990"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>gravat și decupat cu finețe de Contemporia<br>
+        <strong>Type: </strong>Specials<br>
+        <strong>Price: </strong>
+            125.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Contemporia creează pentru Origo un pin bijuterie, lucrată și finisată manual în cel mai mic detaliu pentru tine.</p>
+<p>Pentru aniversarea noastră, Contemporia a transformat logo-ul Origo într-un accesoriu versatil, ușor de purtat de către orice iubitor de cafea.</p>
+<p>Contemporia imaginează și meșterește povești de purtat încă din 2014: bijuterii contemporane, create din pasiune și dragoste pentru artă de Ioana Streza și Alex Burlacu.</p>
+<p><b>Caracteristici</b></p>
+<p>Bijuteria este realizată din alamă.</p>
+<p>Are 25 mm lungime și 25 mm lățime.</p>
+<p>Greutatea este de aproximativ 6,6 grame.</p>
+<p>O poți îngriji folosind un material din bumbac.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431135621450</id>
+      <title>Default Title</title>
+      <s:price currency="RON">125.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/8431134835018</id>
+    <published>2023-06-05T15:17:10+03:00</published>
+    <updated>2023-06-05T15:17:10+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/pin-din-argint-5-4-gr"/>
+    <title>PIN DIN ARGINT 5,4 GR</title>
+    <s:type>Specials</s:type>
+    <s:vendor>gravat și decupat cu finețe de Contemporia</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/30.jpg?v=1685967013"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>gravat și decupat cu finețe de Contemporia<br>
+        <strong>Type: </strong>Specials<br>
+        <strong>Price: </strong>
+            155.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Contemporia creează pentru Origo un pin bijuterie, lucrată și finisată manual în cel mai mic detaliu pentru tine.</p>
+<p>Pentru aniversarea noastră, Contemporia a transformat logo-ul Origo într-un accesoriu versatil, ușor de purtat de către orice iubitor de cafea.</p>
+<p>Contemporia imaginează și meșterește povești de purtat încă din 2014: bijuterii contemporane, create din pasiune și dragoste pentru artă de Ioana Streza și Alex Burlacu.</p>
+<p><b>Caracteristici</b></p>
+<p>Bijuteria este realizată din argint 925.</p>
+<p>Nu conține strat de placare cu nichel.</p>
+<p>Are 25 mm lungime și 25 mm lățime.</p>
+<p>Greutatea este de aproximativ 5,4 grame.</p>
+<p>O poți îngriji folosind un material din bumbac.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431134835018</id>
+      <title>Default Title</title>
+      <s:price currency="RON">155.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/8431133294922</id>
+    <published>2023-06-05T15:16:50+03:00</published>
+    <updated>2023-06-05T15:16:50+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/bro-a-din-argint"/>
+    <title>BROȘĂ DIN ARGINT</title>
+    <s:type>Specials</s:type>
+    <s:vendor>lucrată și finisată manual de Contemporia</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/23.jpg?v=1685967048"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>lucrată și finisată manual de Contemporia<br>
+        <strong>Type: </strong>Specials<br>
+        <strong>Price: </strong>
+            445.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Contemporia a creat această bijuterie pentru Origo, pornind de la un simbol al unei comunități cosmopolite – cele 278 de cești care au stat deasupra tuturor întâlnirilor la cafea din Lipscani9, devenind un reper pentru locul în care s-a format gustul pentru cafeaua de specialitate.</p>
+<p>Așa a luat naștere o bijuterie prețioasă în detalii, finisată cu finețe.</p>
+<p>Poart-o oricum te inspiră!</p>
+<p>Contemporia imaginează și meșterește povești de purtat încă din 2014: bijuterii contemporane, create din pasiune și dragoste pentru artă de Ioana Streza și Alex Burlacu.</p>
+<p><b>Caracteristici</b></p>
+<p>Bijuteria este realizată din argint 925.</p>
+<p>Nu conține strat de placare cu nichel.</p>
+<p>Are 66 mm lungime și 29 mm lățime.</p>
+<p>Greutatea este de aproximativ 8 grame.</p>
+<p>O poți îngriji folosind un material din bumbac.</p>
+<p>Broșa este realizată la comandă.</p>
+<p>Timpul de livrare este de aproximativ 15 zile lucrătoare.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431133294922</id>
+      <title>Default Title</title>
+      <s:price currency="RON">445.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+  <entry>
+    <id>https://origocoffee.ro/products/8431131132234</id>
+    <published>2023-06-05T15:15:44+03:00</published>
+    <updated>2023-06-05T15:15:44+03:00</updated>
+    <link rel="alternate" type="text/html" href="https://origocoffee.ro/products/bro-a-din-argint-i-textil"/>
+    <title>BROȘĂ DIN ARGINT ȘI TEXTIL</title>
+    <s:type>Specials</s:type>
+    <s:vendor>lucrată și finisată manual de Contemporia</s:vendor>
+    <summary type="html">
+      <![CDATA[<table border="0">
+  <tr>
+    <td width="200"><img width="200" src="https://cdn.shopify.com/s/files/1/1043/3912/files/20.jpg?v=1685967081"></td>
+    <td valign="bottom">
+      <p>
+
+        <strong>Vendor: </strong>lucrată și finisată manual de Contemporia<br>
+        <strong>Type: </strong>Specials<br>
+        <strong>Price: </strong>
+            645.00
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><p>Bijuterie desenată de Contemporia pentru Origo, lucrată și finisată manual în cel mai mic detaliu pentru tine.</p>
+<p>Contemporia imaginează și meșterește povești de purtat încă din 2014: bijuterii contemporane, create din pasiune și dragoste pentru artă de Ioana Streza și Alex Burlacu.</p>
+<p>Contemporia a creat această bijuterie pentru Origo, pornind de la un simbol al unei comunități cosmopolite – cele 278 de cești care au stat deasupra tuturor întâlnirilor la cafea din Lipscani9, devenind un reper pentru locul în care s-a format gustul pentru cafeaua de specialitate.</p>
+<p>Așa a luat naștere o bijuterie prețioasă în detalii, finisată cu finețe.</p>
+<p>Poart-o oricum te inspiră!</p>
+<p><b>Caracteristici</b></p>
+<p>Bijuteria este realizată din argint 925 și material textil negru.</p>
+<p>Nu conține strat de placare cu nichel.</p>
+<p>Are 64 mm lungime și 29 mm lățime.</p>
+<p>Greutatea este de aproximativ 10 grame.</p>
+<p>O poți îngriji folosind un material din bumbac.</p>
+<p>Broșa este realizată la comandă.</p>
+<p>Timpul de livrare este de aproximativ 15 zile lucrătoare.</p></td>
+  </tr>
+</table>
+]]>
+    </summary>
+    <s:variant>
+      <id>https://origocoffee.ro/products/8431131132234</id>
+      <title>Default Title</title>
+      <s:price currency="RON">645.00</s:price>
+      <s:sku></s:sku>
+      <s:grams>0</s:grams>
+    </s:variant>
+  </entry>
+</feed>
